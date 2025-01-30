@@ -1,0 +1,44 @@
+.banquet {
+  background: #F6F7F9;
+  padding: 120px 0;
+}
+.banquet_content {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: 500px 200px;
+  gap: 30px;
+}
+.banquet_content_item {
+  border: 1px solid var(--greyB);
+  border-radius: var(--br);
+  height: 100%;
+  z-index: 2;
+  padding: 30px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-start;
+  position: relative;
+  cursor: pointer;
+}
+.banquet_content_item .h3 {
+  text-transform: uppercase;
+}
+.banquet_content_item.i-1 {
+  color: #fff;
+  grid-column: span 3;
+  background: url("../../../../public/img/banquet/gl.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+  border: none;
+}
+.banquet_content_item.i-1 .t28 {
+  margin-top: 20px;
+  color: #fff;
+}
+.banquet_content_item.i-1 .h2 {
+  font-size: clamp(32px, 4em, 64px);
+  text-transform: uppercase;
+}/*# sourceMappingURL=style.css.map */

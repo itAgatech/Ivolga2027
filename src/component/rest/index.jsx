@@ -1,0 +1,72 @@
+import { Carousel, Container } from "react-bootstrap";
+import "./css/style.css";
+
+export default function Rest(params) {
+    return (
+        <section className="rest sect-basa">
+            <Container className="container-sm">
+                <div className="title flex">
+                    <div className="title_text flex">
+                        <h2 className="h2">
+                            Проведи отдых <br /> комфортно
+                        </h2>
+                    </div>
+
+                    <p className="t20">Отдых</p>
+                </div>
+
+                <div className="rest_content">
+                    <div className="rest_content_item i-1">
+                        <div className="rest_content_item_text">
+                            <h3 className="h3">
+                                детские площадки
+                            </h3>
+                            <p className="t16">
+                                На территории базы имеются
+                                две детские игровые <br /> площадки
+                            </p>
+                        </div>
+                    </div>
+                    <div className="rest_content_item i-2">
+                        <div className="rest_content_item_text">
+                            <h3 className="h3">
+                                игровая комната
+                            </h3>
+                            <p className="t16">
+                                Для ваших детей организована
+                                детская игровая комната. Вы
+                                можете спокойно оставить
+                                своих детей под присмотром
+                                опытных аниматоров-педагогов
+                            </p>{" "}
+                        </div>
+                    </div>
+                    <div className="rest_content_item i-3">
+                        <div className="rest_content_item_text">
+                            <h3 className="h3">
+                                прокат оборудования
+                            </h3>
+                            <p className="t16">
+                                На базе отдыха Иволга
+                                действует прокат велосипедов
+                                <br /> и квадрациклов
+                            </p>{" "}
+                        </div>
+                    </div>
+                    <div className="rest_content_item i-4">
+                        <div className="rest_content_item_text">
+                            <h3 className="h3">
+                                крытый бассейн 
+                            </h3>
+                            <p className="t16">
+                                Летний уличный бассейн
+                                вместительностью <br /> до  20
+                                человек
+                            </p>{" "}
+                        </div>
+                    </div>
+                </div>
+            </Container>
+        </section>
+    );
+}

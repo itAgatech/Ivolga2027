@@ -1,0 +1,46 @@
+.header {
+  margin: 13px 0;
+}
+.header_tel {
+  font-family: "OrchideaPro-Bold", sans-serif;
+  font-weight: 700;
+  line-height: 18.4px;
+  padding: 13px 27px !important;
+}
+.header_link {
+  color: #ffffff;
+  font-weight: 500;
+  line-height: 18.4px;
+  text-align: left;
+  text-underline-position: from-font;
+  -webkit-text-decoration-skip-ink: none;
+          text-decoration-skip-ink: none;
+  transition: 300ms;
+}
+.header_link:hover {
+  color: var(--grin);
+}
+.header_nav {
+  gap: 70px;
+  justify-content: flex-end;
+}
+.header_logo {
+  position: absolute;
+  left: 0;
+  top: -28px;
+}
+.header_logo img {
+  width: 209.22px;
+  height: 129px;
+}
+.header_menu {
+  margin-right: 70px;
+}
+.header .container {
+  background: var(--greyB);
+  padding: 15px 64px;
+  position: relative;
+  border-radius: 12px;
+  justify-content: flex-end;
+  gap: 70px;
+}/*# sourceMappingURL=style.css.map */

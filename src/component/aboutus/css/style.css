@@ -1,0 +1,46 @@
+.aboutus_content {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: 324px;
+  gap: 30px;
+}
+.aboutus_content_item {
+  border-radius: var(--br);
+  height: 100%;
+  z-index: 2;
+  padding: 30px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-end;
+  position: relative;
+  flex-direction: column;
+  cursor: pointer;
+  color: #fff;
+  background: url("../../../../public/img/aboutus/2.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+.aboutus_content_item::before {
+  content: url(../../../../public/img/aboutus/Polygon.svg);
+  position: absolute;
+  right: 30px;
+  background: #fff;
+  top: 30px;
+  width: 45px;
+  height: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+}
+.aboutus_content_item .h3 {
+  text-transform: uppercase;
+}
+.aboutus_content_item .t16 {
+  color: #fff;
+}
+.aboutus_content_item.i-1 {
+  background: url("../../../../public/img/aboutus/1.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+}/*# sourceMappingURL=style.css.map */

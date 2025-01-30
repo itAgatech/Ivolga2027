@@ -1,6 +1,7 @@
 import React from 'react';
 import ReactDOM from 'react-dom/client';
-import './index.css';
+import './css/glob.css';
+import './fonts/fonts.css';
 import { AppRouste } from './route';
 
 const root = ReactDOM.createRoot(document.getElementById('root'));

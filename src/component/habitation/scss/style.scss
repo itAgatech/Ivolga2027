@@ -1,0 +1,80 @@
+.habitation{
+
+    &_content{
+        display: grid;
+        grid-template-columns: repeat(3,1fr);
+        grid-template-rows:  repeat(2,400px);
+        gap: 30px;
+
+        &_item{
+            border: 1px solid var(--greyB);
+            border-radius: var(--br);
+            height: 100%;
+            z-index: 2;
+            padding: 30px;
+            display: flex;
+            align-items: flex-end;
+            justify-content: flex-start;
+            position: relative;
+            cursor: pointer;
+            
+            .h3{
+                text-transform: uppercase;
+            }
+
+            &.i-1{
+                color: #fff;
+                grid-column: span 2;
+
+                background: url('../../../../public/img/habitation/haus.jpg');
+                background-size: cover;
+                background-repeat: no-repeat;
+
+
+
+            }
+            &.i-2{
+
+            }
+            &.i-3{
+
+            }
+            &.i-4{
+
+            }
+            &.i-5{
+                color: #fff;
+                background: url('../../../../public/img/habitation/guest.jpg');
+                background-size: cover;
+                background-repeat: no-repeat;
+            }
+
+            &.counts{
+
+                &::before{
+                    content: attr(data-count);
+                    position: absolute;
+                    right: 30px;
+                    top: 30px;
+                    width: 50px;
+                    height: 50px;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+
+                    font-size: 24px;
+                    font-weight: 600;
+                    line-height: 24.24px;
+                    text-align: center;
+                    text-underline-position: from-font;
+                    text-decoration-skip-ink: none;
+
+                    color: var(--grin);
+                    border-radius: 50%;
+                    border: 1px solid var(--grin);
+                    background: #ffffff;
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,102 @@
+.hellow {
+  margin-bottom: 120px;
+}
+.hellow .container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 77% 0% 20%;
+  grid-template-areas: "image-top image-top" "circle circle" "image-bottom green-bar";
+  height: 100vh;
+  gap: 16px;
+  padding: 0;
+}
+.hellow_slide {
+  grid-area: image-top;
+  position: relative;
+  height: 77vh;
+  z-index: 1;
+}
+.hellow_slide_content {
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  position: relative;
+  color: #fff;
+  padding: 60px;
+  justify-content: start;
+}
+.hellow_slide_content .h1 {
+  max-width: 60%;
+}
+.hellow_slide .carousel-inner {
+  height: 100%;
+}
+.hellow_slide_item {
+  height: 100%;
+}
+.hellow_slide_img {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: var(--br);
+  background-repeat: no-repeat !important;
+  background-size: cover !important;
+}
+.hellow .t26 {
+  color: #fff;
+  font-weight: 600;
+  line-height: 26.26px;
+  text-align: left;
+  text-underline-position: from-font;
+  -webkit-text-decoration-skip-ink: none;
+          text-decoration-skip-ink: none;
+  text-transform: uppercase;
+}
+.hellow_cirle {
+  grid-area: circle;
+  text-align: center;
+  border-radius: 50%;
+  width: 242px;
+  height: 242px;
+  margin: auto;
+  position: relative;
+  z-index: 1;
+  text-transform: uppercase;
+  cursor: pointer;
+  top: -117px;
+  border: 16px solid #fff;
+}
+.hellow_gomap {
+  display: block;
+}
+.hellow_gomap_yan {
+  grid-area: image-bottom;
+  position: relative;
+  width: 100%;
+  height: 100%;
+  background: url("../../../../public/img/hellow/map.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  padding: 30px 40px;
+  align-items: flex-end;
+  justify-content: flex-start;
+  border-radius: var(--br);
+}
+.hellow_gomap_interact {
+  grid-area: green-bar;
+  background-color: var(--grinB);
+  align-items: flex-end;
+  justify-content: flex-end;
+  color: white;
+  padding: 20px;
+  width: 100%;
+  padding: 30px 40px;
+  border-radius: var(--br);
+  transition: 300ms;
+}
+.hellow_gomap_interact:hover {
+  background: var(--grey);
+  color: var(--blac);
+}/*# sourceMappingURL=style.css.map */

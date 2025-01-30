@@ -1,0 +1,48 @@
+.rest_content {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: 500px 500px;
+  gap: 30px;
+}
+.rest_content_item {
+  border-radius: var(--br);
+  height: 100%;
+  z-index: 2;
+  padding: 30px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-end;
+  position: relative;
+  flex-direction: column;
+  cursor: pointer;
+}
+.rest_content_item_text {
+  color: #fff;
+  max-width: 70%;
+}
+.rest_content_item .h3 {
+  text-transform: uppercase;
+}
+.rest_content_item .t16 {
+  color: #fff;
+}
+.rest_content_item.i-1 {
+  background: url("../../../../public/img/rest/dp.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+.rest_content_item.i-2 {
+  background: url("../../../../public/img/rest/ik.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+.rest_content_item.i-3 {
+  background: url("../../../../public/img/rest/po.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+.rest_content_item.i-4 {
+  background: url("../../../../public/img/rest/kb.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+}/*# sourceMappingURL=style.css.map */

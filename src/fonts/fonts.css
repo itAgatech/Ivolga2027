@@ -1,0 +1,111 @@
+@font-face {
+    font-family: 'OrchideaPro-Black';
+    src: url('./orchidea-pro/OrchideaPro-Black.otf') format('opentype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'OrchideaPro-BlackItalic';
+    src: url('./orchidea-pro/OrchideaPro-BlackItalic.otf') format('opentype');
+    font-weight: normal;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: 'OrchideaPro-Bold';
+    src: url('./orchidea-pro/OrchideaPro-Bold.otf') format('opentype');
+    font-weight: bold;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'OrchideaPro-BoldItalic';
+    src: url('./orchidea-pro/OrchideaPro-BoldItalic.otf') format('opentype');
+    font-weight: bold;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: 'OrchideaPro-ExtraBold';
+    src: url('./orchidea-pro/OrchideaPro-ExtraBold.otf') format('opentype');
+    font-weight: 800;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'OrchideaPro-ExtraBoldItalic';
+    src: url('./orchidea-pro/OrchideaPro-ExtraBoldItalic.otf') format('opentype');
+    font-weight: 800;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: 'OrchideaPro-ExtraLight';
+    src: url('./orchidea-pro/OrchideaPro-ExtraLight.otf') format('opentype');
+    font-weight: 200;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'OrchideaPro-ExtraLightItalic';
+    src: url('./orchidea-pro/OrchideaPro-ExtraLightItalic.otf') format('opentype');
+    font-weight: 200;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: 'OrchideaPro-Italic';
+    src: url('./orchidea-pro/OrchideaPro-Italic.otf') format('opentype');
+    font-weight: normal;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: 'OrchideaPro-Light';
+    src: url('./orchidea-pro/OrchideaPro-Light.otf') format('opentype');
+    font-weight: 300;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'OrchideaPro-LightItalic';
+    src: url('./orchidea-pro/OrchideaPro-LightItalic.otf') format('opentype');
+    font-weight: 300;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: 'OrchideaPro-Medium';
+    src: url('./orchidea-pro/OrchideaPro-Medium.otf') format('opentype');
+    font-weight: 500;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'OrchideaPro-MediumItalic';
+    src: url('./orchidea-pro/OrchideaPro-MediumItalic.otf') format('opentype');
+    font-weight: 500;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: 'OrchideaPro-Regular';
+    src: url('./orchidea-pro/OrchideaPro-Regular.otf') format('opentype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'OrchideaPro-SemiBold';
+    src: url('./orchidea-pro/OrchideaPro-SemiBold.otf') format('opentype');
+    font-weight: 600;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'OrchideaPro-SemiBoldItalic';
+    src: url('./orchidea-pro/OrchideaPro-SemiBoldItalic.otf') format('opentype');
+    font-weight: 600;
+    font-style: italic;
+}
