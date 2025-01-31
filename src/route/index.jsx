@@ -3,17 +3,21 @@ import Main from "../page/main";
 import Header from "../component/header";
 import { AppProvider, useAppContext } from './Context'; // Импортируем провайдер и хук
 import Footer from "../component/footer";
+import Restaurant from "../page/restaurant";
+import ScrollToTop from "../modules/scrolToTop";
+import RentList from "../page/rentList";
+import RentCertain from "../page/rentCertain";
 
 function Basa({ children }) {
     const { someState, setSomeState } = useAppContext(); // Используем контекст
 
     return (
-        <>
+            <ScrollToTop>
             <Header />
             {/* Передаем someState и setSomeState в дочерние компоненты через контекст */}
             { children }
             <Footer/>
-        </>
+            </ScrollToTop>
     );
 }
 
@@ -26,6 +30,30 @@ export function AppRouste() {
                     <Main />
                 </Basa>
             ),
+        },
+        {
+            path: "/restaurant",
+            element:(
+                <Basa>
+                    <Restaurant/>
+                </Basa>
+            )
+        },
+        {
+            path: "/rent/:categor",
+            element:(
+                <Basa>
+                    <RentList/>
+                </Basa>
+            )
+        },
+        {
+            path: "/rent/:categor/:type/:id",
+            element:(
+                <Basa>
+                    <RentCertain/>
+                </Basa>
+            )
         },
     ]);
 

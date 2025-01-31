@@ -1,0 +1,30 @@
+.specifications {
+    
+    .container {
+        padding: 46px 0;
+
+        border: 1px solid var(--greyB);
+        border-radius: var(--br);
+
+        align-items: start;
+        gap: var(--pad);
+    }
+
+    &_title{
+        color: var(--greyU);
+
+        margin-bottom: var(--pad);
+    }
+
+    &_list{
+
+        &_item{
+            min-width: 300px;
+        }
+
+        &_box{
+
+        }
+    }
+
+}

@@ -10,7 +10,7 @@ export default function Hellow(params) {
     };
 
     return (
-        <section className="hellow">
+        <section id="hellow" className="hellow">
             <Container className="container-sm">
                 <Carousel
                     activeIndex={indexGo}

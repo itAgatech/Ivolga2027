@@ -2,13 +2,13 @@
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   grid-template-rows: 500px 500px;
-  gap: 30px;
+  gap: var(--pad);
 }
 .rest_content_item {
   border-radius: var(--br);
   height: 100%;
   z-index: 2;
-  padding: 30px;
+  padding: var(--pad);
   display: flex;
   align-items: flex-start;
   justify-content: flex-end;

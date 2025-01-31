@@ -2,14 +2,14 @@
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   grid-template-rows: repeat(2, 400px);
-  gap: 30px;
+  gap: var(--pad);
 }
 .habitation_content_item {
   border: 1px solid var(--greyB);
   border-radius: var(--br);
   height: 100%;
   z-index: 2;
-  padding: 30px;
+  padding: var(--pad);
   display: flex;
   align-items: flex-end;
   justify-content: flex-start;
@@ -35,8 +35,8 @@
 .habitation_content_item.counts::before {
   content: attr(data-count);
   position: absolute;
-  right: 30px;
-  top: 30px;
+  right: var(--pad);
+  top: var(--pad);
   width: 50px;
   height: 50px;
   display: flex;

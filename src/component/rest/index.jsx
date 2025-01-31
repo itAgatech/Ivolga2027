@@ -1,19 +1,15 @@
 import { Carousel, Container } from "react-bootstrap";
 import "./css/style.css";
+import Title_block from "../title_block";
 
 export default function Rest(params) {
     return (
-        <section className="rest sect-basa">
+        <section id="rest" className="rest sect-basa">
             <Container className="container-sm">
-                <div className="title flex">
-                    <div className="title_text flex">
-                        <h2 className="h2">
-                            Проведи отдых <br /> комфортно
-                        </h2>
-                    </div>
-
-                    <p className="t20">Отдых</p>
-                </div>
+                <Title_block
+                    title={<>Проведи отдых <br /> комфортно</>}
+                    type={"Отдых"}
+                />
 
                 <div className="rest_content">
                     <div className="rest_content_item i-1">
@@ -23,7 +19,8 @@ export default function Rest(params) {
                             </h3>
                             <p className="t16">
                                 На территории базы имеются
-                                две детские игровые <br /> площадки
+                                две детские игровые <br />{" "}
+                                площадки
                             </p>
                         </div>
                     </div>
@@ -56,12 +53,12 @@ export default function Rest(params) {
                     <div className="rest_content_item i-4">
                         <div className="rest_content_item_text">
                             <h3 className="h3">
-                                крытый бассейн 
+                                крытый бассейн
                             </h3>
                             <p className="t16">
                                 Летний уличный бассейн
-                                вместительностью <br /> до  20
-                                человек
+                                вместительностью <br /> до
+                                20 человек
                             </p>{" "}
                         </div>
                     </div>

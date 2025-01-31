@@ -1,0 +1,14 @@
+.specifications .container {
+  padding: 46px 0;
+  border: 1px solid var(--greyB);
+  border-radius: var(--br);
+  align-items: start;
+  gap: var(--pad);
+}
+.specifications_title {
+  color: var(--greyU);
+  margin-bottom: var(--pad);
+}
+.specifications_list_item {
+  min-width: 300px;
+}/*# sourceMappingURL=style.css.map */

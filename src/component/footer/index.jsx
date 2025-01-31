@@ -9,12 +9,12 @@ import { NavLink } from "react-router-dom";
 
 export default function Footer(params) {
     return (
-        <footer className="footer">
+        <footer id="footer" className="footer">
             <Container className="container-sm">
-                <a className="footer_logo" href="">
+                <NavLink className="footer_logo" to="/">
                     <p className="h1">ИВОЛГА</p>
                     <p className="t16">БАЗА ОТДЫХА</p>
-                </a>
+                </NavLink>
                 <div className="footer_sitemap">
                     <Nav className="footer_sitemap_link">
                         <NavLink
@@ -37,7 +37,7 @@ export default function Footer(params) {
                             className={
                                 "footer_sitemap_link_item"
                             }
-                            to={""}
+                            to={"/restaurant"}
                         >
                             Ресторан
                         </NavLink>

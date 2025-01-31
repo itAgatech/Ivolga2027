@@ -3,14 +3,14 @@
         display: grid;
         grid-template-columns: repeat(2, 1fr);
         grid-template-rows: 500px 500px;
-        gap: 30px;
+        gap: var(--pad);
 
         &_item {
             // border: 1px solid var(--greyB);
             border-radius: var(--br);
             height: 100%;
             z-index: 2;
-            padding: 30px;
+            padding: var(--pad);
             display: flex;
             align-items: flex-start;
             justify-content: flex-end;
