@@ -23,4 +23,5 @@ See the section about [running tests](https://facebook.github.io/create-react-ap
 
 
 # На случай конфликта версий
+## react-image-gallery
 --legacy-peer-deps

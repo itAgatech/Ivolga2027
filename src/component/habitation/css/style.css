@@ -9,28 +9,28 @@
   border-radius: var(--br);
   height: 100%;
   z-index: 2;
+  color: var(--black);
   padding: var(--pad);
   display: flex;
   align-items: flex-end;
   justify-content: flex-start;
   position: relative;
+  overflow: hidden;
   cursor: pointer;
 }
 .habitation_content_item .h3 {
   text-transform: uppercase;
+  position: relative;
+  z-index: 3;
 }
 .habitation_content_item.i-1 {
-  color: #fff;
   grid-column: span 2;
-  background: url("../../../../public/img/habitation/haus.jpg");
-  background-size: cover;
-  background-repeat: no-repeat;
 }
-.habitation_content_item.i-5 {
+.habitation_content_item.i-1 * {
   color: #fff;
-  background: url("../../../../public/img/habitation/guest.jpg");
-  background-size: cover;
-  background-repeat: no-repeat;
+}
+.habitation_content_item.i-5 * {
+  color: #fff;
 }
 .habitation_content_item.counts::before {
   content: attr(data-count);
@@ -53,4 +53,5 @@
   border-radius: 50%;
   border: 1px solid var(--grin);
   background: #ffffff;
+  z-index: 3;
 }/*# sourceMappingURL=style.css.map */

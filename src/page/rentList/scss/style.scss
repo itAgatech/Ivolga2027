@@ -10,6 +10,7 @@
         align-items: flex-start;
         justify-content: flex-end;
         height: 100%;
+
         *{
             z-index: 1;
             position: relative;
@@ -17,6 +18,10 @@
         .h3{
             color: #fff;
             text-transform: uppercase;
+        }
+        .t16{
+            color: #fff;
+            margin-bottom: 12px;
         }
         &_img{
 

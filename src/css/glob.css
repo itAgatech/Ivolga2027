@@ -12173,6 +12173,11 @@ a {
   color: var(--grin);
   text-decoration: underline;
 }
+.child_info-content_text_infobox {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+}
 .child_info-content_menu {
   justify-content: start;
   gap: var(--pad);
@@ -12234,6 +12239,12 @@ a {
   display: none;
 }
 
+.disabled {
+  background: var(--grey);
+  opacity: 0.7;
+  pointer-events: none;
+}
+
 .grid {
   display: grid;
   gap: var(--pad);
@@ -12258,4 +12269,62 @@ a {
 }
 .el-set.-column-2 {
   grid-column: span 2;
+}
+
+.hover_in_img {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+  border-radius: var(--br);
+  overflow: hidden;
+  transform: translate3d(0, 101%, 0);
+  transition: transform 0.4s ease-out;
+}
+.hover_in_img img {
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  pointer-events: none;
+}
+.hover_in:hover .hover_in_img {
+  transform: translateZ(0);
+}
+.hover_in:hover .h3 {
+  color: #fff;
+}
+.hover_in:hover::before {
+  opacity: 0.8;
+}
+
+.hover_from_img {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+  border-radius: var(--br);
+  overflow: hidden;
+  transform: translateZ(0);
+  transition: transform 0.4s cubic-bezier(0.52, 0.22, 0.45, 1.04);
+}
+.hover_from_img img {
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  pointer-events: none;
+}
+.hover_from:hover .hover_from_img {
+  transform: translate3d(0, 101%, 0);
+}
+.hover_from:hover .h3 {
+  color: var(--black);
+}
+.hover_from:hover::before {
+  opacity: 0.8;
 }/*# sourceMappingURL=glob.css.map */

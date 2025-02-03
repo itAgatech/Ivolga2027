@@ -62,7 +62,7 @@ export default function RentList() {
                         title={data.nameKat}
                         type={"Услуги"}
                         discription={
-                            data.type.length > 1 && (
+                            data.type.length > 1 && !data.typeTogether && (
                                 <div className="menu flex">
                                     <label
                                         htmlFor="type-all"
@@ -115,8 +115,8 @@ export default function RentList() {
                         {filteredData.map((item, index) => (
                             <NavLink to={`/rent/${params.categor}/${item.typeTitle}/${item.title}`} className="el-set flex"  key={index}>
                                 <img className="el-set_img_prev " src={item.previevImg} alt="" />
+                                <p className="t16">от {item.pricing.weekdays}</p>
                                 <h3 className="h3">{item.name}</h3>
-                                <p>{item.description}</p>
                             </NavLink>
                         ))}
                     </Container>

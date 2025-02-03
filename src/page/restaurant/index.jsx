@@ -7,6 +7,7 @@ import { Specifications } from "../../modules/specifications";
 export default function Restaurant(params) {
     const [restaran, setrestaran] = useState(0);
 
+    
     return (
         <main className="restaurant">
             <Container className="container-sm">

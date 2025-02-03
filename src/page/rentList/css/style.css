@@ -17,6 +17,10 @@
   color: #fff;
   text-transform: uppercase;
 }
+.rentList .el-set .t16 {
+  color: #fff;
+  margin-bottom: 12px;
+}
 .rentList .el-set_img_prev {
   position: absolute;
   left: 0;

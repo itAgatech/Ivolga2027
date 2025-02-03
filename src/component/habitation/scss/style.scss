@@ -1,57 +1,60 @@
-.habitation{
-
-    &_content{
+.habitation {
+    &_content {
         display: grid;
-        grid-template-columns: repeat(3,1fr);
-        grid-template-rows:  repeat(2,400px);
+        grid-template-columns: repeat(3, 1fr);
+        grid-template-rows: repeat(2, 400px);
         gap: var(--pad);
 
-        &_item{
+        &_item {
             border: 1px solid var(--greyB);
             border-radius: var(--br);
             height: 100%;
             z-index: 2;
+            color: var(--black);
             padding: var(--pad);
             display: flex;
             align-items: flex-end;
             justify-content: flex-start;
             position: relative;
+            overflow: hidden;
             cursor: pointer;
             
-            .h3{
+        
+            .h3 {
                 text-transform: uppercase;
+                position: relative;
+                z-index: 3;
             }
 
-            &.i-1{
-                color: #fff;
+            &.i-1 {
+                *{
+                    color: #fff;
+                }
                 grid-column: span 2;
 
-                background: url('../../../../public/img/habitation/haus.jpg');
-                background-size: cover;
-                background-repeat: no-repeat;
-
-
-
+                // background: url("../../../../public/img/habitation/haus.jpg");
+                // background-size: cover;
+                // background-repeat: no-repeat;
             }
-            &.i-2{
-
+            &.i-2 {
             }
-            &.i-3{
-
+            &.i-3 {
             }
-            &.i-4{
-
+            &.i-4 {
             }
-            &.i-5{
-                color: #fff;
-                background: url('../../../../public/img/habitation/guest.jpg');
-                background-size: cover;
-                background-repeat: no-repeat;
+            &.i-5 {
+                *{
+                    color: #fff;
+                }
+                // background: url("../../../../public/img/habitation/guest.jpg");
+                // background-size: cover;
+                // background-repeat: no-repeat;
             }
 
-            &.counts{
-
-                &::before{
+            
+            
+            &.counts {
+                &::before {
                     content: attr(data-count);
                     position: absolute;
                     right: var(--pad);
@@ -73,8 +76,11 @@
                     border-radius: 50%;
                     border: 1px solid var(--grin);
                     background: #ffffff;
+                    z-index: 3;
                 }
             }
+
+          
         }
     }
 }

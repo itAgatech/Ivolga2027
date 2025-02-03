@@ -5,6 +5,7 @@ import {
     NavDropdown,
 } from "react-bootstrap";
 import "./css/style.css";
+import { NavLink } from "react-router-dom";
 
 export default function Header(params) {
     return (
@@ -23,36 +24,36 @@ export default function Header(params) {
                         id="basic-navbar-nav"
                     >
                         <Nav className="header_nav flex">
-                            <Nav.Link
+                            <NavLink
                                 className="header_link t18"
-                                href="#home"
+                                to="/#habitation"
                             >
                                 Проживание
-                            </Nav.Link>
-                            <Nav.Link
+                            </NavLink>
+                            <NavLink
                                 className="header_link t18"
-                                href="#link"
+                                to="/#rest"
                             >
                                 Отдых
-                            </Nav.Link>
-                            <Nav.Link
+                            </NavLink>
+                            <NavLink
                                 className="header_link t18"
-                                href="/restaurant"
+                                to="/restaurant"
                             >
                                 Ресторан
-                            </Nav.Link>
-                            <Nav.Link
+                            </NavLink>
+                            <NavLink
                                 className="header_link t18"
-                                href="#link"
+                                to="#link"
                             >
                                 Карта
-                            </Nav.Link>
-                            <Nav.Link
+                            </NavLink>
+                            <NavLink
                                 className="header_link t18"
-                                href="#link"
+                                to="/#aboutus"
                             >
-                                Карта
-                            </Nav.Link>
+                                О нас
+                            </NavLink>
                         </Nav>
                     </Navbar.Offcanvas>
                     <Nav.Link

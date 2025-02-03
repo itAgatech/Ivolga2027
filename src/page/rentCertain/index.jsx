@@ -3,6 +3,8 @@ import { Breadcrumb, Container } from "react-bootstrap";
 import { useEffect, useState } from "react";
 import axios from "axios";
 import Title_block from "../../component/title_block";
+import { Specifications } from "../../modules/specifications";
+import "./css/style.css";
 
 export default function RentCertain() {
     const params = useParams();
@@ -74,7 +76,7 @@ export default function RentCertain() {
                         {cat.nameKat}
                     </Breadcrumb.Item>
                     <Breadcrumb.Item active>
-                        {typ.typeName}
+                        {elem.typeName}
                     </Breadcrumb.Item>
                 </Breadcrumb>
             </Container>
@@ -82,7 +84,7 @@ export default function RentCertain() {
             <section className="rentCertain sect-us">
                 <Container className="container-sm ">
                     <Title_block
-                        title={typ.typeName}
+                        title={elem.name}
                         type={"Услуги"}
                         // discription={
                         //     data.type.length > 1 && (
@@ -141,22 +143,134 @@ export default function RentCertain() {
                         </div>
 
                         <div className="child_info-content">
-                            <p className="t16">
-                                {typ.description}
-                            </p>
+                            <div className="child_info-content_text">
+                                <p className="t16">
+                                    {typ.description}
+                                </p>
 
-                            <div>
-                                
+                                <div className="child_info-content_text_infobox ">
+                                    <img
+                                        src="/img/icon/krovat.svg"
+                                        alt="Время размещения"
+                                    />
+                                    <div className="">
+                                        <p className="t16">
+                                            Время заезда: в{" "}
+                                            {typ.check_in}
+                                        </p>
+                                        <p className="t16">
+                                            Время выезда: в{" "}
+                                            {typ.check_out}
+                                        </p>
+                                        <a
+                                            href="http://"
+                                            className="link"
+                                            target="_blank"
+                                            rel="noopener noreferrer"
+                                        >
+                                            правила
+                                            проживания ↗
+                                        </a>
+                                    </div>
+                                </div>
+                                <div className="child_info-content_text_infobox ">
+                                    <img
+                                        src="/img/icon/krovat.svg"
+                                        alt="Время размещения"
+                                    />
+                                    <div className="">
+                                        <p className="t16">
+                                            Вместимость — до{" "}
+                                            {
+                                                typ.capacity
+                                                    .total
+                                            }{" "}
+                                            человек
+                                        </p>
+                                        {typ.capacity
+                                            .sleeping_places !==
+                                            null && (
+                                            <p className="t16">
+                                                Спальных
+                                                мест —{" "}
+                                                {
+                                                    typ
+                                                        .capacity
+                                                        .sleeping_places
+                                                        .min
+                                                }
+                                                -
+                                                {
+                                                    typ
+                                                        .capacity
+                                                        .sleeping_places
+                                                        .max
+                                                }{" "}
+                                                человек
+                                            </p>
+                                        )}
+                                    </div>
+                                </div>
+                                <div className="child_info-content_text_infobox ">
+                                    <img
+                                        src="/img/icon/rub.svg"
+                                        alt="Время размещения"
+                                    />
+                                    <div className="">
+                                        <p className="t16">
+                                            Будни —{" "}
+                                            {
+                                                elem.pricing
+                                                    .weekdays
+                                            }
+                                            
+                                        </p>
+                                        <p className="t16">
+                                            Выходные —{" "}
+                                            {
+                                                elem.pricing
+                                                    .weekends
+                                            }
+                                            {" "}
+                                        </p>
+                                    </div>
+                                </div>
+                                <p className="t16">
+                                    {typ.additional_services.map(
+                                        (e, i) => (
+                                            <>
+                                                {" "}
+                                                {
+                                                    e.description
+                                                }{" "}
+                                                <br />
+                                            </>
+                                        )
+                                    )}
+                                </p>
+                            </div>
+                            <div className="child_info-content_menu flex">
+                                <button className="button">
+                                    ЗАБРОНИРОВАТЬ
+                                </button>
                             </div>
                         </div>
                     </div>
                 </Container>
-
-                <div className="sect-us">
-                    <Container className="container-sm grid -g3">
-                        <img src="" alt="" />
-                    </Container>
-                </div>
+                <Specifications arrSoec={typ.advantages} />
+            </section>
+            <section className="sect-us">
+                <Container className="grid -g4">
+                    {elem.galary.map((e, i) => (
+                        <div
+                            className={`el-set ${
+                                i === 0 ? "-column-2" : ""
+                            }`}
+                        >
+                            <img src={e} alt="" />
+                        </div>
+                    ))}
+                </Container>
             </section>
         </main>
     );

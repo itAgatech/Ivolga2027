@@ -2,6 +2,7 @@ import { Carousel, Container } from "react-bootstrap";
 import "./css/style.css";
 import Title_block from "../title_block";
 import { NavLink } from "react-router-dom";
+import FollowMouseBlock from "../../modules/FollowMouseBlock/FollowMouseBlock";
 
 export default function Habitation(params) {
     return (
@@ -21,34 +22,81 @@ export default function Habitation(params) {
                 />
 
                 <div className="habitation_content">
-                    <div className="habitation_content_item i-1 ">
-                        <h3 className="h3">
-                            комплекс хаус
-                        </h3>
-                    </div>
-                    <div
+                    <FollowMouseBlock
+                        followMouse
+                        className="habitation_content_item i-1 hover_from"
+                        to={"/rent/houseComplex/"}
+                    >
+                        <div>
+                            <h3 className="h3">
+                                комплекс хаус
+                            </h3>
+                            <div className="hover_from_img">
+                                <img
+                                    src="/img/habitation/haus.jpg"
+                                    alt="беседки"
+                                />
+                            </div>
+                        </div>
+                    </FollowMouseBlock>
+
+                    <NavLink
+                        to={`/rent/gazebos/`}
                         data-count="8"
-                        className="habitation_content_item i-2 counts"
+                        className="habitation_content_item i-2 counts hover_in"
                     >
                         <h3 className="h3">беседки</h3>
-                    </div>
-                    <div
+                        <div className="hover_in_img">
+                            <img
+                                src="/img/habitation/besed.jpg"
+                                alt="беседки"
+                            />
+                        </div>
+                    </NavLink>
+                    <NavLink
+                        to={`/rent/bathsSaunas/`}
                         data-count="2"
-                        className="habitation_content_item i-3 counts"
+                        className="habitation_content_item i-3 counts hover_in"
                     >
                         <h3 className="h3">бани и сауны</h3>
-                    </div>
-                    <div
+                        <div className="hover_in_img">
+                            <img
+                                src="/img/habitation/banSauns.jpg"
+                                alt="беседки"
+                            />
+                        </div>
+                    </NavLink>
+                    <NavLink
+                        to={`rent/verandas/`}
                         data-count="1"
-                        className="habitation_content_item i-4 counts"
+                        className="habitation_content_item i-4 counts hover_in"
                     >
                         <h3 className="h3">веранды</h3>
-                    </div>
-                    <NavLink to={`/rent/guest_home/`} className="habitation_content_item i-5 ">
-                        <h3 className="h3">
-                            Гостевые дома
-                        </h3>
+                        <div className="hover_in_img">
+                            <img
+                                src="/img/habitation/verand.jpg"
+                                alt="беседки"
+                            />
+                        </div>
                     </NavLink>
+
+                    <FollowMouseBlock
+                        className="habitation_content_item i-5 hover_from"
+                        followMouse
+                        to={`/rent/guest_home/`}
+                    >
+                        <div >
+                            <h3 className="h3">
+                                Гостевые дома
+                            </h3>
+                            <div className="hover_from_img">
+                                <img
+                                    src="/img/habitation/guest.jpg"
+                                    alt="беседки"
+                                />
+                            </div>
+                        </div>
+                    </FollowMouseBlock>
                 </div>
             </Container>
         </section>

@@ -8,6 +8,11 @@
 # testing
 /coverage
 
+# public
+
+/public/img/
+/public/video
+
 # production
 /build
 

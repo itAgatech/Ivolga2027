@@ -2,6 +2,8 @@
     "rent": {
         "guest_home": {
             "nameKat": "Гостевые дома",
+            "typeTogether": false,
+
             "type": [
                 {
                     "typeTitle": "2_mestniy_dom",
@@ -12,6 +14,10 @@
                             "typeName": "2 местный дом",
                             "title": "dom_1",
                             "name": "дом №1",
+                            "pricing": {
+                                "weekdays": "8000 ₽/ сутки",
+                                "weekends": "14000 ₽/ сутки"
+                            },
                             "previevImg": "/img/rent/gd/1/1.jpg",
                             "galary": [
                                 "/img/rent/gd/1/1.jpg",
@@ -23,8 +29,11 @@
                             "typeTitle": "2_mestniy_dom",
                             "typeName": "2 местный дом",
                             "title": "dom_2",
-
                             "name": "дом №2",
+                            "pricing": {
+                                "weekdays": "8000 ₽/ сутки",
+                                "weekends": "14000 ₽/ сутки"
+                            },
                             "previevImg": "/img/rent/gd/1/1.jpg",
                             "galary": [
                                 "/img/rent/gd/1/1.jpg",
@@ -38,6 +47,10 @@
                             "title": "dom_3",
 
                             "name": "дом №3",
+                            "pricing": {
+                                "weekdays": "8000 ₽/ сутки",
+                                "weekends": "14000 ₽/ сутки"
+                            },
                             "previevImg": "/img/rent/gd/1/1.jpg",
                             "galary": [
                                 "/img/rent/gd/1/1.jpg",
@@ -56,10 +69,7 @@
                             "max": 3
                         }
                     },
-                    "pricing": {
-                        "weekdays": 8000,
-                        "weekends": 14000
-                    },
+
                     "additional_services": [
                         {
                             "description": "Дополнительное место, ночное пребывание (входит завтрак и постельное белье): 500р/в сутки",
@@ -68,6 +78,42 @@
                         {
                             "description": "Дополнительное место, дневное пребывание: 300 р (до 23:00). Продление отдыха: 500 р/в час за домик",
                             "price": 300
+                        }
+                    ],
+                    "advantages": [
+                        {
+                            "nameKat": "Оснащение домика",
+                            "list": [
+                                "Комната",
+                                "Двухспальная кровать",
+                                "Шкаф",
+                                "Зеркало трельяж"
+                            ]
+                        },
+                        {
+                            "nameKat": "Санузел",
+                            "list": [
+                                "Душевая кабина",
+                                "Санузел"
+                            ]
+                        },
+                        {
+                            "nameKat": "Кухня",
+                            "list": [
+                                "Входит завтрак",
+                                "Микроволновая печь",
+                                "Чайник",
+                                "Посуда",
+                                "Стол"
+                            ]
+                        },
+                        {
+                            "nameKat": "Развлечения",
+                            "list": [
+                                "TV",
+                                "Бесплатный доступ WI-FI",
+                                "Мангальная зона"
+                            ]
                         }
                     ]
                 },
@@ -79,8 +125,11 @@
                             "typeTitle": "4_8_mestniy_dom",
                             "typeName": "4-8 местный дом",
                             "title": "dom_2",
-
                             "name": "дом №2",
+                            "pricing": {
+                                "weekdays": "8000 ₽/ сутки",
+                                "weekends": "14000 ₽/ сутки"
+                            },
                             "previevImg": "/img/rent/gd/1/1.jpg",
                             "galary": [
                                 "/img/rent/gd/1/1.jpg",
@@ -99,10 +148,7 @@
                             "max": 3
                         }
                     },
-                    "pricing": {
-                        "weekdays": 8000,
-                        "weekends": 14000
-                    },
+
                     "additional_services": [
                         {
                             "description": "Дополнительное место, ночное пребывание (входит завтрак и постельное белье): 500р/в сутки",
@@ -116,9 +162,352 @@
                 }
             ]
         },
-        "gazebos": {},
-        "bathsSaunas": {},
-        "verandas": {},
+        "gazebos": {
+            "nameKat": "Беседки",
+            "typeTogether": false,
+
+            "type": [
+                {
+                    "typeTitle": "na_6_chelovek",
+                    "typeName": "на 6 человек",
+                    "list": [
+                        {
+                            "typeTitle": "na_6_chelovek",
+                            "typeName": "на 6 человек",
+                            "title": "besedka_1",
+                            "name": "Беседка №1",
+                            "pricing": {
+                                "weekdays": "5000 ₽/ сутки",
+                                "weekends": "5000 ₽/ сутки"
+                            },
+                            "previevImg": "/img/rent/besedki/1/1.jpg",
+                            "galary": [
+                                "/img/rent/gd/1/1.jpg",
+                                "/img/rent/gd/1/2.jpg",
+                                "/img/rent/gd/1/3.jpg"
+                            ]
+                        }
+                    ],
+                    "description": "На территории нашей базы отдыха существует 10 комфортабельных и вместительных беседок. Вместимость каждой до 15 человек",
+                    "check_in": "10:00",
+                    "check_out": "22:00",
+                    "capacity": {
+                        "total": 6,
+                        "sleeping_places": null
+                    },
+
+                    "additional_services": [
+                        {
+                            "description": "Дополнительное место: 200 р (до 22:00). ",
+                            "price": 200
+                        }
+                    ],
+                    "advantages": [
+                        {
+                            "nameKat": "Оснащение",
+                            "list": [
+                                "Беседка",
+                                "Застекление",
+                                "Освещение"
+                            ]
+                        },
+                        {
+                            "nameKat": "Санузел",
+                            "list": ["Отсутствует"]
+                        },
+                        {
+                            "nameKat": "   Удобства",
+                            "list": ["Столы", "Лавочки"]
+                        },
+                        {
+                            "nameKat": "Развлечения",
+                            "list": [
+                                "Детские площадки",
+                                "Мангальная зона"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "typeTitle": "na_15_chelovek",
+                    "typeName": "на 15 человек",
+                    "list": [
+                        {
+                            "typeTitle": "na_15_chelovek",
+                            "typeName": "на 15 человек",
+                            "title": "besedka_2",
+
+                            "name": "беседка №2",
+                            "pricing": {
+                                "weekdays": "8000 ₽/ сутки",
+                                "weekends": "14000 ₽/ сутки"
+                            },
+                            "previevImg": "/img/rent/gd/1/1.jpg",
+                            "galary": [
+                                "/img/rent/gd/1/1.jpg",
+                                "/img/rent/gd/1/2.jpg",
+                                "/img/rent/gd/1/3.jpg"
+                            ]
+                        }
+                    ],
+                    "description": "Уютный двухместный дом с большой просторной гостиной и кухонным уголком и камином. Комната с большой двуспальной кроватью, есть лоджия для малыша. У домика есть отдельная мангальная зона.",
+                    "check_in": "14:00",
+                    "check_out": "12:00",
+                    "capacity": {
+                        "total": 6,
+                        "sleeping_places": {
+                            "min": 2,
+                            "max": 3
+                        }
+                    },
+
+                    "additional_services": [
+                        {
+                            "description": "Дополнительное место, ночное пребывание (входит завтрак и постельное белье): 500р/в сутки",
+                            "price": 500
+                        },
+                        {
+                            "description": "Дополнительное место, дневное пребывание: 300 р (до 23:00). Продление отдыха: 500 р/в час за домик",
+                            "price": 300
+                        }
+                    ]
+                }
+            ]
+        },
+        "bathsSaunas": {
+            "nameKat": "Бани и сауны",
+            "typeTogether": true,
+            "type": [
+                {
+                    "typeTitle": "baths",
+                    "typeName": "Бани и сауны",
+                    "list": [
+                        {
+                            "typeTitle": "baths",
+                            "typeName": "Русская баня",
+                            "title": "russ_ban",
+                            "name": "Русская баня",
+                            "pricing": {
+                                "weekdays": "1500 ₽/час",
+                                "weekends": "1500 ₽/час"
+                            },
+                            "previevImg": "/img/rent/bathsSaunas/ban/rusban/1.jpg",
+                            "galary": [
+                                "/img/rent/gd/1/1.jpg",
+                                "/img/rent/gd/1/2.jpg",
+                                "/img/rent/gd/1/3.jpg"
+                            ]
+                        }
+                    ],
+                    "description": "Уютный двухместный дом с большой просторной гостиной и кухонным уголком и камином. Комната с большой двуспальной кроватью, есть лоджия для малыша. У домика есть отдельная мангальная зона.",
+                    "check_in": "14:00",
+                    "check_out": "12:00",
+                    "capacity": {
+                        "total": 6,
+                        "sleeping_places": {
+                            "min": 2,
+                            "max": 3
+                        }
+                    },
+
+                    "additional_services": [
+                        {
+                            "description": "Дополнительное место, ночное пребывание (входит завтрак и постельное белье): 500р/в сутки",
+                            "price": 500
+                        },
+                        {
+                            "description": "Дополнительное место, дневное пребывание: 300 р (до 23:00). Продление отдыха: 500 р/в час за домик",
+                            "price": 300
+                        }
+                    ],
+                    "advantages": [
+                        {
+                            "nameKat": "Оснащение домика",
+                            "list": [
+                                "Комната",
+                                "Двухспальная кровать",
+                                "Шкаф",
+                                "Зеркало трельяж"
+                            ]
+                        },
+                        {
+                            "nameKat": "Санузел",
+                            "list": [
+                                "Душевая кабина",
+                                "Санузел"
+                            ]
+                        },
+                        {
+                            "nameKat": "Кухня",
+                            "list": [
+                                "Входит завтрак",
+                                "Микроволновая печь",
+                                "Чайник",
+                                "Посуда",
+                                "Стол"
+                            ]
+                        },
+                        {
+                            "nameKat": "Развлечения",
+                            "list": [
+                                "TV",
+                                "Бесплатный доступ WI-FI",
+                                "Мангальная зона"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "typeTitle": "saunas",
+                    "typeName": "Бани и сауны",
+                    "list": [
+                        {
+                            "typeTitle": "saunas",
+                            "typeName": "Бани и сауны",
+                            "title": "sauna",
+                            "name": "Сауна",
+                            "pricing": {
+                                "weekdays": "2000 ₽/час",
+                                "weekends": "2000 ₽/час"
+                            },
+                            "previevImg": "/img/rent/gd/1/1.jpg",
+                            "galary": [
+                                "/img/rent/gd/1/1.jpg",
+                                "/img/rent/gd/1/2.jpg",
+                                "/img/rent/gd/1/3.jpg"
+                            ]
+                        }
+                    ],
+                    "description": "Уютный двухместный дом с большой просторной гостиной и кухонным уголком и камином. Комната с большой двуспальной кроватью, есть лоджия для малыша. У домика есть отдельная мангальная зона.",
+                    "check_in": "14:00",
+                    "check_out": "12:00",
+                    "capacity": {
+                        "total": 6,
+                        "sleeping_places": {
+                            "min": 2,
+                            "max": 3
+                        }
+                    },
+
+                    "additional_services": [
+                        {
+                            "description": "Дополнительное место, ночное пребывание (входит завтрак и постельное белье): 500р/в сутки",
+                            "price": 500
+                        },
+                        {
+                            "description": "Дополнительное место, дневное пребывание: 300 р (до 23:00). Продление отдыха: 500 р/в час за домик",
+                            "price": 300
+                        }
+                    ],
+                    "advantages": [
+                        {
+                            "nameKat": "Оснащение домика",
+                            "list": [
+                                "Комната",
+                                "Двухспальная кровать",
+                                "Шкаф",
+                                "Зеркало трельяж"
+                            ]
+                        },
+                        {
+                            "nameKat": "Санузел",
+                            "list": [
+                                "Душевая кабина",
+                                "Санузел"
+                            ]
+                        },
+                        {
+                            "nameKat": "Кухня",
+                            "list": [
+                                "Входит завтрак",
+                                "Микроволновая печь",
+                                "Чайник",
+                                "Посуда",
+                                "Стол"
+                            ]
+                        },
+                        {
+                            "nameKat": "Развлечения",
+                            "list": [
+                                "TV",
+                                "Бесплатный доступ WI-FI",
+                                "Мангальная зона"
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        "verandas": {
+            "nameKat": "Веранды",
+            "typeTogether": false,
+
+            "type": [
+                {
+                    "typeTitle": "verandas",
+                    "typeName": "Веранды",
+                    "list": [
+                        {
+                            "typeTitle": "verandas",
+                            "typeName": "Веранда №1",
+                            "title": "veranda_1",
+                            "name": "Веранда №1 ",
+                            "pricing": {
+                                "weekdays": "6000 ₽/ сутки",
+                                "weekends": "14000 ₽/ сутки"
+                            },
+                            "previevImg": "/img/rent/verandas/1/1.jpg",
+                            "galary": [
+                                "/img/rent/verandas/1/1.jpg",
+                                "/img/rent/gd/1/2.jpg",
+                                "/img/rent/gd/1/3.jpg"
+                            ]
+                        }
+                    ],
+                    "description": "На территории нашей базы отдыха существует 10 комфортабельных и вместительных беседок. Вместимость каждой до 15 человек",
+                    "check_in": "10:00",
+                    "check_out": "22:00",
+                    "capacity": {
+                        "total": 6,
+                        "sleeping_places": null
+                    },
+
+                    "additional_services": [
+                        {
+                            "description": "Дополнительное место: 200 р (до 22:00). ",
+                            "price": 200
+                        }
+                    ],
+                    "advantages": [
+                        {
+                            "nameKat": "Оснащение",
+                            "list": [
+                                "Беседка",
+                                "Застекление",
+                                "Освещение"
+                            ]
+                        },
+                        {
+                            "nameKat": "Санузел",
+                            "list": ["Отсутствует"]
+                        },
+                        {
+                            "nameKat": "   Удобства",
+                            "list": ["Столы", "Лавочки"]
+                        },
+                        {
+                            "nameKat": "Развлечения",
+                            "list": [
+                                "Детские площадки",
+                                "Мангальная зона"
+                            ]
+                        }
+                    ]
+                }
+              
+            ]
+        },
         "houseComplex": {}
-    }
+    },
+    "restaurant":{}
 }

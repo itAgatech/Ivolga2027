@@ -24,7 +24,9 @@
             }
 
             &.i-1{
-                color: #fff;
+                *{
+                    color: #fff;
+                }
                 grid-column: span 3;
 
                 background: url('../../../../public/img/banquet/gl.jpg');

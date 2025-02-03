@@ -24,7 +24,6 @@
   text-transform: uppercase;
 }
 .banquet_content_item.i-1 {
-  color: #fff;
   grid-column: span 3;
   background: url("../../../../public/img/banquet/gl.jpg");
   background-size: cover;
@@ -33,6 +32,9 @@
   flex-direction: column;
   justify-content: center;
   border: none;
+}
+.banquet_content_item.i-1 * {
+  color: #fff;
 }
 .banquet_content_item.i-1 .t28 {
   margin-top: 20px;

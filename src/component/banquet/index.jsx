@@ -2,6 +2,7 @@ import { Carousel, Container } from "react-bootstrap";
 import "./css/style.css";
 import { NavLink } from "react-router-dom";
 import Title_block from "../title_block";
+import FollowMouseBlock from "../../modules/FollowMouseBlock/FollowMouseBlock";
 
 export default function Banquet(params) {
     return (
@@ -26,18 +27,23 @@ export default function Banquet(params) {
                 />
 
                 <div className="banquet_content">
-                    <NavLink
+                    <FollowMouseBlock
                         to={"/restaurant"}
                         className="banquet_content_item i-1 flex"
+                        followMouse
                     >
-                        <h3 className="h2">
-                            к вашим услугам <br /> уютный
-                            ресторан
-                        </h3>
-                        <p className="t28">
-                            Вместительностью до 100 человек
-                        </p>
-                    </NavLink>
+                        <div>
+                            <h3 className="h2">
+                                к вашим услугам <br />{" "}
+                                уютный ресторан
+                            </h3>
+                            <p className="t28">
+                                Вместительностью до 100
+                                человек
+                            </p>
+                        </div>
+                    </FollowMouseBlock>
+
                     <div className="banquet_content_item i-2">
                         <h3 className="h3">свадьбы</h3>
                     </div>

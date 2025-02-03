@@ -32,9 +32,9 @@ export default function Hellow(params) {
                         </div>
                     </Carousel.Item>
                 </Carousel>
-                <div className="button flex hellow_cirle">
+                <NavLink to={'/#habitation'} className="button flex hellow_cirle">
                 выбрать <br /> дом
-                </div>
+                </NavLink>
                 <a href="" className="hellow_gomap_yan flex t26">
                 яндекс карта
                 </a>
