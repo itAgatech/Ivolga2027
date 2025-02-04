@@ -19,6 +19,7 @@
   justify-content: flex-start;
   position: relative;
   cursor: pointer;
+  overflow: hidden;
 }
 .banquet_content_item .h3 {
   text-transform: uppercase;

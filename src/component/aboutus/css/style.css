@@ -1,8 +1,6 @@
+@charset "UTF-8";
 .aboutus_content {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  grid-template-rows: 324px;
-  gap: var(--pad);
+  position: relative;
 }
 .aboutus_content_item {
   border-radius: var(--br);
@@ -16,6 +14,7 @@
   flex-direction: column;
   cursor: pointer;
   color: #fff;
+  min-height: 550px;
   background: url("../../../../public/img/aboutus/2.jpg");
   background-size: cover;
   background-repeat: no-repeat;
@@ -43,4 +42,40 @@
   background: url("../../../../public/img/aboutus/1.jpg");
   background-size: cover;
   background-repeat: no-repeat;
+}
+.aboutus_slider {
+  display: flex;
+  position: relative;
+}
+.aboutus_slider_item {
+  padding-right: 20px;
+  min-height: 550px;
+}
+.aboutus_slider_item_vidos {
+  height: 550px;
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  border-radius: var(--br);
+}
+.aboutus_slider_arrow {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  display: flex;
+  justify-content: space-between;
+}
+.aboutus_slider_arrow_item {
+  height: 100%;
+  width: 10%;
+  pointer-events: all;
+}
+.aboutus_slider_arrow_item.hovered.left::after {
+  content: "← ";
+}
+.aboutus_slider_arrow_item.hovered.right::after {
+  content: " →";
 }/*# sourceMappingURL=style.css.map */

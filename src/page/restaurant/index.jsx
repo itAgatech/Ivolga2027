@@ -51,7 +51,7 @@ export default function Restaurant(params) {
                                             name="restaurant"
                                             id="restaurant-r"
                                             defaultChecked={
-                                                restaran ==
+                                                restaran ===
                                                 0
                                             }
                                         />
@@ -66,7 +66,7 @@ export default function Restaurant(params) {
                                             name="restaurant"
                                             id="restaurant-s"
                                             defaultChecked={
-                                                restaran ==
+                                                restaran ===
                                                 1
                                             }
                                             disabled
@@ -83,7 +83,7 @@ export default function Restaurant(params) {
                                             id="restaurant-b"
                                             disabled
                                             defaultChecked={
-                                                restaran ==
+                                                restaran ===
                                                 2
                                             }
                                         />
@@ -99,7 +99,7 @@ export default function Restaurant(params) {
                                             id="restaurant-k"
                                             disabled
                                             defaultChecked={
-                                                restaran ==
+                                                restaran ===
                                                 3
                                             }
                                         />

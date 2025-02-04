@@ -1,82 +1,151 @@
 import { Carousel, Container } from "react-bootstrap";
 import "./css/style.css";
 import Title_block from "../title_block";
-
+import Slider from "react-slick";
+import { useRef } from "react";
+import "slick-carousel/slick/slick.css";
+import "slick-carousel/slick/slick-theme.css";
+import { FollowMouseBlockSkin } from "../../modules/FollowMouseBlock/FollowMouseBlock";
+const video = [
+    {
+        url: "/video/4.webm",
+        urlB: "/video/4.MOV",
+    },
+    {
+        url: "/video/5.webm",
+        urlB: "/video/5.MOV",
+    },
+    {
+        url: "/video/6.webm",
+        urlB: "/video/6.MOV",
+    },
+    {
+        url: "/video/7.webm",
+        urlB: "/video/7.MOV",
+    },
+    {
+        url: "/video/8.webm",
+        urlB: "/video/8.MOV",
+    },
+    {
+        url: "/video/9.webm",
+        urlB: "/video/9.MOV",
+    },
+];
 export default function Aboutus(params) {
+    const sliderRef = useRef(null);
+
+
+    const goToNext = () => {
+        sliderRef.current.slickNext();
+    };
+
+    const goToPrev = () => {
+        sliderRef.current.slickPrev();
+    };
+    const settings = {
+        dots: false,
+        infinite: true,
+        speed: 500,
+        slidesToShow: 4,
+        slidesToScroll: 1,
+        draggable: true,
+        responsive: [
+            {
+                breakpoint: 1000,
+                settings: {
+                    slidesToShow: 2,
+                    slidesToScroll: 1,
+                },
+            },
+            {
+                breakpoint: 768,
+                settings: {
+                    slidesToShow: 1,
+                    slidesToScroll: 1,
+                },
+            },
+        ],
+    };
     return (
         <section id="aboutus" className="aboutus sect-basa">
             <Container className="container-sm">
-                    <Title_block
-                        title={
-                            <>
-                                <span>
-                                    База отдыха “Иволга”
-                                </span>{" "}
-                                - это <br />
-                                сочетание неповторимой{" "}
-                                <br />
-                                красоты Волги <br />
-                            </>
-                        }
-                        discription={
-                            <p className="t16 flex">
-                                <span>
-                                    Территория базы
-                                    находится в окружении
-                                    соснового бора:
-                                    чистейший воздух,
-                                    тишина, прекрасные
-                                    лесные пейзажи и 10
-                                    метров до берега реки. А
-                                    какой у нас вид на
-                                    Волгу!
-                                </span>
-                                <span>
-                                    Этой красотой можно
-                                    любоваться бесконечно! И
-                                    в любое время года!
-                                    Поэтому, Иволга,
-                                    является излюбленным
-                                    местом отдыха горожан и
-                                    гостей нашего города!
-                                </span>
-                            </p>
-                        }
-                        type={'О нас'}
-                    />
-                  
-
-
+                <Title_block
+                    title={
+                        <>
+                            <span>
+                                База отдыха “Иволга”
+                            </span>{" "}
+                            - это <br />
+                            сочетание неповторимой <br />
+                            красоты Волги <br />
+                        </>
+                    }
+                    discription={
+                        <p className="t16 flex">
+                            <span>
+                                Территория базы находится в
+                                окружении соснового бора:
+                                чистейший воздух, тишина,
+                                прекрасные лесные пейзажи и
+                                10 метров до берега реки. А
+                                какой у нас вид на Волгу!
+                            </span>
+                            <span>
+                                Этой красотой можно
+                                любоваться бесконечно! И в
+                                любое время года! Поэтому,
+                                Иволга, является излюбленным
+                                местом отдыха горожан и
+                                гостей нашего города!
+                            </span>
+                        </p>
+                    }
+                    type={"О нас"}
+                />
                 <div className="aboutus_content">
-                    <div className="aboutus_content_item i-1">
-                        <h3 className="h3">РАСПОЛОЖЕНИЕ</h3>
-                        <p className="t16">
-                            Расположен в черте города в
-                            Заволжском районе г.Ульяновска
-                        </p>
-                    </div>
-                    <div className="aboutus_content_item i-2">
-                        <h3 className="h3">досуг</h3>
-                        <p className="t16">
-                            Свой собственный пляж на берегу
-                            р. Волги
-                        </p>
-                    </div>
-                    <div className="aboutus_content_item i-3">
-                        <h3 className="h3">досуг</h3>
-                        <p className="t16">
-                            Свой собственный пляж на берегу
-                            р. Волги
-                        </p>
-                    </div>
-                    <div className="aboutus_content_item i-4">
-                        <h3 className="h3">досуг</h3>
-                        <p className="t16">
-                            Свой собственный пляж на берегу
-                            р. Волги
-                        </p>
+                <Slider
+                    ref={sliderRef}
+                    {...settings}
+                    className="aboutus_slider"
+                >
+                    {video.map((e, i) => (
+                        <div
+                            className="aboutus_slider_item"
+                            key={i}
+                        >
+                            <video className="aboutus_slider_item_vidos" controls>
+                                <source
+                                    src={e.url}
+                                    type="video/webm"
+                                />
+                                <source
+                                    src={e.urlB}
+                                    type="video/MOV"
+                                />
+                                Ваш браузер не поддерживает
+                                видео.
+                            </video>
+                        </div>
+                    ))}
+                   
+                </Slider>
+                <div className="aboutus_slider_arrow">
+                        <FollowMouseBlockSkin onClick={goToPrev} followMouse className="aboutus_slider_arrow_item left"><div></div></FollowMouseBlockSkin>
+                        <FollowMouseBlockSkin onClick={goToNext} followMouse className="aboutus_slider_arrow_item right"><div></div></FollowMouseBlockSkin>
                     </div>
                 </div>
+               
+                {/* <div key={i} className="aboutus_content_item i-1">
+                                <h3 className="h3">
+                                    РАСПОЛОЖЕНИЕ
+                                </h3>
+                                <p className="t16">
+                                    Расположен в черте
+                                    города в Заволжском
+                                    районе г.Ульяновска
+                                </p>
+                            </div> */}
             </Container>
         </section>
     );

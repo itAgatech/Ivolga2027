@@ -44,14 +44,32 @@ export default function Banquet(params) {
                         </div>
                     </FollowMouseBlock>
 
-                    <div className="banquet_content_item i-2">
+                    <div className="banquet_content_item i-2 hover_in">
                         <h3 className="h3">свадьбы</h3>
+                        <div className="hover_in_img">
+                            <img
+                                src="/img/banquet/swadb.jpg"
+                                alt="беседки"
+                            />
+                        </div>
                     </div>
-                    <div className="banquet_content_item i-3">
+                    <div className="banquet_content_item i-3 hover_in">
                         <h3 className="h3">банкеты</h3>
+                        <div className="hover_in_img">
+                            <img
+                                src="/img/banquet/banket.jpg"
+                                alt="беседки"
+                            />
+                        </div>
                     </div>
-                    <div className="banquet_content_item i-4">
+                    <div className="banquet_content_item i-4 hover_in">
                         <h3 className="h3"> корпоративы</h3>
+                        <div className="hover_in_img">
+                            <img
+                                src="/img/banquet/korp.jpg"
+                                alt="беседки"
+                            />
+                        </div>
                     </div>
                 </div>
             </Container>

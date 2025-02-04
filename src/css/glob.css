@@ -12183,7 +12183,6 @@ a {
   gap: var(--pad);
 }
 .child_info .button {
-  border-radius: 20px;
   min-width: 250px;
 }
 
@@ -12294,7 +12293,9 @@ a {
   transform: translateZ(0);
 }
 .hover_in:hover .h3 {
+  transition: 300ms;
   color: #fff;
+  z-index: 3;
 }
 .hover_in:hover::before {
   opacity: 0.8;
@@ -12327,4 +12328,14 @@ a {
 }
 .hover_from:hover::before {
   opacity: 0.8;
+}
+
+.inp_t {
+  padding: 20px;
+  border-radius: var(--br);
+  resize: none;
+}
+.inp_t:focus, .inp_t:focus-visible {
+  border-color: var(--grin);
+  box-shadow: var(--grin);
 }/*# sourceMappingURL=glob.css.map */

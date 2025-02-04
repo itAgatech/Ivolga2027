@@ -5,11 +5,12 @@ const AppContext = createContext();
 
 // Создаем провайдер контекста
 export const AppProvider = ({ children }) => {
-    const [someState, setSomeState] = useState(null);
+    const [modalShow, setModalShow] = useState(false);
+    const [formTheme, setFormTheme] = useState('');
     const [mousePosition, setMousePosition] = useState({ x: 0, y: 0 });
 
     return (
-        <AppContext.Provider value={{ someState, setSomeState, mousePosition, setMousePosition }}>
+        <AppContext.Provider value={{ formTheme, setFormTheme, modalShow, setModalShow, mousePosition, setMousePosition }}>
             {children}
         </AppContext.Provider>
     );

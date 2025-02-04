@@ -1,10 +1,11 @@
 .aboutus {
+    $minHight:550px;
     &_content {
-        display: grid;
-        grid-template-columns: repeat(4, 1fr);
-        grid-template-rows: 324px ;
-        gap: var(--pad);
-
+        // display: grid;
+        // grid-template-columns: repeat(4, 1fr);
+        // grid-template-rows: 324px ;
+        // gap: var(--pad);
+        position: relative;
         &_item {
             // border: 1px solid var(--greyB);
             border-radius: var(--br);
@@ -18,7 +19,8 @@
             flex-direction: column;
             cursor: pointer;
             color: #fff;
-
+            min-height: $minHight;
+            
             &::before{
                 content: url(../../../../public/img/aboutus/Polygon.svg);
                 position: absolute;
@@ -56,6 +58,50 @@
             &.i-3 {
             }
             &.i-4 {
+            }
+        }
+    }
+
+    &_slider{
+        display: flex;
+
+        position: relative;
+        &_item{
+            padding-right: 20px;
+            min-height: $minHight;
+
+            &_vidos{
+                height: $minHight;
+                width: 100%;
+                object-fit: cover;
+                border-radius: var(--br);
+            }
+        }
+
+
+        &_arrow{
+            position: absolute;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            display: flex;
+            justify-content: space-between;
+            &_item{
+                height: 100%;
+                width: 10%;
+                pointer-events: all;
+                // background: #000;
+
+                &.hovered.left::after{
+
+                    content: "← ";
+                }
+
+                &.hovered.right::after{
+                    content: " →";
+                }
             }
         }
     }

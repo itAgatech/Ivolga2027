@@ -25,3 +25,16 @@ See the section about [running tests](https://facebook.github.io/create-react-ap
 # На случай конфликта версий
 ## react-image-gallery
 --legacy-peer-deps
+
+## Используемые технологии/библеотеки
+
+*  "@react-input/mask": "^2.0.4",
+*   "axios": "^1.7.9",
+*   "bootstrap": "^5.3.3",
+*   "cra-template": "1.2.0",
+*   "react": "^19.0.0",
+*   "react-bootstrap": "^2.10.9",
+*   "react-dom": "^19.0.0",
+*   "react-router-dom": "^7.1.3",
+*   "react-scripts": "5.0.1",
+*   "react-slick": "^0.30.3"

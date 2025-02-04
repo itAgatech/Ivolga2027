@@ -233,7 +233,7 @@ a {
 
 
     .button{
-        border-radius: 20px;
+        // border-radius: 20px;
         min-width: 250px;
     }
 }
@@ -356,7 +356,9 @@ a {
         }
 
         .h3{
+            transition: 300ms;
             color: #fff;
+            z-index: 3;
         }
 
         &::before{
@@ -404,5 +406,17 @@ a {
             
             opacity: 0.8;
         }
+    }
+}
+
+
+.inp_t{
+    padding: 20px;
+    border-radius: var(--br);
+    resize: none;
+
+    &:focus,&:focus-visible{
+        border-color: var(--grin);
+        box-shadow: var(--grin);
     }
 }

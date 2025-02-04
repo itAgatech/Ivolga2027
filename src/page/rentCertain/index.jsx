@@ -5,10 +5,13 @@ import axios from "axios";
 import Title_block from "../../component/title_block";
 import { Specifications } from "../../modules/specifications";
 import "./css/style.css";
+import { useAppContext } from "../../route/Context";
+import ModalForm from "../../modules/popup";
 
 export default function RentCertain() {
     const params = useParams();
-    console.log(params);
+    const { formTheme, setFormTheme, modalShow, setModalShow } = useAppContext(); // Используем контекст
+    
 
     const [data, setData] = useState(null);
     const [cat, setCat] = useState(null);
@@ -238,19 +241,19 @@ export default function RentCertain() {
                                 <p className="t16">
                                     {typ.additional_services.map(
                                         (e, i) => (
-                                            <>
-                                                {" "}
+                                            < >
+                                               <span key={i}> {" "}
                                                 {
                                                     e.description
                                                 }{" "}
-                                                <br />
+                                                <br /></span>
                                             </>
                                         )
                                     )}
                                 </p>
                             </div>
                             <div className="child_info-content_menu flex">
-                                <button className="button">
+                                <button onClick={()=>setModalShow(true)} className="button">
                                     ЗАБРОНИРОВАТЬ
                                 </button>
                             </div>
@@ -259,10 +262,13 @@ export default function RentCertain() {
                 </Container>
                 <Specifications arrSoec={typ.advantages} />
             </section>
+            <ModalForm  show={modalShow}
+        onHide={() => setModalShow(false)}/>
             <section className="sect-us">
                 <Container className="grid -g4">
                     {elem.galary.map((e, i) => (
                         <div
+                        key={i}
                             className={`el-set ${
                                 i === 0 ? "-column-2" : ""
                             }`}

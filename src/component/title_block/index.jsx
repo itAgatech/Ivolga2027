@@ -1,6 +1,5 @@
 export default function Title_block({title, type, discription}) {
     return (
-        <section>
             <div className="title flex">
                 <div className="title_text flex">
                     <h2  className="h2">
@@ -11,6 +10,5 @@ export default function Title_block({title, type, discription}) {
 
                 <p className="t20">{type}</p>
             </div>
-        </section>
     );
 }
