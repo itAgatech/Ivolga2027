@@ -1,14 +1,39 @@
-.header{
+.header {
     margin: 13px 0;
-    &_tel{
-        font-family: 'OrchideaPro-Bold', sans-serif;
+    &_tel {
+        font-family: "OrchideaPro-Bold", sans-serif;
         font-weight: 700;
-        line-height: 18.4px;
-        
+
         padding: 13px 27px !important;
+        @media only screen and (max-width: 640px) {
+            span{
+                display: none;
+            }
+            padding:10px 15px !important;
+            border-radius: 50%;
+            &::before{
+                content: url(../../../../public/img/icon/tel.svg);
+                display: flex;
+                align-items: center;
+                justify-content: center;
+
+                width: 20px;
+                height: auto;
+                transition: 300ms;
+            }
+
+            &:hover{
+                &::before{
+                    filter: brightness(2.5) opacity(3.5);
+                }
+            }
+        }
+
+        @media only screen and (max-width: 500px) {
+        }
     }
 
-    &_link{
+    &_link {
         color: #ffffff;
 
         font-weight: 500;
@@ -19,39 +44,77 @@
 
         transition: 300ms;
 
-        &:hover{
+        &:hover {
             color: var(--grin);
         }
-
+        @media only screen and (max-width: 1400px) {
+            color: var(--blac);
+        }
     }
-    &_nav{
+    &_nav {
         gap: 70px;
         justify-content: flex-end;
     }
-    &_logo{
+    &_logo {
         position: absolute;
         left: 0;
         top: -28px;
 
-        img{
+        img {
             width: 209.22px;
             height: 129px;
-            
-
         }
+    }
 
-    }
-    
-    &_menu{
+    &_menu {
         margin-right: 70px;
+
+        @media only screen and (max-width: 1400px) {
+            justify-content: center;
+
+            // &::before{
+            //     content: url(../../../../public/logo.png);
+            // }
+        }
     }
-    .container{
+    &_contact {
+        &_soc {
+            display: none;
+            @media only screen and (max-width: 1400px) {
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    }
+    .container {
         background: var(--greyB);
-        padding:15px 64px ;
+        padding: 15px 64px;
         position: relative;
         border-radius: 12px;
 
         justify-content: flex-end;
         gap: 70px;
+
+        @media only screen and (max-width: 1200px) {
+            padding: 15px 20px;
+            gap: 25px;
+        }
+        @media only screen and (max-width: 767px) {
+            // padding: 7px 10px;
+        }
     }
+    @media only screen and (max-width: 1400px) {
+        .navbar-toggler{
+            border: none;
+            span{
+                display: none;
+            }
+            &::before{
+                content: 'Меню';
+                color: #ffffff;
+            }
+        }
+    }
+    
 }

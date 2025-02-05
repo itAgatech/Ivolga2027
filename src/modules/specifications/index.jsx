@@ -12,7 +12,7 @@ export function Specifications({ arrSoec }) {
                             <ul>
                                 {e.list.map(
                                     (item, index) => (
-                                        <li className="specifications_list_item" key={index}>
+                                        <li className="specifications_list_item t16" key={index}>
                                             {item}
                                         </li>
                                     )

@@ -3,12 +3,20 @@
   border: 1px solid var(--greyB);
   border-radius: var(--br);
   align-items: start;
+  justify-content: space-around;
   gap: var(--pad);
+}
+@media only screen and (max-width: 991px) {
+  .specifications .container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    padding: var(--pad);
+  }
 }
 .specifications_title {
   color: var(--greyU);
   margin-bottom: var(--pad);
 }
 .specifications_list_item {
-  min-width: 300px;
+  margin-bottom: 5px;
 }/*# sourceMappingURL=style.css.map */

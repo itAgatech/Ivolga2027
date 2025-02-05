@@ -24,6 +24,13 @@
   left: var(--mouse-x);
   top: var(--mouse-y);
   color: var(--black);
+  font-size: clamp(12px, 2vw + 2px, 16px);
+}
+@media only screen and (max-width: 575px) {
+  .block.hovered::after {
+    width: 80px;
+    height: 80px;
+  }
 }
 
 .block.hovered::after {

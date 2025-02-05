@@ -35,11 +35,15 @@ export default function Hellow(params) {
                 <NavLink to={'/#habitation'} className="button flex hellow_cirle">
                 выбрать <br /> дом
                 </NavLink>
-                <a href="" className="hellow_gomap_yan flex t26">
+                <a href="" className="hellow_gomap_yan flex ">
+                <span className="t26">
                 яндекс карта
+                </span>
                 </a>
-                <NavLink to={'interact_carta'} className="button flex hellow_gomap_interact t26">
-                    Интерактивная карта
+                <NavLink to={'interact_carta'} className="button flex hellow_gomap_interact ">
+                    <span className="t26">
+                     карта турбазы
+                    </span>
                 </NavLink>
             </Container>
         </section>

@@ -21,7 +21,7 @@ export default function Footer(params) {
                             className={
                                 "footer_sitemap_link_item"
                             }
-                            to={""}
+                            to={"/#habitation"}
                         >
                             Проживание
                         </NavLink>
@@ -45,7 +45,7 @@ export default function Footer(params) {
                             className={
                                 "footer_sitemap_link_item"
                             }
-                            to={""}
+                            to={"/#rest"}
                         >
                             Отдых
                         </NavLink>
@@ -53,9 +53,9 @@ export default function Footer(params) {
                             className={
                                 "footer_sitemap_link_item"
                             }
-                            to={""}
+                            to={"/#aboutus"}
                         >
-                            Контакты
+                            О нас
                         </NavLink>
                     </Nav>
 

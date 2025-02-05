@@ -1,13 +1,72 @@
 import { Breadcrumb, Container } from "react-bootstrap";
 import "./css/style.css";
 import Title_block from "../../component/title_block";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { Specifications } from "../../modules/specifications";
+import axios from "axios";
+import { useLocation } from "react-router-dom";
 
-export default function Restaurant(params) {
-    const [restaran, setrestaran] = useState(0);
+export default function Restaurant() {
+    const location = useLocation();
 
-    
+    const [restaran, setrestaran] = useState("#restaurant");
+    const [data, setData] = useState(null);
+    const [item, setItem] = useState(null);
+    const [menu, setMenu] = useState(null);
+
+    useEffect(() => {
+        if (data !== null) {
+            setItem(
+                data.filter((el) => el.url === restaran)[0]
+            );
+        } else {
+            axios
+                .get("/data/dbRestor.json")
+                .then((response) => {
+                    const hash = location.hash;
+                    console.log(hash);
+                    
+                    setData(response.data.celebrations);
+                    if (hash) {
+                        setrestaran(hash)
+                        setItem(
+                            response.data.celebrations.filter(
+                                (el) => el.url === hash
+                            )[0]
+                        );
+                    } else {
+                        setItem(
+                            response.data.celebrations.filter(
+                                (el) => el.url === restaran
+                            )[0]
+                        );
+                    }
+
+                    setMenu(response.data.menu);
+                })
+                .catch((error) => {
+                    console.error(
+                        "Error fetching the JSON data:",
+                        error
+                    );
+                });
+        }
+    }, [restaran]);
+
+    if (!data) {
+        return (
+            <Container className="container-sm">
+                Loading...
+            </Container>
+        );
+    }
+    const hashChekit = (index) => {
+        setrestaran(index);
+    };
+    console.log(data);
+    console.log("item", item);
+    console.log(data);
+
     return (
         <main className="restaurant">
             <Container className="container-sm">
@@ -16,10 +75,10 @@ export default function Restaurant(params) {
                         Главная
                     </Breadcrumb.Item>
                     <Breadcrumb.Item href="/#banquet">
-                        Банкет
+                        Торжества
                     </Breadcrumb.Item>
                     <Breadcrumb.Item active>
-                        Ресторан
+                        {item.name}
                     </Breadcrumb.Item>
                 </Breadcrumb>
             </Container>
@@ -27,84 +86,37 @@ export default function Restaurant(params) {
             <section className="sect-us">
                 <Container className="container-sm ">
                     <Title_block
-                        title={"Проведение мероприятий"}
+                        title={item.title}
                         type={"Услуги"}
                         discription={
                             <>
-                                <p className="t16">
-                                    Организация и проведение
-                                    мероприятий,
-                                    корпоративных
-                                    праздников, презентаций,
-                                    рекламных акций,
-                                    фестивалей и
-                                    шоу-программ.
+                                <p dangerouslySetInnerHTML={{__html:item.discription}} className="t16">
                                 </p>
 
                                 <div className="menu flex">
-                                    <label
-                                        htmlFor="restaurant-r"
-                                        className="menu_item t20"
-                                    >
-                                        <input
-                                            type="radio"
-                                            name="restaurant"
-                                            id="restaurant-r"
-                                            defaultChecked={
-                                                restaran ===
-                                                0
+                                    {data.map((e, i) => (
+                                        <label
+                                            key={i}
+                                            onClick={() =>
+                                                hashChekit(
+                                                    e.url
+                                                )
                                             }
-                                        />
-                                        Ресторан
-                                    </label>
-                                    <label
-                                        htmlFor="restaurant-s"
-                                        className="menu_item t20"
-                                    >
-                                        <input
-                                            type="radio"
-                                            name="restaurant"
-                                            id="restaurant-s"
-                                            defaultChecked={
-                                                restaran ===
-                                                1
-                                            }
-                                            disabled
-                                        />
-                                        Свадьбы
-                                    </label>
-                                    <label
-                                        htmlFor="restaurant-b"
-                                        className="menu_item t20"
-                                    >
-                                        <input
-                                            type="radio"
-                                            name="restaurant"
-                                            id="restaurant-b"
-                                            disabled
-                                            defaultChecked={
-                                                restaran ===
-                                                2
-                                            }
-                                        />
-                                        Банкеты
-                                    </label>
-                                    <label
-                                        htmlFor="restaurant-k"
-                                        className="menu_item t20"
-                                    >
-                                        <input
-                                            type="radio"
-                                            name="restaurant"
-                                            id="restaurant-k"
-                                            disabled
-                                            defaultChecked={
-                                                restaran ===
-                                                3
-                                            }
-                                        />
-                                        Корпоративы
-                                    </label>
+                                            htmlFor={e.url}
+                                            className="menu_item t20"
+                                        >
+                                            <input
+                                                type="radio"
+                                                name="restaurant"
+                                                id={e.url}
+                                                defaultChecked={
+                                                    restaran ===
+                                                    e.url
+                                                }
+                                            />
+                                            {e.name}
+                                        </label>
+                                    ))}
                                 </div>
                             </>
                         }
@@ -113,53 +125,25 @@ export default function Restaurant(params) {
                     <div className="restaurant_info child_info">
                         <div className="child_info-img">
                             <img
-                                src="./img/restaurant/res.jpg"
-                                alt="Ресторан при территории иволги"
+                                src={item.imgPrev}
+                                alt={
+                                    item.name +
+                                    " на территори иволги"
+                                }
                             />
                         </div>
 
                         <div className="child_info-content">
                             <div className="child_info-content_text">
-                                <p className="t16">
-                                    Посетив ресторан базы
-                                    отдыха Иволга, Вы,
-                                    несомненно, ощутите всю
-                                    красоту и шарм времен
-                                    Пушкина.
-                                </p>
-                                <p className="t16">
-                                    Ресторан оснащен
-                                    деревянной мебелью из
-                                    сосны, чучела диких
-                                    животных, стилизованные
-                                    люстры и бра создают
-                                    незабываемую атмосферу
-                                    19 века. Обеденный зал
-                                    готов принять до 100
-                                    человек и работает для
-                                    вас круглосуточно.
-                                </p>
-                                <p className="t16">
-                                    Мы представляем кухню во
-                                    всем ее изобилии, блюда
-                                    на мангале, собственная
-                                    выпечка, десерты, сырная
-                                    карта.
-                                </p>
-                                <p className="t16">
-                                    В нашем ресторане мы
-                                    проводим банкеты,
-                                    свадьбы, корпоративные
-                                    мероприятия и дни
-                                    рождения.
-                                </p>
-                                <p className="t16">
-                                    Мы пригласим для вас
-                                    тамаду или диджея, у нас
-                                    богатый опыт и
-                                    доброжелательный
-                                    персонал.
-                                </p>
+                                {item.text.map((e, i) => (
+                                    <p
+                                        key={i}
+                                        className="t16"
+                                        dangerouslySetInnerHTML={{
+                                            __html: e,
+                                        }}
+                                    ></p>
+                                ))}
                                 <a
                                     className="t16 link"
                                     href=""
@@ -220,16 +204,66 @@ export default function Restaurant(params) {
 
             <section className="sect-us">
                 <Container className="grid -g4">
-                    <div className="el-set -column-2"><img src="./img/restaurant/gallary/1.jpg" alt="" /></div>
-                    <div className="el-set"><img src="./img/restaurant/gallary/2.jpg" alt="" /></div>
-                    <div className="el-set"><img src="./img/restaurant/gallary/3.jpg" alt="" /></div>
-                    <div className="el-set"><img src="./img/restaurant/gallary/4.jpg" alt="" /></div>
-                    <div className="el-set"><img src="./img/restaurant/gallary/5.jpg" alt="" /></div>
-                    <div className="el-set"><img src="./img/restaurant/gallary/6.jpg" alt="" /></div>
-                    <div className="el-set"><img src="./img/restaurant/gallary/7.jpg" alt="" /></div>
-                    <div className="el-set"><img src="./img/restaurant/gallary/8.jpg" alt="" /></div>
-                    <div className="el-set"><img src="./img/restaurant/gallary/9.jpg" alt="" /></div>
-                    <div className="el-set -column-2"><img src="./img/restaurant/gallary/10.jpg" alt="" /></div>
+                    <div className="el-set -column-2">
+                        <img
+                            src="/img/restaurant/gallary/1.jpg"
+                            alt=""
+                        />
+                    </div>
+                    <div className="el-set">
+                        <img
+                            src="/img/restaurant/gallary/2.jpg"
+                            alt=""
+                        />
+                    </div>
+                    <div className="el-set">
+                        <img
+                            src="/img/restaurant/gallary/3.jpg"
+                            alt=""
+                        />
+                    </div>
+                    <div className="el-set">
+                        <img
+                            src="/img/restaurant/gallary/4.jpg"
+                            alt=""
+                        />
+                    </div>
+                    <div className="el-set">
+                        <img
+                            src="/img/restaurant/gallary/5.jpg"
+                            alt=""
+                        />
+                    </div>
+                    <div className="el-set">
+                        <img
+                            src="/img/restaurant/gallary/6.jpg"
+                            alt=""
+                        />
+                    </div>
+                    <div className="el-set">
+                        <img
+                            src="/img/restaurant/gallary/7.jpg"
+                            alt=""
+                        />
+                    </div>
+                    <div className="el-set">
+                        <img
+                            src="/img/restaurant/gallary/8.jpg"
+                            alt=""
+                        />
+                    </div>
+                    <div className="el-set">
+                        <img
+                            src="/img/restaurant/gallary/9.jpg"
+                            alt=""
+                        />
+                    </div>
+                    <div className="el-set -column-2">
+                        <img
+                            src="/img/restaurant/gallary/10.jpg"
+                            alt=""
+                        />
+                    </div>
                 </Container>
             </section>
         </main>

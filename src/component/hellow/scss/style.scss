@@ -1,9 +1,12 @@
 .hellow {
-    margin-bottom: 120px;
+    margin-bottom: var(--margSect);
+    @media only screen and (max-width: 767px) {
+        margin-top: 25px;
+    }
     .container {
         display: grid;
         grid-template-columns: 1fr 1fr;
-        grid-template-rows: 77% 0% 20%;
+        grid-template-rows: 76% 0% 20%;
         grid-template-areas:
             "image-top image-top"
             "circle circle"
@@ -11,12 +14,26 @@
         height: 100vh;
         gap: 16px;
         padding: 0;
+
+        @media only screen and (max-width: 1200px) {
+            gap: 13px;
+            height: 80vh;
+            grid-template-rows: 76% 0% 20%;
+        }
+
+        @media only screen and (max-width: 991px) {
+            grid-template-rows: 56vh 0 20vh;
+        }
+        @media only screen and (max-width: 767px) {
+            grid-template-rows: 60vh 0 15vh;
+            gap: 10px;
+        }
     }
 
     &_slide {
         grid-area: image-top;
         position: relative;
-        height: 77vh;
+        // height: 77vh;
         z-index: 1;
 
         &_content {
@@ -25,10 +42,14 @@
             height: 100%;
             position: relative;
             color: #fff;
-            padding: 60px;
+            padding: calc(var(--pad) * 2);
             justify-content: start;
             .h1 {
                 max-width: 60%;
+
+                @media only screen and (max-width: 1400px) {
+                    max-width: 100%;
+                }
             }
         }
         .carousel-inner {
@@ -54,12 +75,9 @@
         color: #fff;
 
         font-weight: 600;
-        line-height: 26.26px;
         text-align: left;
-        text-underline-position: from-font;
-        text-decoration-skip-ink: none;
-
         text-transform: uppercase;
+        text-wrap: auto;
     }
     &_cirle {
         grid-area: circle;
@@ -74,6 +92,22 @@
         cursor: pointer;
         top: -117px;
         border: 16px solid #fff;
+
+        @media only screen and (max-width: 1200px) {
+            width: 163px;
+            height: 163px;
+            border: 13px solid #fff;
+            top: -87px;
+        }
+        @media only screen and (max-width: 767px) {
+            width: 145px;
+            height: 145px;
+            border: 10px solid #fff;
+        }
+        @media only screen and (max-width: 400px) {
+            width: 120px;
+            height: 120px;
+        }
     }
 
     &_gomap {
@@ -88,12 +122,11 @@
             background: url("../../../../public/img/hellow/map.jpg");
             background-size: cover;
             background-repeat: no-repeat;
-            padding: var(--pad) 40px;
+            padding: var(--pad) calc(var(--pad) + 10px);
 
             align-items: flex-end;
             justify-content: flex-start;
             border-radius: var(--br);
-
         }
 
         &_interact {
@@ -105,13 +138,20 @@
             color: white;
             padding: 20px;
             width: 100%;
-            padding: var(--pad) 40px;
+            padding: var(--pad) calc(var(--pad) + 10px);
+
 
             border-radius: var(--br);
             transition: 300ms;
-            &:hover{
+            &:hover {
                 background: var(--grey);
                 color: var(--blac);
+            }
+
+            @media only screen and (max-width: 991px) {
+                .t26 {
+                    text-align: end;
+                }
             }
         }
     }

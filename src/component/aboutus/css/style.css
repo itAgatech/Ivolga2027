@@ -73,6 +73,13 @@
   width: 10%;
   pointer-events: all;
 }
+.aboutus_slider_arrow_item.hovered.left::after, .aboutus_slider_arrow_item.hovered.right::after {
+  color: #fff;
+  line-height: 0;
+  font-size: 30px;
+  width: 60px;
+  height: 60px;
+}
 .aboutus_slider_arrow_item.hovered.left::after {
   content: "← ";
 }

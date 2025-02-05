@@ -11968,13 +11968,31 @@ textarea.form-control-lg {
 :root {
   --grin: #b5da5e;
   --grinB: #668c30;
-  --greyS:#F5F5F5;
+  --greyS: #f5f5f5;
   --grey: #d3d3d3;
   --greyB: #484848;
   --greyU: #686170;
   --black: #2b2a2a;
   --br: 12px;
-  --pad:30px;
+  --pad: 30px;
+  --margSect: 120px;
+}
+@media only screen and (max-width: 991px) {
+  :root {
+    --pad: 20px;
+    --margSect: 100px;
+  }
+}
+@media only screen and (max-width: 767px) {
+  :root {
+    --margSect: 90px;
+  }
+}
+@media only screen and (max-width: 400px) {
+  :root {
+    --pad: 10px;
+    --margSect: 60px;
+  }
 }
 
 * {
@@ -11986,7 +12004,7 @@ textarea.form-control-lg {
 }
 
 .t18 {
-  font-size: 18px;
+  font-size: clamp(14px, 3vw + 2px, 18px);
 }
 
 .button {
@@ -12021,9 +12039,9 @@ a {
 }
 
 .h1 {
-  font-size: 68px;
+  font-size: clamp(30px, 5vw + 7px, 68px);
   font-weight: 500;
-  line-height: 77.52px;
+  line-height: 120%;
   text-align: left;
   text-underline-position: from-font;
   -webkit-text-decoration-skip-ink: none;
@@ -12032,9 +12050,9 @@ a {
 }
 
 .h2 {
-  font-size: 72px;
+  font-size: clamp(36px, 4vw + 7px, 72px);
   font-weight: 500;
-  line-height: 72.72px;
+  line-height: 120%;
   text-align: left;
   text-underline-position: from-font;
   -webkit-text-decoration-skip-ink: none;
@@ -12042,9 +12060,9 @@ a {
 }
 
 .h3 {
-  font-size: 36px;
+  font-size: clamp(16px, 2vw + 3px, 36px);
   font-weight: 700;
-  line-height: 36.36px;
+  line-height: 120%;
   text-align: left;
   text-underline-position: from-font;
   -webkit-text-decoration-skip-ink: none;
@@ -12052,9 +12070,9 @@ a {
 }
 
 .t16 {
-  font-size: 16px;
+  font-size: clamp(12px, 2vw + 2px, 16px);
   font-weight: 500;
-  line-height: 19.2px;
+  line-height: 120%;
   text-align: left;
   text-underline-position: from-font;
   -webkit-text-decoration-skip-ink: none;
@@ -12063,9 +12081,9 @@ a {
 }
 
 .t20 {
-  font-size: clamp(14px, 2em, 20px);
+  font-size: clamp(14px, 2vw + 6px, 20px);
   font-weight: 500;
-  line-height: 20.2px;
+  line-height: 120%;
   text-align: left;
   text-underline-position: from-font;
   -webkit-text-decoration-skip-ink: none;
@@ -12073,9 +12091,9 @@ a {
 }
 
 .t26 {
-  font-size: clamp(16px, 2em, 26px);
+  font-size: clamp(16px, 2vw + 8px, 26px);
   font-weight: 500;
-  line-height: 19.2px;
+  line-height: 120%;
   text-align: left;
   text-underline-position: from-font;
   -webkit-text-decoration-skip-ink: none;
@@ -12099,7 +12117,7 @@ a {
 }
 
 .sect-basa {
-  margin: 120px 0;
+  margin: var(--margSect) 0;
 }
 
 .sect-us {
@@ -12109,10 +12127,20 @@ a {
 .title {
   align-items: flex-start;
   justify-content: space-between;
-  margin-bottom: 60px;
+  margin-bottom: calc(var(--pad) * 2);
+}
+@media only screen and (max-width: 767px) {
+  .title {
+    flex-direction: column-reverse;
+  }
 }
 .title .h2 {
   max-width: 1000px;
+}
+@media only screen and (max-width: 765px) {
+  .title .h2 br {
+    display: none;
+  }
 }
 .title .h2 span {
   color: var(--grinB);
@@ -12126,6 +12154,15 @@ a {
 .title_text .t16 {
   gap: var(--pad);
   max-width: 800px;
+}
+@media only screen and (max-width: 550px) {
+  .title_text .t16 {
+    flex-direction: column;
+    max-width: 90%;
+  }
+}
+.title .t20 {
+  text-wrap: nowrap;
 }
 
 .breadcrumb {
@@ -12147,6 +12184,11 @@ a {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: var(--pad);
+}
+@media only screen and (max-width: 991px) {
+  .child_info {
+    grid-template-columns: repeat(1, 1fr);
+  }
 }
 .child_info-img {
   overflow: hidden;
@@ -12182,6 +12224,12 @@ a {
   justify-content: start;
   gap: var(--pad);
 }
+@media only screen and (max-width: 570px) {
+  .child_info-content_menu {
+    flex-direction: column-reverse;
+    align-items: start;
+  }
+}
 .child_info .button {
   min-width: 250px;
 }
@@ -12210,6 +12258,7 @@ a {
   justify-content: start;
   gap: 8px;
   transition: 300ms;
+  flex-wrap: wrap;
 }
 .menu_item {
   cursor: pointer;
@@ -12251,8 +12300,28 @@ a {
 .grid.-g4 {
   grid-template-columns: repeat(4, 1fr);
 }
+@media only screen and (max-width: 700px) {
+  .grid.-g4 {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+@media only screen and (max-width: 450px) {
+  .grid.-g4 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
 .grid.-g3 {
   grid-template-columns: repeat(3, 1fr);
+}
+@media only screen and (max-width: 1200px) {
+  .grid.-g3 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media only screen and (max-width: 700px) {
+  .grid.-g3 {
+    grid-template-columns: repeat(1, 1fr);
+  }
 }
 
 .el-set {
@@ -12338,4 +12407,10 @@ a {
 .inp_t:focus, .inp_t:focus-visible {
   border-color: var(--grin);
   box-shadow: var(--grin);
+}
+
+@media only screen and (max-width: 1200px) {
+  section {
+    overflow: hidden;
+  }
 }/*# sourceMappingURL=glob.css.map */
