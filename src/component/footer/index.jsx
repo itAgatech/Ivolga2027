@@ -68,7 +68,8 @@ export default function Footer(params) {
                         </a>
                         <a
                             className="footer_sitemap_link_item"
-                            href=""
+                            href="https://yandex.ru/maps/195/ulyanovsk/house/orenburgskaya_ulitsa_42/YEEYcwRgSkQCQFtufX90dH1kYg==/?ll=48.530315%2C54.355176&source=serp_navig&z=17.14"
+                            target="_blank"
                         >
                             г. Ульяновск, ул. Оренбургская,
                             42а

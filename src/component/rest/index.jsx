@@ -12,7 +12,9 @@ export default function Rest(params) {
                 />
 
                 <div className="rest_content">
-                    <div className="rest_content_item i-1">
+                    <div   data-aos="fade-down"
+                        data-aos-delay="300"
+                        data-aos-once className="rest_content_item i-1">
                         <div className="rest_content_item_text">
                             <h3 className="h3">
                                 детские площадки
@@ -24,7 +26,9 @@ export default function Rest(params) {
                             </p>
                         </div>
                     </div>
-                    <div className="rest_content_item i-2">
+                    <div data-aos="fade-down"
+                        data-aos-delay="300"
+                        data-aos-once className="rest_content_item i-2">
                         <div className="rest_content_item_text">
                             <h3 className="h3">
                                 игровая комната
@@ -38,7 +42,9 @@ export default function Rest(params) {
                             </p>{" "}
                         </div>
                     </div>
-                    <div className="rest_content_item i-3">
+                    <div  data-aos="fade-down"
+                        data-aos-delay="400"
+                        data-aos-once className="rest_content_item i-3">
                         <div className="rest_content_item_text">
                             <h3 className="h3">
                                 прокат оборудования
@@ -50,7 +56,9 @@ export default function Rest(params) {
                             </p>{" "}
                         </div>
                     </div>
-                    <div className="rest_content_item i-4">
+                    <div  data-aos="fade-down"
+                        data-aos-delay="400"
+                        data-aos-once className="rest_content_item i-4">
                         <div className="rest_content_item_text">
                             <h3 className="h3">
                                 крытый бассейн

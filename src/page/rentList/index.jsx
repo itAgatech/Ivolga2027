@@ -1,8 +1,9 @@
+import React, { useEffect, useState } from "react";
 import { NavLink, useParams } from "react-router-dom";
 import { Breadcrumb, Container } from "react-bootstrap";
-import { useEffect, useState } from "react";
 import axios from "axios";
 import Title_block from "../../component/title_block";
+import { motion, AnimatePresence } from "framer-motion";
 import "./css/style.css";
 
 export default function RentList() {
@@ -17,10 +18,7 @@ export default function RentList() {
                 setData(response.data.rent[params.categor]);
             })
             .catch((error) => {
-                console.error(
-                    "Error fetching the JSON data:",
-                    error
-                );
+                console.error("Error fetching the JSON data:", error);
             });
     }, [params.categor]);
 
@@ -31,15 +29,12 @@ export default function RentList() {
             </Container>
         );
     }
-    console.log(data);
-    
 
     const filteredData =
         types === "all"
             ? data.type.flatMap((type) => type.list)
             : data.type[types].list;
-    console.log(filteredData);
-    
+
     return (
         <main className="rentList">
             <Container className="container-sm">
@@ -67,9 +62,7 @@ export default function RentList() {
                                     <label
                                         htmlFor="type-all"
                                         className="menu_item t20"
-                                        onClick={() =>
-                                            setTypes("all")
-                                        }
+                                        onClick={() => setTypes("all")}
                                     >
                                         <input
                                             type="radio"
@@ -80,30 +73,22 @@ export default function RentList() {
                                         />
                                         Все
                                     </label>
-                                    {data.type.map(
-                                        (e, i) => (
-                                            <label
-                                                key={i}
-                                                htmlFor={`type-${i}`}
-                                                className="menu_item t20"
-                                                onClick={() =>
-                                                    setTypes(
-                                                        i
-                                                    )
-                                                }
-                                            >
-                                                <input
-                                                    type="radio"
-                                                    name="type"
-                                                    id={`type-${i}`}
-                                                    value={
-                                                        i
-                                                    }
-                                                />
-                                                {e.typeName}
-                                            </label>
-                                        )
-                                    )}
+                                    {data.type.map((e, i) => (
+                                        <label
+                                            key={i}
+                                            htmlFor={`type-${i}`}
+                                            className="menu_item t20"
+                                            onClick={() => setTypes(i)}
+                                        >
+                                            <input
+                                                type="radio"
+                                                name="type"
+                                                id={`type-${i}`}
+                                                value={i}
+                                            />
+                                            {e.typeName}
+                                        </label>
+                                    ))}
                                 </div>
                             )
                         }
@@ -112,13 +97,38 @@ export default function RentList() {
 
                 <div className="sect-us">
                     <Container className="container-sm grid -g3">
-                        {filteredData.map((item, index) => (
-                            <NavLink to={`/rent/${params.categor}/${item.typeTitle}/${item.title}`} className="el-set flex"  key={index}>
-                                <img className="el-set_img_prev " src={item.previevImg} alt="" />
-                                <p className="t16">от {item.pricing.weekdays}</p>
-                                <h3 className="h3">{item.name}</h3>
-                            </NavLink>
-                        ))}
+                        <AnimatePresence>
+                            {filteredData.map((item, index) => (
+                                <motion.div
+                                    key={item.typeTitle + item.title}
+                                    layout // Включаем анимацию макета
+                                    initial={{ opacity: 0, height: 0 }}
+                                    animate={{ opacity: 1, height: "auto" }}
+                                    exit={{ opacity: 0, height: 0 }}
+                                    transition={{
+                                        opacity: { duration: 0.3 },
+
+                                        layout: { duration: 0.5 },
+                                        height: { duration: 0.5 } // Замедляем изменение высоты
+                                    }}
+                                >
+                                    <NavLink
+                                        to={`/rent/${params.categor}/${item.typeTitle}/${item.title}`}
+                                        className="el-set flex"
+                                    >
+                                        <img
+                                            className="el-set_img_prev"
+                                            src={item.previevImg}
+                                            alt=""
+                                        />
+                                        <p className="t16">
+                                            от {item.pricing.weekdays}
+                                        </p>
+                                        <h3 className="h3">{item.name}</h3>
+                                    </NavLink>
+                                </motion.div>
+                            ))}
+                        </AnimatePresence>
                     </Container>
                 </div>
             </section>

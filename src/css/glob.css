@@ -12190,8 +12190,23 @@ a {
     grid-template-columns: repeat(1, 1fr);
   }
 }
-.child_info-img {
-  overflow: hidden;
+.child_info_acar .accordion-item:has([aria-expanded=true]) .accordion-button {
+  color: var(--grinB);
+}
+.child_info_acar .accordion-item:has([aria-expanded=true]) .accordion-button::after {
+  filter: invert(48%) sepia(49%) saturate(507%) hue-rotate(43deg) brightness(93%) contrast(92%);
+}
+.child_info_acar .accordion-button {
+  background-color: transparent;
+}
+.child_info_acar .accordion-button:focus {
+  box-shadow: none;
+}
+.child_info_acar .accordion-button:hover {
+  color: var(--grin);
+}
+.child_info_acar .accordion-button:hover::after {
+  filter: invert(75%) sepia(98%) saturate(270%) hue-rotate(24deg) brightness(96%) contrast(83%);
 }
 .child_info-img img {
   width: 100%;
@@ -12199,6 +12214,8 @@ a {
   border-radius: var(--br);
   -o-object-fit: cover;
      object-fit: cover;
+  position: sticky;
+  top: 80px;
 }
 .child_info-content {
   display: flex;
@@ -12214,6 +12231,7 @@ a {
 .child_info-content_text .link {
   color: var(--grin);
   text-decoration: underline;
+  cursor: pointer;
 }
 .child_info-content_text_infobox {
   display: flex;
@@ -12266,6 +12284,7 @@ a {
   color: var(--greyB);
   padding: 10px;
   border-radius: var(--br);
+  background: #fff;
   transition: 300ms;
 }
 .menu_item:hover {
@@ -12328,12 +12347,14 @@ a {
   border-radius: var(--br);
   overflow: hidden;
   cursor: pointer;
+  transition: 300ms;
 }
 .el-set img {
   width: 100%;
   height: 100%;
   -o-object-fit: cover;
      object-fit: cover;
+  transition: 800ms;
 }
 .el-set.-column-2 {
   grid-column: span 2;

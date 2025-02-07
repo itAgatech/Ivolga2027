@@ -7,6 +7,7 @@ import Restaurant from "../page/restaurant";
 import ScrollToTop from "../modules/scrolToTop";
 import RentList from "../page/rentList";
 import RentCertain from "../page/rentCertain";
+import HouseComplex from "../page/houseComplex";
 
 function Basa({ children }) {
     const { someState, setSomeState } = useAppContext(); // Используем контекст
@@ -52,6 +53,14 @@ export function AppRouste() {
             element:(
                 <Basa>
                     <RentCertain/>
+                </Basa>
+            )
+        },
+        {
+            path: "/rent/house_complex",
+            element:(
+                <Basa>
+                    <HouseComplex/>
                 </Basa>
             )
         },

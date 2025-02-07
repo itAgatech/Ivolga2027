@@ -19,6 +19,9 @@
 .popupFos_content_form .button {
   font-weight: 600;
 }
+.popupFos_content_form.ok * {
+  text-align: center;
+}
 .popupFos_content_header {
   background: var(--greyB);
   padding: 13px 45px;

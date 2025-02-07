@@ -30,7 +30,7 @@ export default function Banquet(params) {
                     <FollowMouseBlock
                         to={"/restaurant"}
                         className="banquet_content_item i-1 flex"
-                        followMouse
+                        followmouse
                     >
                         <div>
                             <h3 className="h2">
@@ -44,7 +44,13 @@ export default function Banquet(params) {
                         </div>
                     </FollowMouseBlock>
 
-                    <NavLink to={"/restaurant/#svatba"} className="banquet_content_item i-2 hover_in">
+                    <NavLink
+                        data-aos="fade-up-right"
+                        data-aos-delay="200"
+                        data-aos-once
+                        to={"/restaurant/#svatba"}
+                        className="banquet_content_item i-2 hover_in"
+                    >
                         <h3 className="h3">свадьбы</h3>
                         <div className="hover_in_img">
                             <img
@@ -53,7 +59,13 @@ export default function Banquet(params) {
                             />
                         </div>
                     </NavLink>
-                    <NavLink to={"/restaurant/#banqet"} className="banquet_content_item i-3 hover_in">
+                    <NavLink
+                        data-aos="fade-up-right"
+                        data-aos-delay="500"
+                        data-aos-once
+                        to={"/restaurant/#banqet"}
+                        className="banquet_content_item i-3 hover_in"
+                    >
                         <h3 className="h3">банкеты</h3>
                         <div className="hover_in_img">
                             <img
@@ -62,7 +74,13 @@ export default function Banquet(params) {
                             />
                         </div>
                     </NavLink>
-                    <NavLink to={"/restaurant/#company"} className="banquet_content_item i-4 hover_in">
+                    <NavLink
+                        data-aos="fade-up-right"
+                        data-aos-delay="700"
+                        data-aos-once
+                        to={"/restaurant/#company"}
+                        className="banquet_content_item i-4 hover_in"
+                    >
                         <h3 className="h3"> корпоративы</h3>
                         <div className="hover_in_img">
                             <img

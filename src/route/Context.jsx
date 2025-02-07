@@ -1,4 +1,5 @@
-import React, { createContext, useContext, useState } from 'react';
+import React, { createContext, useContext, useEffect, useState } from 'react';
+import AOS from "aos";
 
 // Создаем контекст
 const AppContext = createContext();
@@ -9,6 +10,12 @@ export const AppProvider = ({ children }) => {
     const [formTheme, setFormTheme] = useState('');
     const [mousePosition, setMousePosition] = useState({ x: 0, y: 0 });
 
+
+    useEffect(() => {
+        AOS.init({
+            duration: 1000, // Длительность анимации
+        });
+    }, []);
     return (
         <AppContext.Provider value={{ formTheme, setFormTheme, modalShow, setModalShow, mousePosition, setMousePosition }}>
             {children}

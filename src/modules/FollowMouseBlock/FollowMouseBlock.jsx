@@ -3,7 +3,7 @@ import './css/style.css'; // Импортируйте ваш CSS файл
 import { NavLink } from 'react-router-dom';
 
 
-const FollowMouseBlock = ({ children, followMouse, className, to }) => {
+const FollowMouseBlock = ({ children, followmouse, className, to }) => {
     const blockRef = useRef(null);
 
     useEffect(() => {
@@ -31,23 +31,25 @@ const FollowMouseBlock = ({ children, followMouse, className, to }) => {
             }
         };
 
-        if (followMouse && blockRef.current) {
+        if (followmouse && blockRef.current) {
             blockRef.current.addEventListener('mousemove', handleMouseMove);
             blockRef.current.addEventListener('mouseenter', handleMouseEnter);
             blockRef.current.addEventListener('mouseleave', handleMouseLeave);
         }
 
         return () => {
-            if (followMouse && blockRef.current) {
+            if (followmouse && blockRef.current) {
                 blockRef.current.removeEventListener('mousemove', handleMouseMove);
                 blockRef.current.removeEventListener('mouseenter', handleMouseEnter);
                 blockRef.current.removeEventListener('mouseleave', handleMouseLeave);
             }
         };
-    }, [followMouse]);
+    }, [followmouse]);
 
     return (
-        <NavLink to={to} ref={blockRef} className={`block ${className || ''}`}>
+        <NavLink data-aos="fade-down"
+        data-aos-delay="300"
+        data-aos-once to={to} ref={blockRef} className={`block ${className || ''}`}>
             {children}
         </NavLink>
     );
@@ -82,20 +84,20 @@ export const FollowMouseBlockSkin = (props) => {
             }
         };
 
-        if (props.followMouse && blockRef.current) {
+        if (props.followmouse && blockRef.current) {
             blockRef.current.addEventListener('mousemove', handleMouseMove);
             blockRef.current.addEventListener('mouseenter', handleMouseEnter);
             blockRef.current.addEventListener('mouseleave', handleMouseLeave);
         }
 
         return () => {
-            if (props.followMouse && blockRef.current) {
+            if (props.followmouse && blockRef.current) {
                 blockRef.current.removeEventListener('mousemove', handleMouseMove);
                 blockRef.current.removeEventListener('mouseenter', handleMouseEnter);
                 blockRef.current.removeEventListener('mouseleave', handleMouseLeave);
             }
         };
-    }, [props.followMouse]);
+    }, [props.followmouse]);
 
     return (
         <div {...props}  ref={blockRef} className={`block ${props.className || ''}`}>

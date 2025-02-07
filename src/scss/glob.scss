@@ -214,11 +214,44 @@ a {
     gap: var(--pad);
 
     @media only screen and (max-width: 991px) {
-    grid-template-columns: repeat(1, 1fr);
+        grid-template-columns: repeat(1, 1fr);
+    }
 
+    &_acar {
+        .accordion-item {
+            &:has([aria-expanded="true"]) {
+                .accordion-button {
+                    color: var(--grinB);
+
+                    &::after {
+                        filter: invert(48%) sepia(49%)
+                            saturate(507%) hue-rotate(43deg)
+                            brightness(93%) contrast(92%);
+                    }
+                }
+            }
+        }
+
+        .accordion-button {
+            background-color: transparent;
+
+            &:focus {
+                box-shadow: none;
+            }
+
+            &:hover {
+                color: var(--grin);
+
+                &::after {
+                    filter: invert(75%) sepia(98%)
+                        saturate(270%) hue-rotate(24deg)
+                        brightness(96%) contrast(83%);
+                }
+            }
+        }
     }
     &-img {
-        overflow: hidden;
+        // overflow: hidden;
 
         img {
             width: 100%;
@@ -226,6 +259,9 @@ a {
             border-radius: var(--br);
 
             object-fit: cover;
+
+            position: sticky;
+            top: 80px;
         }
     }
 
@@ -243,6 +279,7 @@ a {
             .link {
                 color: var(--grin);
                 text-decoration: underline;
+                cursor: pointer;
             }
 
             &_infobox {
@@ -255,10 +292,10 @@ a {
         &_menu {
             justify-content: start;
             gap: var(--pad);
-    @media only screen and (max-width: 570px) {
-        flex-direction: column-reverse;
-        align-items: start;
-    }
+            @media only screen and (max-width: 570px) {
+                flex-direction: column-reverse;
+                align-items: start;
+            }
         }
     }
 
@@ -301,7 +338,7 @@ a {
         color: var(--greyB);
         padding: 10px;
         border-radius: var(--br);
-
+        background: #fff;
         transition: 300ms;
         &:hover {
             background: var(--grin);
@@ -337,12 +374,10 @@ a {
     &.-g4 {
         grid-template-columns: repeat(4, 1fr);
         @media only screen and (max-width: 700px) {
-        grid-template-columns: repeat(3, 1fr);
-
+            grid-template-columns: repeat(3, 1fr);
         }
         @media only screen and (max-width: 450px) {
             grid-template-columns: repeat(2, 1fr);
-
         }
     }
     &.-g3 {
@@ -364,11 +399,26 @@ a {
         width: 100%;
         height: 100%;
         object-fit: cover;
+        transition: 800ms;
     }
     &.-column-2 {
         grid-column: span 2;
     }
     cursor: pointer;
+
+    transition: 300ms;
+
+    // @keyframes pulse {
+    //     0%,
+    //     100% {
+    //         width: 100%;
+    //         height: 100%;
+    //     }
+    //     50% {
+    //         width: 120%;
+    //         height: 10%;
+    //     }
+    // }
 }
 
 .hover_in {

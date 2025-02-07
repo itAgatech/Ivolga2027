@@ -35,7 +35,6 @@ const video = [
 export default function Aboutus(params) {
     const sliderRef = useRef(null);
 
-
     const goToNext = () => {
         sliderRef.current.slickNext();
     };
@@ -111,38 +110,57 @@ export default function Aboutus(params) {
                     type={"О нас"}
                 />
                 <div className="aboutus_content">
-                <Slider
-                    ref={sliderRef}
-                    {...settings}
-                    className="aboutus_slider"
-                >
-                    {video.map((e, i) => (
-                        <div
-                            className="aboutus_slider_item"
-                            key={i}
+                    <Slider
+                        ref={sliderRef}
+                        {...settings}
+                        className="aboutus_slider"
+                    >
+                        {video.map((e, i) => (
+                            <div
+                                data-aos="fade-down"
+                                data-aos-delay={`${
+                                    i * 1
+                                }00`}
+                                data-aos-once
+                                className="aboutus_slider_item"
+                                key={i}
+                            >
+                                <video
+                                    className="aboutus_slider_item_vidos"
+                                    controls
+                                >
+                                    <source
+                                        src={e.url}
+                                        type="video/webm"
+                                    />
+                                    <source
+                                        src={e.urlB}
+                                        type="video/MOV"
+                                    />
+                                    Ваш браузер не
+                                    поддерживает видео.
+                                </video>
+                            </div>
+                        ))}
+                    </Slider>
+                    <div className="aboutus_slider_arrow">
+                        <FollowMouseBlockSkin
+                            onClick={goToPrev}
+                            followmouse
+                            className="aboutus_slider_arrow_item left"
                         >
-                            <video className="aboutus_slider_item_vidos" controls>
-                                <source
-                                    src={e.url}
-                                    type="video/webm"
-                                />
-                                <source
-                                    src={e.urlB}
-                                    type="video/MOV"
-                                />
-                                Ваш браузер не поддерживает
-                                видео.
-                            </video>
-                        </div>
-                    ))}
-                   
-                </Slider>
-                <div className="aboutus_slider_arrow">
-                        <FollowMouseBlockSkin onClick={goToPrev} followMouse className="aboutus_slider_arrow_item left"><div></div></FollowMouseBlockSkin>
-                        <FollowMouseBlockSkin onClick={goToNext} followMouse className="aboutus_slider_arrow_item right"><div></div></FollowMouseBlockSkin>
+                            <div></div>
+                        </FollowMouseBlockSkin>
+                        <FollowMouseBlockSkin
+                            onClick={goToNext}
+                            followmouse
+                            className="aboutus_slider_arrow_item right"
+                        >
+                            <div></div>
+                        </FollowMouseBlockSkin>
                     </div>
                 </div>
-               
+
                 {/* <div key={i} className="aboutus_content_item i-1">
                                 <h3 className="h3">
                                     РАСПОЛОЖЕНИЕ

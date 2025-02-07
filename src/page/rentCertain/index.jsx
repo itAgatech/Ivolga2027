@@ -7,17 +7,20 @@ import { Specifications } from "../../modules/specifications";
 import "./css/style.css";
 import { useAppContext } from "../../route/Context";
 import ModalForm from "../../modules/popup";
+import PopFoto from "../../modules/popFoto";
 
 export default function RentCertain() {
     const params = useParams();
-    const { formTheme, setFormTheme, modalShow, setModalShow } = useAppContext(); // Используем контекст
-    
+    const {
+        setFormTheme,
+        modalShow,
+        setModalShow,
+    } = useAppContext(); // Используем контекст
 
-    const [data, setData] = useState(null);
     const [cat, setCat] = useState(null);
     const [typ, setTyp] = useState(null);
     const [elem, setElem] = useState(null);
-    const [types, setTypes] = useState("all");
+    const [foto, setFoto] = useState(false);
 
     useEffect(() => {
         axios
@@ -62,7 +65,19 @@ export default function RentCertain() {
             </Container>
         );
     }
+    const hashPopUp = (theme) =>{
+        setFormTheme(theme)
+            setModalShow(true)
+    }
 
+    const handlePopForm = ()=>{
+        setFoto(true)
+
+    }
+    console.log("cat", cat);
+    console.log("typ", typ);
+    console.log("elem", elem);
+    
     return (
         <main className="rentCertain">
             <Container className="container-sm">
@@ -89,52 +104,7 @@ export default function RentCertain() {
                     <Title_block
                         title={elem.name}
                         type={"Услуги"}
-                        // discription={
-                        //     data.type.length > 1 && (
-                        //         <div className="menu flex">
-                        //             <label
-                        //                 htmlFor="type-all"
-                        //                 className="menu_item t20"
-                        //                 onClick={() =>
-                        //                     setTypes("all")
-                        //                 }
-                        //             >
-                        //                 <input
-                        //                     type="radio"
-                        //                     name="type"
-                        //                     id="type-all"
-                        //                     value={"all"}
-                        //                     defaultChecked
-                        //                 />
-                        //                 Все
-                        //             </label>
-                        //             {data.type.map(
-                        //                 (e, i) => (
-                        //                     <label
-                        //                         key={i}
-                        //                         htmlFor={`type-${i}`}
-                        //                         className="menu_item t20"
-                        //                         onClick={() =>
-                        //                             setTypes(
-                        //                                 i
-                        //                             )
-                        //                         }
-                        //                     >
-                        //                         <input
-                        //                             type="radio"
-                        //                             name="type"
-                        //                             id={`type-${i}`}
-                        //                             value={
-                        //                                 i
-                        //                             }
-                        //                         />
-                        //                         {e.typeName}
-                        //                     </label>
-                        //                 )
-                        //             )}
-                        //         </div>
-                        //     )
-                        // }
+                        
                     />
 
                     <div className="child_info">
@@ -226,34 +196,39 @@ export default function RentCertain() {
                                                 elem.pricing
                                                     .weekdays
                                             }
-                                            
                                         </p>
                                         <p className="t16">
                                             Выходные —{" "}
                                             {
                                                 elem.pricing
                                                     .weekends
-                                            }
-                                            {" "}
+                                            }{" "}
                                         </p>
                                     </div>
                                 </div>
                                 <p className="t16">
                                     {typ.additional_services.map(
                                         (e, i) => (
-                                            < >
-                                               <span key={i}> {" "}
-                                                {
-                                                    e.description
-                                                }{" "}
-                                                <br /></span>
-                                            </>
+                                                <span
+                                                    key={i}
+                                                >
+                                                    {" "}
+                                                    {
+                                                        e.description
+                                                    }{" "}
+                                                    <br />
+                                                </span>
                                         )
                                     )}
                                 </p>
                             </div>
                             <div className="child_info-content_menu flex">
-                                <button onClick={()=>setModalShow(true)} className="button">
+                                <button
+                                    onClick={() =>
+                                        hashPopUp("Запрос на бронирование: " + elem.typeName +" - " + elem.name)
+                                    }
+                                    className="button"
+                                >
                                     ЗАБРОНИРОВАТЬ
                                 </button>
                             </div>
@@ -262,22 +237,33 @@ export default function RentCertain() {
                 </Container>
                 <Specifications arrSoec={typ.advantages} />
             </section>
-            <ModalForm  show={modalShow}
-        onHide={() => setModalShow(false)}/>
-            <section className="sect-us">
-                <Container className="grid -g4">
-                    {elem.galary.map((e, i) => (
-                        <div
-                        key={i}
-                            className={`el-set ${
-                                i === 0 ? "-column-2" : ""
-                            }`}
-                        >
-                            <img src={e} alt="" />
-                        </div>
-                    ))}
-                </Container>
-            </section>
+            <ModalForm
+                show={modalShow}
+                onHide={() => setModalShow(false)}
+            />
+            {elem.galary !== null && (
+                <>
+                <section className="sect-us">
+                    <Container className="grid -g4">
+                        {elem.galary.map((e, i) => (
+                            <div
+                            onClick={handlePopForm}
+                                key={i}
+                                className={`el-set ${
+                                    i === 0
+                                        ? "-column-2"
+                                        : ""
+                                }`}
+                            >
+                                <img src={e} alt="" />
+                            </div>
+                        ))}
+                    </Container>
+                </section>
+            <PopFoto show={foto} setShow={setFoto} array={elem.galary}/></>
+
+            )}
+
         </main>
     );
 }

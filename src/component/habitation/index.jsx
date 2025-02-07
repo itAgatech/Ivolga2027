@@ -5,6 +5,7 @@ import { NavLink } from "react-router-dom";
 import FollowMouseBlock from "../../modules/FollowMouseBlock/FollowMouseBlock";
 
 export default function Habitation(params) {
+
     return (
         <section
             id="habitation"
@@ -23,9 +24,9 @@ export default function Habitation(params) {
 
                 <div className="habitation_content">
                     <FollowMouseBlock
-                        followMouse
+                        followmouse
                         className="habitation_content_item i-1 hover_from"
-                        to={"/rent/houseComplex/"}
+                        to={"/rent/house_complex/"}
                     >
                         <div>
                             <h3 className="h3">
@@ -41,6 +42,9 @@ export default function Habitation(params) {
                     </FollowMouseBlock>
 
                     <NavLink
+                     data-aos="fade-down-left"
+                     data-aos-delay="200"
+                     data-aos-once
                         to={`/rent/gazebos/`}
                         data-count="8"
                         className="habitation_content_item i-2 counts hover_in"
@@ -54,6 +58,9 @@ export default function Habitation(params) {
                         </div>
                     </NavLink>
                     <NavLink
+                   data-aos="fade-up-right"
+                   data-aos-delay="300"
+                   data-aos-once
                         to={`/rent/bathsSaunas/`}
                         data-count="2"
                         className="habitation_content_item i-3 counts hover_in"
@@ -67,6 +74,9 @@ export default function Habitation(params) {
                         </div>
                     </NavLink>
                     <NavLink
+                    data-aos="fade-up-right"
+                    data-aos-delay="700"
+                    data-aos-once
                         to={`rent/verandas/`}
                         data-count="1"
                         className="habitation_content_item i-4 counts hover_in"
@@ -81,8 +91,9 @@ export default function Habitation(params) {
                     </NavLink>
 
                     <FollowMouseBlock
+                      
                         className="habitation_content_item i-5 hover_from"
-                        followMouse
+                        followmouse
                         to={`/rent/guest_home/`}
                     >
                         <div >

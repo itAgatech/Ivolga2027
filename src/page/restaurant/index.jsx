@@ -5,14 +5,23 @@ import { useEffect, useState } from "react";
 import { Specifications } from "../../modules/specifications";
 import axios from "axios";
 import { useLocation } from "react-router-dom";
+import { useAppContext } from "../../route/Context";
+import ModalForm from "../../modules/popup";
+import PopSlider from "../../modules/sliderPop";
 
 export default function Restaurant() {
     const location = useLocation();
-
+    const {
+        formTheme,
+        setFormTheme,
+        modalShow,
+        setModalShow,
+    } = useAppContext(); // Используем контекст
     const [restaran, setrestaran] = useState("#restaurant");
     const [data, setData] = useState(null);
     const [item, setItem] = useState(null);
     const [menu, setMenu] = useState(null);
+    const [menuOpen, setMenuOpen] = useState(false);
 
     useEffect(() => {
         if (data !== null) {
@@ -25,10 +34,10 @@ export default function Restaurant() {
                 .then((response) => {
                     const hash = location.hash;
                     console.log(hash);
-                    
+
                     setData(response.data.celebrations);
                     if (hash) {
-                        setrestaran(hash)
+                        setrestaran(hash);
                         setItem(
                             response.data.celebrations.filter(
                                 (el) => el.url === hash
@@ -63,10 +72,13 @@ export default function Restaurant() {
     const hashChekit = (index) => {
         setrestaran(index);
     };
-    console.log(data);
-    console.log("item", item);
-    console.log(data);
-
+    const hashPopUp = (theme) => {
+        setFormTheme(theme);
+        setModalShow(true);
+    };
+    const hashPopMenu = () => {
+        setMenuOpen(true);
+    };
     return (
         <main className="restaurant">
             <Container className="container-sm">
@@ -90,12 +102,21 @@ export default function Restaurant() {
                         type={"Услуги"}
                         discription={
                             <>
-                                <p dangerouslySetInnerHTML={{__html:item.discription}} className="t16">
-                                </p>
+                                <p
+                                    dangerouslySetInnerHTML={{
+                                        __html: item.discription,
+                                    }}
+                                    className="t16"
+                                ></p>
 
                                 <div className="menu flex">
                                     {data.map((e, i) => (
                                         <label
+                                            data-aos="fade-right"
+                                            data-aos-delay={`${
+                                                5 + i
+                                            }00`}
+                                            data-aos-once
                                             key={i}
                                             onClick={() =>
                                                 hashChekit(
@@ -137,6 +158,11 @@ export default function Restaurant() {
                             <div className="child_info-content_text">
                                 {item.text.map((e, i) => (
                                     <p
+                                        data-aos="fade-down"
+                                        data-aos-delay={`${
+                                            i * 1
+                                        }00`}
+                                        data-aos-once
                                         key={i}
                                         className="t16"
                                         dangerouslySetInnerHTML={{
@@ -145,18 +171,38 @@ export default function Restaurant() {
                                     ></p>
                                 ))}
                                 <a
+                                    data-aos="fade-down"
+                                    data-aos-delay={`600`}
+                                    data-aos-once
                                     className="t16 link"
-                                    href=""
+                                    onClick={hashPopMenu}
                                 >
                                     посмотреть меню ↗
                                 </a>
                             </div>
                             <div className="child_info-content_menu flex">
-                                <button className="button">
+                                <button
+                                    onClick={() =>
+                                        hashPopUp(
+                                            "Забранировать ресторан повод ? - " +
+                                                item.name
+                                        )
+                                    }
+                                    data-aos="fade-down"
+                                    data-aos-delay={`600`}
+                                    data-aos-once
+                                    className="button"
+                                >
                                     ЗАБРОНИРОВАТЬ
                                 </button>
 
-                                <button className="button -g">
+                                <button
+                                    data-aos="fade-down"
+                                    data-aos-delay={`800`}
+                                    data-aos-once
+                                    onClick={hashPopMenu}
+                                    className="button -g"
+                                >
                                     меню
                                 </button>
                             </div>
@@ -201,7 +247,15 @@ export default function Restaurant() {
                     },
                 ]}
             />
-
+            <PopSlider
+                item={menu}
+                show={menuOpen}
+                onHide={() => setMenuOpen(false)}
+            />
+            <ModalForm
+                show={modalShow}
+                onHide={() => setModalShow(false)}
+            />
             <section className="sect-us">
                 <Container className="grid -g4">
                     <div className="el-set -column-2">
