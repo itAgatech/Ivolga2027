@@ -8,6 +8,7 @@ import ScrollToTop from "../modules/scrolToTop";
 import RentList from "../page/rentList";
 import RentCertain from "../page/rentCertain";
 import HouseComplex from "../page/houseComplex";
+import InteraktivMap from "../page/interaktivMap";
 
 function Basa({ children }) {
     const { someState, setSomeState } = useAppContext(); // Используем контекст
@@ -61,6 +62,14 @@ export function AppRouste() {
             element:(
                 <Basa>
                     <HouseComplex/>
+                </Basa>
+            )
+        },
+        {
+            path: "/interact_carta",
+            element:(
+                <Basa>
+                    <InteraktivMap/>
                 </Basa>
             )
         },

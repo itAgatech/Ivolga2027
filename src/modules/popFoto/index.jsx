@@ -12,7 +12,6 @@ export default function PopFoto({ show, setShow, array }) {
     const goToPrev = () => {
         sliderRef.current.slickPrev();
     };
-   
 
     return (
         <Modal
@@ -25,13 +24,14 @@ export default function PopFoto({ show, setShow, array }) {
         >
             <Modal.Body>
                 <Carousel>
-                    {array.map((e,i)=>(
-                        <Carousel.Item className="popFoto_item" key={i}>
-                                <img src={e} alt="" />
-</Carousel.Item>
+                    {array.map((e, i) => (
+                        <Carousel.Item
+                            className="popFoto_item"
+                            key={i}
+                        >
+                            <img src={e} alt="" />
+                        </Carousel.Item>
                     ))}
-                    
-                
                 </Carousel>
             </Modal.Body>
         </Modal>

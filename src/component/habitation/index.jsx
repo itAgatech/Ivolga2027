@@ -26,7 +26,7 @@ export default function Habitation(params) {
                     <FollowMouseBlock
                         followmouse
                         className="habitation_content_item i-1 hover_from"
-                        to={"/rent/house_complex/"}
+                        to={"/rent/house_complex"}
                     >
                         <div>
                             <h3 className="h3">
@@ -45,7 +45,7 @@ export default function Habitation(params) {
                      data-aos="fade-down-left"
                      data-aos-delay="200"
                      data-aos-once
-                        to={`/rent/gazebos/`}
+                        to={`/rent/gazebos`}
                         data-count="8"
                         className="habitation_content_item i-2 counts hover_in"
                     >
@@ -61,7 +61,7 @@ export default function Habitation(params) {
                    data-aos="fade-up-right"
                    data-aos-delay="300"
                    data-aos-once
-                        to={`/rent/bathsSaunas/`}
+                        to={`/rent/bathsSaunas`}
                         data-count="2"
                         className="habitation_content_item i-3 counts hover_in"
                     >
