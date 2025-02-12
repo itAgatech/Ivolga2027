@@ -1,0 +1,47 @@
+.interaktivMap{
+    .react-tooltip{
+        position: absolute !important;
+    }
+    &-a{
+        pointer-events: none;
+        // height: 100vh;
+
+    }
+
+    &-b{
+        pointer-events: none;
+        // height: 100vh;
+
+    }
+
+    &-c{
+        position: relative;
+    }
+    &-mask{
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        display: block;
+
+        rect {
+            cursor: pointer;
+            fill:#00000000;
+        }
+    }
+    &-map{
+        position: relative;
+        // height: 100vh;
+        img, svg {
+            width: 100%;
+            display: block;
+            z-index: 1;
+            pointer-events: all;
+        }
+        map area {
+            cursor: pointer;
+            z-index: 2;
+            position: relative;
+        }
+    }
+}

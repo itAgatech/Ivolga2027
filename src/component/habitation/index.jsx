@@ -46,7 +46,7 @@ export default function Habitation(params) {
                      data-aos-delay="200"
                      data-aos-once
                         to={`/rent/gazebos`}
-                        data-count="8"
+                        data-count="11"
                         className="habitation_content_item i-2 counts hover_in"
                     >
                         <h3 className="h3">беседки</h3>
@@ -65,7 +65,7 @@ export default function Habitation(params) {
                         data-count="2"
                         className="habitation_content_item i-3 counts hover_in"
                     >
-                        <h3 className="h3">бани и сауны</h3>
+                        <h3 className="h3">баня и сауна</h3>
                         <div className="hover_in_img">
                             <img
                                 src="/img/habitation/banSauns.jpg"
@@ -78,7 +78,7 @@ export default function Habitation(params) {
                     data-aos-delay="700"
                     data-aos-once
                         to={`rent/verandas/`}
-                        data-count="1"
+                        data-count="4"
                         className="habitation_content_item i-4 counts hover_in"
                     >
                         <h3 className="h3">веранды</h3>

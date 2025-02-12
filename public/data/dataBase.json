@@ -1301,7 +1301,7 @@
                     "list": [
                         {
                             "typeTitle": "verandas",
-                            "typeName": "Веранда №1",
+                            "typeName": "Веранды",
                             "title": "veranda_1",
                             "name": "Веранда №1",
                             "pricing": {
@@ -1321,7 +1321,7 @@
                         },
                         {
                             "typeTitle": "verandas",
-                            "typeName": "Веранда №2",
+                            "typeName": "Веранды",
                             "title": "veranda_2",
                             "name": "Веранда №2",
                             "pricing": {
@@ -1340,8 +1340,8 @@
                             ]
                         },
                         {
-                            "typeTitle": "verandas",
-                            "typeName": "Веранда №3",
+                          "typeTitle": "verandas",
+                            "typeName": "Веранды",
                             "title": "veranda_3",
                             "name": "Веранда №3",
                             "pricing": {
@@ -1360,8 +1360,8 @@
                             ]
                         },
                         {
-                            "typeTitle": "verandas",
-                            "typeName": "Веранда №4",
+                      "typeTitle": "verandas",
+                            "typeName": "Веранды",
                             "title": "veranda_4",
                             "name": "Веранда №4",
                             "pricing": {

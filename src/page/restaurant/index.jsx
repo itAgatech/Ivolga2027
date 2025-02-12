@@ -8,11 +8,24 @@ import { useLocation } from "react-router-dom";
 import { useAppContext } from "../../route/Context";
 import ModalForm from "../../modules/popup";
 import PopSlider from "../../modules/sliderPop";
-
+import PopFoto from "../../modules/popFoto";
+let elem = {
+    galary: [
+        "/img/restaurant/gallary/1.jpg",
+        "/img/restaurant/gallary/2.jpg",
+        "/img/restaurant/gallary/3.jpg",
+        "/img/restaurant/gallary/4.jpg",
+        "/img/restaurant/gallary/5.jpg",
+        "/img/restaurant/gallary/6.jpg",
+        "/img/restaurant/gallary/7.jpg",
+        "/img/restaurant/gallary/8.jpg",
+        "/img/restaurant/gallary/9.jpg",
+        "/img/restaurant/gallary/10.jpg",
+    ],
+};
 export default function Restaurant() {
     const location = useLocation();
     const {
-        formTheme,
         setFormTheme,
         modalShow,
         setModalShow,
@@ -22,6 +35,7 @@ export default function Restaurant() {
     const [item, setItem] = useState(null);
     const [menu, setMenu] = useState(null);
     const [menuOpen, setMenuOpen] = useState(false);
+    const [foto, setFoto] = useState(false);
 
     useEffect(() => {
         if (data !== null) {
@@ -61,7 +75,9 @@ export default function Restaurant() {
                 });
         }
     }, [restaran]);
-
+    const handlePopForm = () => {
+        setFoto(true);
+    };
     if (!data) {
         return (
             <Container className="container-sm">
@@ -258,61 +274,91 @@ export default function Restaurant() {
             />
             <section className="sect-us">
                 <Container className="grid -g4">
-                    <div className="el-set -column-2">
+                    <div
+                        onClick={handlePopForm}
+                        className="el-set -column-2"
+                    >
                         <img
                             src="/img/restaurant/gallary/1.jpg"
                             alt=""
                         />
                     </div>
-                    <div className="el-set">
+                    <div
+                        onClick={handlePopForm}
+                        className="el-set"
+                    >
                         <img
                             src="/img/restaurant/gallary/2.jpg"
                             alt=""
                         />
                     </div>
-                    <div className="el-set">
+                    <div
+                        onClick={handlePopForm}
+                        className="el-set"
+                    >
                         <img
                             src="/img/restaurant/gallary/3.jpg"
                             alt=""
                         />
                     </div>
-                    <div className="el-set">
+                    <div
+                        onClick={handlePopForm}
+                        className="el-set"
+                    >
                         <img
                             src="/img/restaurant/gallary/4.jpg"
                             alt=""
                         />
                     </div>
-                    <div className="el-set">
+                    <div
+                        onClick={handlePopForm}
+                        className="el-set"
+                    >
                         <img
                             src="/img/restaurant/gallary/5.jpg"
                             alt=""
                         />
                     </div>
-                    <div className="el-set">
+                    <div
+                        onClick={handlePopForm}
+                        className="el-set"
+                    >
                         <img
                             src="/img/restaurant/gallary/6.jpg"
                             alt=""
                         />
                     </div>
-                    <div className="el-set">
+                    <div
+                        onClick={handlePopForm}
+                        className="el-set"
+                    >
                         <img
                             src="/img/restaurant/gallary/7.jpg"
                             alt=""
                         />
                     </div>
-                    <div className="el-set">
+                    <div
+                        onClick={handlePopForm}
+                        className="el-set"
+                    >
                         <img
                             src="/img/restaurant/gallary/8.jpg"
                             alt=""
                         />
                     </div>
-                    <div className="el-set">
+                    <div
+                        onClick={handlePopForm}
+                        className="el-set"
+                    >
                         <img
                             src="/img/restaurant/gallary/9.jpg"
                             alt=""
                         />
                     </div>
-                    <div className="el-set -column-2">
+                    <div
+                        onClick={handlePopForm}
+                        className="el-set -column-2"
+                    >
                         <img
                             src="/img/restaurant/gallary/10.jpg"
                             alt=""
@@ -320,6 +366,11 @@ export default function Restaurant() {
                     </div>
                 </Container>
             </section>
+            <PopFoto
+                show={foto}
+                setShow={setFoto}
+                array={elem.galary}
+            />
         </main>
     );
 }

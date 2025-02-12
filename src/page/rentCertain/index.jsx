@@ -74,9 +74,6 @@ export default function RentCertain() {
         setFoto(true)
 
     }
-    console.log("cat", cat);
-    console.log("typ", typ);
-    console.log("elem", elem);
     
     return (
         <main className="rentCertain">

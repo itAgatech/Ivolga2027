@@ -81,13 +81,13 @@ export default function Footer(params) {
                             </p>
                         </Nav.Item>
                         <Nav.Item className="flex footer_sitemap_contact_icon_box">
-                            <div className="footer_sitemap_contact_icon flex">
+                            <a target="_blanc" href="https://t.me/ivolga73" className="footer_sitemap_contact_icon flex">
                                 <img src="/img/icon/tg.svg" alt="" />
-                            </div>
-                            <div className="footer_sitemap_contact_icon flex">
+                            </a>
+                            <a target="_blanc" href="https://vk.com/ul_ivolga73" className="footer_sitemap_contact_icon flex">
                             <img src="/img/icon/vp.svg" alt="" />
 
-                            </div>
+                            </a>
                         </Nav.Item>
                     </Nav>
                 </div>

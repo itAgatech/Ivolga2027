@@ -15,9 +15,10 @@ if ($data->name) {
     $masseg = $data->masseg;
     $theme = $data->theme;
     $dateTime = date("m.d.Y [H:i]");
-
+    
     /*ЕСЛИ ВСЕ ПОЛЯ ЗАПОЛНЕНЫ НАЧИНАЕМ СОБИРАТЬ ДАННЫЕ ДЛЯ ОТПРАВКИ*/
     $to = "it@agatech.ru"; /* Адрес, куда отправляем письма*/
+    $to2 = "kuprik73alena.ru@mail.ru"; /* Адрес, куда отправляем письма*/
     $subject = "Заявка на сайте от " . $dateTime; /*Тема письма*/
     $headers = "MIME-Version: 1.0\r\n";
     $headers .= "Content-type: text/html; charset=utf-8\r\n";
@@ -65,6 +66,7 @@ if ($data->name) {
     </html>
     ';
     $send = smtpmail($to, $subject, $message, $headers);
+    $send = smtpmail($to2, $subject, $message, $headers);
     echo json_encode(['success' => true]);
 
 

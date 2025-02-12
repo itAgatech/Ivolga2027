@@ -12,6 +12,26 @@ import { useLocation } from "react-router-dom";
 import { useAppContext } from "../../route/Context";
 import ModalForm from "../../modules/popup";
 import PopSlider from "../../modules/sliderPop";
+import PopFoto from "../../modules/popFoto";
+
+let elem = {
+    galary: [
+        "/img/rent/houseComplex/gallary/1.jpg",
+        "/img/rent/houseComplex/gallary/2.jpg",
+        "/img/rent/houseComplex/gallary/3.jpg",
+        "/img/rent/houseComplex/gallary/4.jpg",
+        "/img/rent/houseComplex/gallary/5.jpg",
+        "/img/rent/houseComplex/gallary/6.jpg",
+        "/img/rent/houseComplex/gallary/7.jpg",
+        "/img/rent/houseComplex/gallary/8.jpg",
+        "/img/rent/houseComplex/gallary/9.jpg",
+        "/img/rent/houseComplex/gallary/10.jpg",
+        "/img/rent/houseComplex/gallary/11.jpg",
+        "/img/rent/houseComplex/gallary/12.jpg",
+        "/img/rent/houseComplex/gallary/13.jpg",
+        "/img/rent/houseComplex/gallary/14.jpg",
+    ],
+};
 
 export default function HouseComplex() {
     const location = useLocation();
@@ -19,12 +39,15 @@ export default function HouseComplex() {
         useAppContext(); // Используем контекст
 
     const [menuOpen, setMenuOpen] = useState(false);
+    const [foto, setFoto] = useState(false);
 
     const hashPopUp = (theme) => {
         setFormTheme(theme);
         setModalShow(true);
     };
-
+    const handlePopForm = () => {
+        setFoto(true);
+    };
     return (
         <main className="houseComplex">
             <Container className="container-sm">
@@ -65,7 +88,10 @@ export default function HouseComplex() {
                                     (6 спален и большая
                                     гостиная) с теплым полом
                                 </p>
-                                <Accordion className="child_info_acar" defaultActiveKey="0">
+                                <Accordion
+                                    className="child_info_acar"
+                                    defaultActiveKey="0"
+                                >
                                     <Accordion.Item eventKey="0">
                                         <Accordion.Header className="t16">
                                             1 этаж:
@@ -366,85 +392,127 @@ export default function HouseComplex() {
             />
             <section className="sect-us">
                 <Container className="grid -g4">
-                    <div className="el-set -column-2">
+                    <div
+                        onClick={handlePopForm}
+                        className="el-set -column-2"
+                    >
                         <img
                             src="/img/rent/houseComplex/gallary/1.jpg"
                             alt=""
                         />
                     </div>
-                    <div className="el-set">
+                    <div
+                        onClick={handlePopForm}
+                        className="el-set"
+                    >
                         <img
                             src="/img/rent/houseComplex/gallary/2.jpg"
                             alt=""
                         />
                     </div>
-                    <div className="el-set">
+                    <div
+                        onClick={handlePopForm}
+                        className="el-set"
+                    >
                         <img
                             src="/img/rent/houseComplex/gallary/3.jpg"
                             alt=""
                         />
                     </div>
-                    <div className="el-set">
+                    <div
+                        onClick={handlePopForm}
+                        className="el-set"
+                    >
                         <img
                             src="/img/rent/houseComplex/gallary/4.jpg"
                             alt=""
                         />
                     </div>
-                    <div className="el-set">
+                    <div
+                        onClick={handlePopForm}
+                        className="el-set"
+                    >
                         <img
                             src="/img/rent/houseComplex/gallary/5.jpg"
                             alt=""
                         />
                     </div>
-                    <div className="el-set">
+                    <div
+                        onClick={handlePopForm}
+                        className="el-set"
+                    >
                         <img
                             src="/img/rent/houseComplex/gallary/6.jpg"
                             alt=""
                         />
                     </div>
-                    <div className="el-set">
+                    <div
+                        onClick={handlePopForm}
+                        className="el-set"
+                    >
                         <img
                             src="/img/rent/houseComplex/gallary/7.jpg"
                             alt=""
                         />
                     </div>
-                    <div className="el-set">
+                    <div
+                        onClick={handlePopForm}
+                        className="el-set"
+                    >
                         <img
                             src="/img/rent/houseComplex/gallary/8.jpg"
                             alt=""
                         />
                     </div>
-                    <div className="el-set">
+                    <div
+                        onClick={handlePopForm}
+                        className="el-set"
+                    >
                         <img
                             src="/img/rent/houseComplex/gallary/9.jpg"
                             alt=""
                         />
                     </div>
-                    <div className="el-set -column-2">
+                    <div
+                        onClick={handlePopForm}
+                        className="el-set -column-2"
+                    >
                         <img
                             src="/img/rent/houseComplex/gallary/10.jpg"
                             alt=""
                         />
                     </div>
-                    <div className="el-set">
+                    <div
+                        onClick={handlePopForm}
+                        className="el-set"
+                    >
                         <img
                             src="/img/rent/houseComplex/gallary/11.jpg"
                             alt=""
                         />
                     </div>
-                    <div className="el-set">
+                    <div
+                        onClick={handlePopForm}
+                        className="el-set"
+                    >
                         <img
                             src="/img/rent/houseComplex/gallary/12.jpg"
                             alt=""
                         />
                     </div>
-                    <div className="el-set">
+                    <div
+                        onClick={handlePopForm}
+                        className="el-set"
+                    >
                         <img
                             src="/img/rent/houseComplex/gallary/13.jpg"
                             alt=""
                         />
                     </div>
-                    <div className="el-set">
+                    <div
+                        onClick={handlePopForm}
+                        className="el-set"
+                    >
                         <img
                             src="/img/rent/houseComplex/gallary/14.jpg"
                             alt=""
@@ -452,6 +520,11 @@ export default function HouseComplex() {
                     </div>
                 </Container>
             </section>
+            <PopFoto
+                show={foto}
+                setShow={setFoto}
+                array={elem.galary}
+            />
         </main>
     );
 }

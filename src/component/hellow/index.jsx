@@ -10,19 +10,20 @@ export default function Hellow(params) {
     const handleSelect = (selectedIndex, e) => {
         setIndexGo(selectedIndex);
     };
-
     useEffect(() => {
-        axios
-            .get("/data/slider.json")
-            .then((response) => {
-                setSlide(response.data);
-            })
-            .catch((error) => {
-                console.error(
-                    "Error fetching the JSON data:",
-                    error
-                );
-            });
+        if (slide === null) {
+            axios
+                .get("/data/slider.json")
+                .then((response) => {
+                    setSlide(response.data);
+                })
+                .catch((error) => {
+                    console.error(
+                        "Error fetching the JSON data:",
+                        error
+                    );
+                });
+        }
     }, [slide]);
 
     return (
@@ -46,12 +47,24 @@ export default function Hellow(params) {
                                     }}
                                 ></div>
                                 <div className="hellow_slide_content flex">
-                                    <p className="h3">
-                                        {e.text1}
-                                    </p>
-                                    <h1 className="h1">
-                                        {e.title}
-                                    </h1>
+                                    <p
+                                        dangerouslySetInnerHTML={{
+                                            __html: e.text1,
+                                        }}
+                                        className="h3"
+                                    ></p>
+                                    <h1
+                                        dangerouslySetInnerHTML={{
+                                            __html: e.title,
+                                        }}
+                                        className="h1"
+                                    ></h1>
+                                    <p
+                                        dangerouslySetInnerHTML={{
+                                            __html: e.text2,
+                                        }}
+                                        className="h3"
+                                    ></p>
                                 </div>
                             </Carousel.Item>
                         ))

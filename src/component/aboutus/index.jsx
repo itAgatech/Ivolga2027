@@ -2,7 +2,7 @@ import { Carousel, Container } from "react-bootstrap";
 import "./css/style.css";
 import Title_block from "../title_block";
 import Slider from "react-slick";
-import { useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 import "slick-carousel/slick/slick.css";
 import "slick-carousel/slick/slick-theme.css";
 import { FollowMouseBlockSkin } from "../../modules/FollowMouseBlock/FollowMouseBlock";
@@ -33,6 +33,32 @@ const video = [
     },
 ];
 export default function Aboutus(params) {
+    const videoRefs = useRef([]);
+    const [indexvideo, setindexvideo] = useState(0);
+    const handleVideoPlay = (e, index) => {
+        let a = e.target
+        if (a.paused) {
+            a.play();
+        } else {
+            a.pause();
+       }
+       
+        // Ставим на паузу все видео
+        document
+            .querySelectorAll(".aboutus_slider_item_vidos")
+            .forEach((videoI, i) => {
+                if (i !== index && videoI !== a) {
+                    videoI.pause();
+                }
+            });
+        
+        // Устанавливаем активный индекс
+        setindexvideo(index);
+       
+            
+ 
+ 
+    };
     const sliderRef = useRef(null);
 
     const goToNext = () => {
@@ -73,6 +99,10 @@ export default function Aboutus(params) {
             },
         ],
     };
+    useEffect(() => {
+  
+    }, [indexvideo])
+    
     return (
         <section id="aboutus" className="aboutus sect-basa">
             <Container className="container-sm">
@@ -128,6 +158,10 @@ export default function Aboutus(params) {
                                 <video
                                     className="aboutus_slider_item_vidos"
                                     controls
+                                    onClick={(e) => {
+                                        e.preventDefault();
+                                        handleVideoPlay(e, i);
+                                    }}
                                 >
                                     <source
                                         src={e.url}
@@ -160,17 +194,6 @@ export default function Aboutus(params) {
                         </FollowMouseBlockSkin>
                     </div>
                 </div>
-
-                {/* <div key={i} className="aboutus_content_item i-1">
-                                <h3 className="h3">
-                                    РАСПОЛОЖЕНИЕ
-                                </h3>
-                                <p className="t16">
-                                    Расположен в черте
-                                    города в Заволжском
-                                    районе г.Ульяновска
-                                </p>
-                            </div> */}
             </Container>
         </section>
     );

@@ -3,6 +3,8 @@ import { useLocation } from "react-router";
 
 const ScrollToTop = (props) => {
     const location = useLocation();
+    // console.log(location);
+    
     useEffect(() => {
         const hash = location.hash;
         if (hash) {
@@ -29,7 +31,7 @@ const ScrollToTop = (props) => {
             }
 
         }
-        console.log(sessionStorage);
+        // console.log(sessionStorage);
         
     }, [location]);
 

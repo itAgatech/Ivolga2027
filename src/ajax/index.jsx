@@ -1,6 +1,6 @@
 import axios from "axios";
 
-export const URL_DEFAULT ='https://ivolga.agatech.ru/mail/mail.php';
+export const URL_DEFAULT ='/mail/mail.php';
 
 
 // Функция запроса для выполнения запроса на вход
