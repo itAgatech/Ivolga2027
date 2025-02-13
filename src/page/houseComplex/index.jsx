@@ -282,11 +282,11 @@ export default function HouseComplex() {
                                     <div className="">
                                         <p className="t16">
                                             Время заезда: в{" "}
-                                            10:00
+                                            16:00
                                         </p>
                                         <p className="t16">
                                             Время выезда: в{" "}
-                                            22:00
+                                            14:00
                                         </p>
                                         <a
                                             href="http://"
@@ -320,10 +320,10 @@ export default function HouseComplex() {
                                     />
                                     <div className="">
                                         <p className="t16">
-                                            Будни — 50 000₽
+                                            Будни — 60 000₽
                                         </p>
                                         <p className="t16">
-                                            Выходные — 50
+                                            Выходные — 60
                                             000₽
                                         </p>
                                     </div>

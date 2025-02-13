@@ -21,7 +21,7 @@ export default function Rest(params) {
                             </h3>
                             <p className="t16">
                                 На территории базы имеются
-                                две детские игровые <br />{" "}
+                                четыре детские игровые <br />{" "}
                                 площадки
                             </p>
                         </div>
@@ -35,10 +35,7 @@ export default function Rest(params) {
                             </h3>
                             <p className="t16">
                                 Для ваших детей организована
-                                детская игровая комната. Вы
-                                можете спокойно оставить
-                                своих детей под присмотром
-                                опытных аниматоров-педагогов
+                                детская игровая комната.
                             </p>{" "}
                         </div>
                     </div>
@@ -61,7 +58,7 @@ export default function Rest(params) {
                         data-aos-once className="rest_content_item i-4">
                         <div className="rest_content_item_text">
                             <h3 className="h3">
-                                крытый бассейн
+                                открытый  бассейн
                             </h3>
                             <p className="t16">
                                 Летний уличный бассейн

@@ -6,12 +6,12 @@
 
         padding: 13px 27px !important;
         @media only screen and (max-width: 640px) {
-            span{
+            span {
                 display: none;
             }
-            padding:10px 15px !important;
+            padding: 10px 15px !important;
             border-radius: 50%;
-            &::before{
+            &::before {
                 content: url(../../../../public/img/icon/tel.svg);
                 display: flex;
                 align-items: center;
@@ -22,8 +22,8 @@
                 transition: 300ms;
             }
 
-            &:hover{
-                &::before{
+            &:hover {
+                &::before {
                     filter: brightness(2.5) opacity(3.5);
                 }
             }
@@ -54,6 +54,9 @@
     &_nav {
         gap: 70px;
         justify-content: flex-end;
+        @media only screen and (max-width: 1800px) {
+            gap: 50px;
+        }
     }
     &_logo {
         position: absolute;
@@ -68,6 +71,10 @@
 
     &_menu {
         margin-right: 70px;
+        @media only screen and (max-width: 1600px) {
+        margin-right: 20px;
+
+        }
 
         @media only screen and (max-width: 1400px) {
             justify-content: center;
@@ -80,10 +87,15 @@
     &_contact {
         &_soc {
             display: none;
+
+            .footer_sitemap_link_item {
+                color: var(--grin);
+            }
             @media only screen and (max-width: 1400px) {
                 display: flex;
                 flex-direction: column;
                 align-items: center;
+                gap: 10px;
             }
         }
     }
@@ -94,7 +106,7 @@
         border-radius: 12px;
 
         justify-content: flex-end;
-        gap: 70px;
+        gap: 20px;
 
         @media only screen and (max-width: 1200px) {
             padding: 15px 20px;
@@ -105,16 +117,15 @@
         }
     }
     @media only screen and (max-width: 1400px) {
-        .navbar-toggler{
+        .navbar-toggler {
             border: none;
-            span{
+            span {
                 display: none;
             }
-            &::before{
-                content: 'Меню';
+            &::before {
+                content: "Меню";
                 color: #ffffff;
             }
         }
     }
-    
 }

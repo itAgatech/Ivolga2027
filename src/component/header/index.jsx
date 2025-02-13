@@ -62,6 +62,12 @@ export default function Header(params) {
                                     +7 (937) 275-35-15
                                 </a>
                                 <a
+                                    className="footer_sitemap_contact_tel"
+                                    href="tel:+79272700212"
+                                >
+                                    +7 (927) 270-02-12
+                                </a>
+                                <a
                                     className="footer_sitemap_link_item"
                                     href=""
                                 >
@@ -98,6 +104,14 @@ export default function Header(params) {
                     >
                        <span className="t18">
                        +7 (937) 275-35-15
+                       </span>
+                    </Nav.Link>
+                    <Nav.Link
+                        className="button flex header_tel t18"
+                        href="tel:+79272700212"
+                    >
+                       <span className="t18">
+                       +7 (927) 270-02-12
                        </span>
                     </Nav.Link>
                 </Container>

@@ -28,7 +28,11 @@ export default function InteraktivMap(params) {
     const extractListItems = (rentObject) => {
         return Object.values(rentObject) // Получаем массив значений всех ключей
             .flatMap(category => category.type || []) // Получаем массив `type` для каждой категории, если он существует
-            .flatMap(type => type.list || []); // Получаем массив `list` для каждого `type`, если он существует
+            .flatMap(type => type.list || []) // Получаем массив `list` для каждого `type`, если он существует
+            .map(item => ({ // Добавляем уникальный ключ `id` для каждого элемента
+                ...item,
+                id: `${item.typeTitle}_${item.title}` // Формируем `id` из `typeTitle` и `title`
+            }));
     };
     if (!data) {
             return (

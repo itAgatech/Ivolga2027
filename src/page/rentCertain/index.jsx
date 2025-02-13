@@ -114,8 +114,7 @@ export default function RentCertain() {
 
                         <div className="child_info-content">
                             <div className="child_info-content_text">
-                                <p className="t16">
-                                    {typ.description}
+                                <p className="t16" dangerouslySetInnerHTML={{__html:elem.description}}>
                                 </p>
 
                                 <div className="child_info-content_text_infobox ">
@@ -124,14 +123,19 @@ export default function RentCertain() {
                                         alt="Время размещения"
                                     />
                                     <div className="">
-                                        <p className="t16">
+                                        {elem.check_in !== null ? <> <p className="t16">
                                             Время заезда: в{" "}
-                                            {typ.check_in}
+                                            {elem.check_in}
                                         </p>
                                         <p className="t16">
                                             Время выезда: в{" "}
-                                            {typ.check_out}
+                                            {elem.check_out}
+                                        </p></>:
+                                        <p className="t16">
+                                            Круглосуточно
                                         </p>
+                                        }
+                                       
                                         <a
                                             href="http://"
                                             className="link"
@@ -152,33 +156,33 @@ export default function RentCertain() {
                                         <p className="t16">
                                             Вместимость — до{" "}
                                             {
-                                                typ.capacity
+                                                elem.capacity
                                                     .total
                                             }{" "}
                                             человек
                                         </p>
-                                        {typ.capacity
+                                        {/* {elem.capacity
                                             .sleeping_places !==
                                             null && (
                                             <p className="t16">
                                                 Спальных
                                                 мест —{" "}
                                                 {
-                                                    typ
+                                                    elem
                                                         .capacity
                                                         .sleeping_places
                                                         .min
                                                 }
                                                 -
                                                 {
-                                                    typ
+                                                    elem
                                                         .capacity
                                                         .sleeping_places
                                                         .max
                                                 }{" "}
                                                 человек
                                             </p>
-                                        )}
+                                        )} */}
                                     </div>
                                 </div>
                                 <div className="child_info-content_text_infobox ">
@@ -204,7 +208,7 @@ export default function RentCertain() {
                                     </div>
                                 </div>
                                 <p className="t16">
-                                    {typ.additional_services.map(
+                                    {elem.additional_services.map(
                                         (e, i) => (
                                                 <span
                                                     key={i}
@@ -232,7 +236,7 @@ export default function RentCertain() {
                         </div>
                     </div>
                 </Container>
-                <Specifications arrSoec={typ.advantages} />
+                <Specifications arrSoec={elem.advantages} />
             </section>
             <ModalForm
                 show={modalShow}

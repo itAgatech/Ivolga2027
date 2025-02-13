@@ -50,6 +50,11 @@
   gap: 70px;
   justify-content: flex-end;
 }
+@media only screen and (max-width: 1800px) {
+  .header_nav {
+    gap: 50px;
+  }
+}
 .header_logo {
   position: absolute;
   left: 0;
@@ -62,6 +67,11 @@
 .header_menu {
   margin-right: 70px;
 }
+@media only screen and (max-width: 1600px) {
+  .header_menu {
+    margin-right: 20px;
+  }
+}
 @media only screen and (max-width: 1400px) {
   .header_menu {
     justify-content: center;
@@ -70,11 +80,15 @@
 .header_contact_soc {
   display: none;
 }
+.header_contact_soc .footer_sitemap_link_item {
+  color: var(--grin);
+}
 @media only screen and (max-width: 1400px) {
   .header_contact_soc {
     display: flex;
     flex-direction: column;
     align-items: center;
+    gap: 10px;
   }
 }
 .header .container {
@@ -83,7 +97,7 @@
   position: relative;
   border-radius: 12px;
   justify-content: flex-end;
-  gap: 70px;
+  gap: 20px;
 }
 @media only screen and (max-width: 1200px) {
   .header .container {
