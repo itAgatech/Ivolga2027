@@ -54,7 +54,7 @@ export default function Banquet(params) {
                         <h3 className="h3">свадьбы</h3>
                         <div className="hover_in_img">
                             <img
-                                src="/img/banquet/swadb.jpg"
+                                src="/img/banquet/swadb.webp"
                                 alt="свадьбы"
                             />
                         </div>
@@ -69,7 +69,7 @@ export default function Banquet(params) {
                         <h3 className="h3">банкеты</h3>
                         <div className="hover_in_img">
                             <img
-                                src="/img/banquet/banket.jpg"
+                                src="/img/banquet/banket.webp"
                                 alt="банкеты"
                             />
                         </div>
@@ -84,7 +84,7 @@ export default function Banquet(params) {
                         <h3 className="h3"> корпоративы</h3>
                         <div className="hover_in_img">
                             <img
-                                src="/img/banquet/korp.jpg"
+                                src="/img/banquet/korp.webp"
                                 alt="корпоративы"
                             />
                         </div>

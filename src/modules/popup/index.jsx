@@ -116,7 +116,7 @@ function ModalForm(params) {
                         />
 
                         <InputMask
-                            mask="+_ (___) ___-__-__"
+                            mask="+7 (___) ___-__-__"
                             placeholder="Телефон*"
                             name="tel"
                             required

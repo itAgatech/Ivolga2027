@@ -34,7 +34,7 @@ export default function Habitation(params) {
                             </h3>
                             <div className="hover_from_img">
                                 <img
-                                    src="/img/habitation/haus.jpg"
+                                    src="/img/habitation/haus.webp"
                                     alt="беседки"
                                 />
                             </div>
@@ -52,7 +52,7 @@ export default function Habitation(params) {
                         <h3 className="h3">беседки</h3>
                         <div className="hover_in_img">
                             <img
-                                src="/img/habitation/besed.jpg"
+                                src="/img/habitation/besed.webp"
                                 alt="беседки"
                             />
                         </div>
@@ -68,7 +68,7 @@ export default function Habitation(params) {
                         <h3 className="h3">баня и сауна</h3>
                         <div className="hover_in_img">
                             <img
-                                src="/img/habitation/banSauns.jpg"
+                                src="/img/habitation/banSauns.webp"
                                 alt="беседки"
                             />
                         </div>
@@ -84,7 +84,7 @@ export default function Habitation(params) {
                         <h3 className="h3">веранды</h3>
                         <div className="hover_in_img">
                             <img
-                                src="/img/habitation/verand.jpg"
+                                src="/img/habitation/verand.webp"
                                 alt="беседки"
                             />
                         </div>
@@ -102,7 +102,7 @@ export default function Habitation(params) {
                             </h3>
                             <div className="hover_from_img">
                                 <img
-                                    src="/img/habitation/guest.jpg"
+                                    src="/img/habitation/guest.webp"
                                     alt="беседки"
                                 />
                             </div>

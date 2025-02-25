@@ -39,7 +39,7 @@ export default function Hellow(params) {
                 >
                     {slide !== null ? (
                         slide.map((e, i) => (
-                            <Carousel.Item className="hellow_slide_item">
+                            <Carousel.Item key={i} className="hellow_slide_item">
                                 <div
                                     className="hellow_slide_img"
                                     style={{
