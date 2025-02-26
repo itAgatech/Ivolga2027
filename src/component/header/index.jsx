@@ -1,5 +1,7 @@
 import {
     Container,
+    Dropdown,
+    DropdownButton,
     Nav,
     Navbar,
     NavDropdown,
@@ -82,13 +84,21 @@ export default function Header(params) {
                                     </p>
                                 </Nav.Item>
                                 <Nav.Item className="flex footer_sitemap_contact_icon_box">
-                                    <a target="_blanc" href="https://t.me/ivolga73" className="footer_sitemap_contact_icon flex">
+                                    <a
+                                        target="_blanc"
+                                        href="https://t.me/ivolga73"
+                                        className="footer_sitemap_contact_icon flex"
+                                    >
                                         <img
                                             src="/img/icon/tg.svg"
                                             alt=""
                                         />
                                     </a>
-                                    <a target="_blank" href="https://vk.com/ul_ivolga73" className="footer_sitemap_contact_icon flex">
+                                    <a
+                                        target="_blank"
+                                        href="https://vk.com/ul_ivolga73"
+                                        className="footer_sitemap_contact_icon flex"
+                                    >
                                         <img
                                             src="/img/icon/vp.svg"
                                             alt=""
@@ -102,18 +112,43 @@ export default function Header(params) {
                         className="button flex header_tel t18"
                         href="tel:+79372753515"
                     >
-                       <span className="t18">
-                       +7 (937) 275-35-15
-                       </span>
+                        <span className="t18">
+                            +7 (937) 275-35-15
+                        </span>
                     </Nav.Link>
                     <Nav.Link
                         className="button flex header_tel t18"
                         href="tel:+79272700212"
                     >
-                       <span className="t18">
-                       +7 (927) 270-02-12
-                       </span>
+                        <span className="t18">
+                            +7 (927) 270-02-12
+                        </span>
                     </Nav.Link>
+                    <DropdownButton
+                        className="header_tel_mob"
+                        drop={"start"}
+                        variant="secondary"
+                        title={
+                            <img
+                                src="img/icon/tel.svg"
+                                alt=""
+                            />
+                        }
+                    >
+                        <Dropdown.Item  href="tel:+79372753515" eventKey="1">
+                          
+                                <span className="t18">
+                                    +7 (937) 275-35-15
+                                </span>
+                           
+                        </Dropdown.Item>
+                        <Dropdown.Item   href="tel:+79272700212" eventKey="2">
+                    
+                                <span className="t18">
+                                    +7 (927) 270-02-12
+                                </span>
+                        </Dropdown.Item>
+                    </DropdownButton>
                 </Container>
             </Navbar>
         </header>

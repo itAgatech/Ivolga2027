@@ -24,7 +24,7 @@ export default function Habitation(params) {
 
                 <div className="habitation_content">
                     <FollowMouseBlock
-                        followmouse
+                        followmouse={true}
                         className="habitation_content_item i-1 hover_from"
                         to={"/rent/house_complex"}
                     >
@@ -93,7 +93,7 @@ export default function Habitation(params) {
                     <FollowMouseBlock
                       
                         className="habitation_content_item i-5 hover_from"
-                        followmouse
+                        followmouse={true}
                         to={`/rent/guest_home/`}
                     >
                         <div >

@@ -38,7 +38,7 @@
 }
 .banquet_content_item.i-1 {
   grid-column: span 3;
-  background: url("../../../../public/img/banquet/gl.jpg");
+  background: url("../../../../public/img/banquet/gl.webp");
   background-size: cover;
   background-repeat: no-repeat;
   align-items: center;

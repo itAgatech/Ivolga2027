@@ -180,14 +180,14 @@ export default function Aboutus(params) {
                     <div className="aboutus_slider_arrow">
                         <FollowMouseBlockSkin
                             onClick={goToPrev}
-                            followmouse
+                            followmouse={true}
                             className="aboutus_slider_arrow_item left"
                         >
                             <div></div>
                         </FollowMouseBlockSkin>
                         <FollowMouseBlockSkin
                             onClick={goToNext}
-                            followmouse
+                            followmouse={true}
                             className="aboutus_slider_arrow_item right"
                         >
                             <div></div>

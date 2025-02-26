@@ -109,13 +109,7 @@ export default function InteraktivMap(params) {
 <rect width="83.4719" height="60.0194" transform="translate(425.807 267.363)"/>
 </svg>
 
-                                {/* <img
-                                    src="/img/map/mask.svg"
-                                    alt="Интерактивная карта"
-                                    useMap="#map"
-                        className="interaktivMap-mask"
 
-                                /> */}
                             </div>
                         </TransformComponent>
                     </TransformWrapper>

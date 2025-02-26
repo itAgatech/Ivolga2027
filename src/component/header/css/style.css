@@ -7,25 +7,36 @@
   font-weight: 700;
   padding: 13px 27px !important;
 }
-@media only screen and (max-width: 640px) {
+@media only screen and (max-width: 991px) {
   .header_tel {
-    padding: 10px 15px !important;
-    border-radius: 50%;
-  }
-  .header_tel span {
     display: none;
   }
-  .header_tel::before {
-    content: url(../../../../public/img/icon/tel.svg);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    width: 20px;
-    height: auto;
-    transition: 300ms;
-  }
-  .header_tel:hover::before {
-    filter: brightness(2.5) opacity(3.5);
+}
+.header_tel_mob {
+  display: none;
+}
+.header_tel_mob button {
+  background: var(--grin);
+  border-color: var(--grinB);
+}
+.header_tel_mob button:hover {
+  background: var(--grinB);
+}
+.header_tel_mob .dropdown-item:hover, .header_tel_mob .dropdown-item:focus {
+  background-color: var(--grin);
+}
+.header_tel_mob .btn-check:checked + .btn,
+.header_tel_mob :not(.btn-check) + .btn:active,
+.header_tel_mob .btn:first-child:active,
+.header_tel_mob .btn.active,
+.header_tel_mob .btn.show {
+  color: #fff;
+  background-color: var(--grinB);
+  border-color: var(--grinB);
+}
+@media only screen and (max-width: 991px) {
+  .header_tel_mob {
+    display: block;
   }
 }
 .header_link {

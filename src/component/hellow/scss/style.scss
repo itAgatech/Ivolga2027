@@ -77,6 +77,10 @@
             border-radius: var(--br);
             background-repeat: no-repeat !important;
             background-size: cover !important;
+
+            @media only screen and (max-width: 450px) {
+                background-position: center center !important;
+            }
         }
     }
     .t26 {

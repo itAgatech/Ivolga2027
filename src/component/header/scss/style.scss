@@ -5,31 +5,60 @@
         font-weight: 700;
 
         padding: 13px 27px !important;
-        @media only screen and (max-width: 640px) {
-            span {
-                display: none;
-            }
-            padding: 10px 15px !important;
-            border-radius: 50%;
-            &::before {
-                content: url(../../../../public/img/icon/tel.svg);
-                display: flex;
-                align-items: center;
-                justify-content: center;
+        @media only screen and (max-width: 991px) {
+            display: none;
+            // span {
+            //     display: none;
+            // }
+            // padding: 10px 15px !important;
+            // border-radius: 50%;
+            // &::before {
+            //     content: url(../../../../public/img/icon/tel.svg);
+            //     display: flex;
+            //     align-items: center;
+            //     justify-content: center;
 
-                width: 20px;
-                height: auto;
-                transition: 300ms;
-            }
+            //     width: 20px;
+            //     height: auto;
+            //     transition: 300ms;
+            // }
 
-            &:hover {
-                &::before {
-                    filter: brightness(2.5) opacity(3.5);
-                }
-            }
+            // &:hover {
+            //     &::before {
+            //         filter: brightness(2.5) opacity(3.5);
+            //     }
+            // }
         }
 
-        @media only screen and (max-width: 500px) {
+        &_mob {
+            display: none;
+
+            button {
+                background: var(--grin);
+                border-color: var(--grinB);
+
+                &:hover {
+                    background: var(--grinB);
+                }
+            }
+            .dropdown-item {
+                &:hover,
+                &:focus {
+                    background-color: var(--grin);
+                }
+            }
+            .btn-check:checked + .btn,
+            :not(.btn-check) + .btn:active,
+            .btn:first-child:active,
+            .btn.active,
+            .btn.show {
+                color: #fff;
+                background-color: var(--grinB);
+                border-color: var(--grinB);
+            }
+            @media only screen and (max-width: 991px) {
+                display: block;
+            }
         }
     }
 
@@ -72,8 +101,7 @@
     &_menu {
         margin-right: 70px;
         @media only screen and (max-width: 1600px) {
-        margin-right: 20px;
-
+            margin-right: 20px;
         }
 
         @media only screen and (max-width: 1400px) {

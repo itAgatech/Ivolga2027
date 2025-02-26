@@ -1,5 +1,11 @@
 [
-
+    {
+        "img":"./img/hellow/slide/23f25.webp",
+        "webp":"./img/hellow/slide/23f25.webp",
+        "title":"С Днем <br> защитника <br> отечества!",
+        "text1":"С праздником! С 23 февраля!",
+        "text2":""
+    },
     {
         "img":"./img/hellow/slide/2.jpg",
         "title":"скидка 20% <br> на проживание",

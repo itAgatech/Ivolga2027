@@ -30,7 +30,7 @@ export default function Banquet(params) {
                     <FollowMouseBlock
                         to={"/restaurant"}
                         className="banquet_content_item i-1 flex"
-                        followmouse
+                        followmouse={true}
                     >
                         <div>
                             <h3 className="h2">
