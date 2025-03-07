@@ -1,19 +1,21 @@
 [
     {
-        "img":"./img/hellow/slide/23f25.webp",
-        "webp":"./img/hellow/slide/23f25.webp",
-        "title":"С Днем <br> защитника <br> отечества!",
-        "text1":"С праздником! С 23 февраля!",
+        "img":"./img/hellow/slide/8mart.webp",
+        "imgMob":"./img/hellow/slide/8martMod.webp",
+        "title":"",
+        "text1":"",
         "text2":""
     },
     {
         "img":"./img/hellow/slide/2.jpg",
+        "imgMob":null,
         "title":"скидка 20% <br> на проживание",
         "text1":"Акция ко дню влюбленных!",
         "text2":""
     },
     {
         "img":"./img/hellow/slide/1.jpg",
+        "imgMob":null,
         "title":"Комфортабельный отдых на свежем воздухе",
         "text1":"",
         "text2":""

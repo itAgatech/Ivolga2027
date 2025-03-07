@@ -43,7 +43,7 @@ export default function Hellow(params) {
                                 <div
                                     className="hellow_slide_img"
                                     style={{
-                                        background: `url(${e.img})`,
+                                        background: `url(${window.innerWidth >= 750 ? e.img : e.imgMob !==null ? e.imgMob :e.img})`,
                                     }}
                                 ></div>
                                 <div className="hellow_slide_content flex">
