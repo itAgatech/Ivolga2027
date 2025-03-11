@@ -1,4 +1,4 @@
-import { NavLink, useParams } from "react-router-dom";
+import { useParams } from "react-router-dom";
 import { Breadcrumb, Container } from "react-bootstrap";
 import { useEffect, useState } from "react";
 import axios from "axios";
@@ -57,7 +57,43 @@ export default function RentCertain() {
                 );
             });
     }, [params.categor]);
+    useEffect(() => {
+        if (elem != null) {
+            // Обновляем существующие метатеги
+            const metaDescription = document.querySelector(
+                'meta[name="description"]'
+            );
+            const metaOGTitle = document.querySelector(
+                'meta[property="og:title"]'
+            );
+            const metaOGDescription =
+                document.querySelector(
+                    'meta[property="og:description"]'
+                );
+            const metaOGUrl = document.querySelector(
+                'meta[property="og:url"]'
+            );
+            const metaOGIMG = document.querySelector(
+                'meta[property="og:image"]'
+            );
 
+            if (metaDescription)
+                metaDescription.content = elem.description;
+            if (metaOGTitle)
+                metaOGTitle.content =
+                  " " + cat.nameKat + ", " +elem.typeName + " - " +elem.name+ ' | Турбаза в Ульяновске "Иволга"';
+            if (metaOGDescription)
+                metaOGDescription.content =
+                    elem.description;
+            if (metaOGUrl) metaOGUrl.content = url;
+            if (metaOGIMG)
+                metaOGIMG.content = `https://xn--73-6kchf2awx.xn--p1ai${elem.previevImg}`;
+
+            // Обновляем заголовок страницы
+            document.title =
+                " " + cat.nameKat + ", " +elem.typeName + " - " +elem.name+ ' | Турбаза в Ульяновске "Иволга"';
+        }
+    }, [elem]);
     if (!elem) {
         return (
             <Container className="container-sm">
@@ -74,7 +110,9 @@ export default function RentCertain() {
         setFoto(true)
 
     }
-    
+  
+    const url = window.location.href;
+
     return (
         <main className="rentCertain">
             <Container className="container-sm">

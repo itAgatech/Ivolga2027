@@ -75,6 +75,41 @@ export default function Restaurant() {
                 });
         }
     }, [restaran]);
+    useEffect(() => {
+        const url = window.location.href;
+
+        // Обновляем существующие метатеги
+        const metaDescription = document.querySelector(
+            'meta[name="description"]'
+        );
+        const metaOGTitle = document.querySelector(
+            'meta[property="og:title"]'
+        );
+        const metaOGDescription =
+            document.querySelector(
+                'meta[property="og:description"]'
+            );
+        const metaOGUrl = document.querySelector(
+            'meta[property="og:url"]'
+        );
+        const metaOGIMG = document.querySelector(
+            'meta[property="og:image"]'
+        );
+
+        if (metaDescription)
+            metaDescription.content =" Посетив ресторан базы отдыха Иволга, Вы, несомненно, ощутите всю красоту и шарм времен Пушкина. Ресторан оснащен деревянной мебелью из сосны, чучела диких животных, стилизованные люстры и бра создают незабываемую атмосферу 19 века. Обеденный зал готов принять до 100 человек и работает для вас круглосуточно.";
+        if (metaOGTitle)
+            metaOGTitle.content ='Проведение мероприятий | Турбаза в Ульяновске "Иволга"';
+        if (metaOGDescription)
+            metaOGDescription.content =" Посетив ресторан базы отдыха Иволга, Вы, несомненно, ощутите всю красоту и шарм времен Пушкина. Ресторан оснащен деревянной мебелью из сосны, чучела диких животных, стилизованные люстры и бра создают незабываемую атмосферу 19 века. Обеденный зал готов принять до 100 человек и работает для вас круглосуточно.";
+        if (metaOGUrl) metaOGUrl.content = url;
+        if (metaOGIMG)
+            metaOGIMG.content = `https://xn--73-6kchf2awx.xn--p1ai/img/restaurant/banket.jpg`;
+
+        // Обновляем заголовок страницы
+        document.title =
+            'Проведение мероприятий | Турбаза в Ульяновске "Иволга"';
+}, []);
     const handlePopForm = () => {
         setFoto(true);
     };

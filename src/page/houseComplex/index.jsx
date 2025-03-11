@@ -48,6 +48,42 @@ export default function HouseComplex() {
     const handlePopForm = () => {
         setFoto(true);
     };
+    useEffect(() => {
+            const url = window.location.href;
+
+            // Обновляем существующие метатеги
+            const metaDescription = document.querySelector(
+                'meta[name="description"]'
+            );
+            const metaOGTitle = document.querySelector(
+                'meta[property="og:title"]'
+            );
+            const metaOGDescription =
+                document.querySelector(
+                    'meta[property="og:description"]'
+                );
+            const metaOGUrl = document.querySelector(
+                'meta[property="og:url"]'
+            );
+            const metaOGIMG = document.querySelector(
+                'meta[property="og:image"]'
+            );
+
+            if (metaDescription)
+                metaDescription.content ="   Большой двухэтажный дом с верандой на 12–ть мест + 6 дополнительных мест (6 спален и большая гостиная) с теплым полом";
+            if (metaOGTitle)
+                metaOGTitle.content =
+                  'Аренда - Комплекс Хаус | Турбаза в Ульяновске "Иволга"';
+            if (metaOGDescription)
+                metaOGDescription.content ="   Большой двухэтажный дом с верандой на 12–ть мест + 6 дополнительных мест (6 спален и большая гостиная) с теплым полом";
+            if (metaOGUrl) metaOGUrl.content = url;
+            if (metaOGIMG)
+                metaOGIMG.content = `https://xn--73-6kchf2awx.xn--p1ai/img/rent/houseComplex/prev.jpg`;
+
+            // Обновляем заголовок страницы
+            document.title =
+                'Аренда - Комплекс Хаус | Турбаза в Ульяновске "Иволга"';
+    }, []);
     return (
         <main className="houseComplex">
             <Container className="container-sm">
