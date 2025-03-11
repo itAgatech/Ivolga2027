@@ -1,4 +1,5 @@
 import {
+    CloseButton,
     Container,
     Dropdown,
     DropdownButton,
@@ -8,8 +9,12 @@ import {
 } from "react-bootstrap";
 import "./css/style.css";
 import { NavLink } from "react-router-dom";
+import { useState } from "react";
 
 export default function Header(params) {
+     const [show, setShow] = useState(false);
+     const handleClose = () => setShow(false);
+     const handleToggle = () => setShow(!show);
     return (
         <header id="header" className="header">
             <Navbar expand="xxl">
@@ -20,8 +25,9 @@ export default function Header(params) {
                     >
                         <img src="/logo.png" alt="" />
                     </Navbar.Brand>
-                    <Navbar.Toggle aria-controls="basic-navbar-nav" />
+                    <Navbar.Toggle onClick={handleToggle}  aria-controls="basic-navbar-nav" />
                     <Navbar.Offcanvas
+                      show={show} onHide={handleClose}
                         className="header_menu"
                         id="basic-navbar-nav"
                     >
@@ -106,6 +112,7 @@ export default function Header(params) {
                                     </a>
                                 </Nav.Item>
                             </div>
+                            <CloseButton className="header_menu_close" onClick={handleToggle}/>
                         </Nav>
                     </Navbar.Offcanvas>
                     <Nav.Link

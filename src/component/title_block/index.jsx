@@ -7,7 +7,7 @@ export default function Title_block({
  
     return (
         <div
-            data-aos="fade-up"
+            data-aos="fade-down"
             data-aos-delay="200"
             data-aos-once
             className="title flex"

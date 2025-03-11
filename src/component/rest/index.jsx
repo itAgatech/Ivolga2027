@@ -13,7 +13,7 @@ export default function Rest(params) {
 
                 <div className="rest_content">
                     <div   data-aos="fade-down"
-                        data-aos-delay="300"
+                        data-aos-delay="200"
                         data-aos-once className="rest_content_item i-1">
                         <div className="rest_content_item_text">
                             <h3 className="h3">
@@ -27,7 +27,7 @@ export default function Rest(params) {
                         </div>
                     </div>
                     <div data-aos="fade-down"
-                        data-aos-delay="300"
+                        data-aos-delay="200"
                         data-aos-once className="rest_content_item i-2">
                         <div className="rest_content_item_text">
                             <h3 className="h3">
@@ -40,7 +40,7 @@ export default function Rest(params) {
                         </div>
                     </div>
                     <div  data-aos="fade-down"
-                        data-aos-delay="400"
+                        data-aos-delay="200"
                         data-aos-once className="rest_content_item i-3">
                         <div className="rest_content_item_text">
                             <h3 className="h3">
@@ -54,7 +54,7 @@ export default function Rest(params) {
                         </div>
                     </div>
                     <div  data-aos="fade-down"
-                        data-aos-delay="400"
+                        data-aos-delay="200"
                         data-aos-once className="rest_content_item i-4">
                         <div className="rest_content_item_text">
                             <h3 className="h3">

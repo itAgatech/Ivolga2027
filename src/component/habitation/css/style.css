@@ -20,6 +20,11 @@
     grid-template-rows: 270px 160px 160px;
   }
 }
+@media only screen and (max-width: 480px) {
+  .habitation_content {
+    grid-template-rows: 123px 109px 110px;
+  }
+}
 .habitation_content_item {
   border: 1px solid var(--greyB);
   border-radius: var(--br);
@@ -33,6 +38,11 @@
   position: relative;
   overflow: hidden;
   cursor: pointer;
+}
+@media only screen and (max-width: 480px) {
+  .habitation_content_item {
+    padding: 3px 7px;
+  }
 }
 .habitation_content_item .h3 {
   text-transform: uppercase;
@@ -80,4 +90,13 @@
   border: 1px solid var(--grin);
   background: #ffffff;
   z-index: 3;
+}
+@media only screen and (max-width: 480px) {
+  .habitation_content_item.counts::before {
+    right: 9px;
+    top: 13px;
+    width: 22px;
+    height: 22px;
+    font-size: 9px;
+  }
 }/*# sourceMappingURL=style.css.map */

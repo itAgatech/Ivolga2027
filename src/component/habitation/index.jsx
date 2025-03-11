@@ -42,7 +42,7 @@ export default function Habitation(params) {
                     </FollowMouseBlock>
 
                     <NavLink
-                     data-aos="fade-down-left"
+                     data-aos="fade-down"
                      data-aos-delay="200"
                      data-aos-once
                         to={`/rent/gazebos`}
@@ -58,8 +58,8 @@ export default function Habitation(params) {
                         </div>
                     </NavLink>
                     <NavLink
-                   data-aos="fade-up-right"
-                   data-aos-delay="300"
+                   data-aos="fade-down"
+                   data-aos-delay="220"
                    data-aos-once
                         to={`/rent/bathsSaunas`}
                         data-count="1+1"
@@ -74,8 +74,8 @@ export default function Habitation(params) {
                         </div>
                     </NavLink>
                     <NavLink
-                    data-aos="fade-up-right"
-                    data-aos-delay="700"
+                    data-aos="fade-down"
+                    data-aos-delay="230"
                     data-aos-once
                         to={`rent/verandas/`}
                         data-count="5"

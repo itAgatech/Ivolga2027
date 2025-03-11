@@ -3,7 +3,7 @@ import './css/style.css'; // Импортируйте ваш CSS файл
 import { NavLink } from 'react-router-dom';
 
 
-const FollowMouseBlock = ({ children, followmouse, className, to }) => {
+const FollowMouseBlock = ({ children, followmouse=false, className, to }) => {
     const blockRef = useRef(null);
 
     useEffect(() => {
@@ -48,7 +48,7 @@ const FollowMouseBlock = ({ children, followmouse, className, to }) => {
 
     return (
         <NavLink data-aos="fade-down"
-        data-aos-delay="300"
+        data-aos-delay="200"
         data-aos-once to={to} ref={blockRef} className={`block ${className || ''}`}>
             {children}
         </NavLink>

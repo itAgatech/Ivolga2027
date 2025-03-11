@@ -13,18 +13,13 @@
         grid-template-rows: repeat(4, 300px);
 
     }
+    @media only screen and (max-width: 480px){
+        grid-template-rows: repeat(4, 150px);
+
+    }
         &_item {
             // border: 1px solid var(--greyB);
-            border-radius: var(--br);
-            height: 100%;
-            z-index: 2;
-            padding: var(--pad);
-            display: flex;
-            align-items: flex-start;
-            justify-content: flex-end;
-            position: relative;
-            flex-direction: column;
-            cursor: pointer;
+          
 
             &_text{
                 color: #fff;
@@ -46,22 +41,40 @@
                 background: url("../../../../public/img/rest/dp.webp");
                 background-size: cover;
                 background-repeat: no-repeat;
+                background-position: bottom;
             }
             &.i-2 {
                 background: url("../../../../public/img/rest/ik.webp");
                 background-size: cover;
                 background-repeat: no-repeat;
+                background-position: bottom;
+
             }
             &.i-3 {
                 background: url("../../../../public/img/rest/po.webp");
                 background-size: cover;
                 background-repeat: no-repeat;
+                background-position: bottom;
+
             }
             &.i-4 {
                 background: url("../../../../public/img/rest/kb.webp");
                 background-size: cover;
                 background-repeat: no-repeat;
+                background-position: bottom;
+
             }
+
+              border-radius: var(--br);
+            height: 100%;
+            z-index: 2;
+            padding: var(--pad);
+            display: flex;
+            align-items: flex-start;
+            justify-content: flex-end;
+            position: relative;
+            flex-direction: column;
+            cursor: pointer;
         }
     }
 }

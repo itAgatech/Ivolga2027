@@ -23,7 +23,8 @@
     }
     @media only screen and (max-width: 400px) {
         --pad: 10px;
-        --margSect: 60px;
+        --margSect: 30px;
+        --br: 8px;
     }
 }
 * {
@@ -72,6 +73,13 @@
 a {
     text-decoration: none;
 }
+// body {
+//     background-image: url(../../public/380.jpg);
+//     background-size: contain;
+//     * {
+//         opacity: 0.8;
+//     }
+// }
 .h1 {
     font-size: clamp(30px, 5vw + 7px, 68px);
     font-weight: 500;
@@ -84,10 +92,11 @@ a {
 .h2 {
     font-size: clamp(36px, 4vw + 7px, 72px);
     font-weight: 500;
-    line-height: 120%;
     text-align: left;
     text-underline-position: from-font;
     text-decoration-skip-ink: none;
+
+    line-height: 93%;
 }
 .h3 {
     font-size: clamp(16px, 2vw + 3px, 36px);
@@ -124,7 +133,7 @@ a {
     text-decoration-skip-ink: none;
 }
 .t28 {
-    font-size: clamp(18px, 2.5em, 28px);
+    font-size: clamp(16px, 3vw + 4px, 28px);
     font-weight: 500;
     line-height: 28.28px;
     text-align: center;

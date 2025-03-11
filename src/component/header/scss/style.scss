@@ -7,27 +7,6 @@
         padding: 13px 27px !important;
         @media only screen and (max-width: 991px) {
             display: none;
-            // span {
-            //     display: none;
-            // }
-            // padding: 10px 15px !important;
-            // border-radius: 50%;
-            // &::before {
-            //     content: url(../../../../public/img/icon/tel.svg);
-            //     display: flex;
-            //     align-items: center;
-            //     justify-content: center;
-
-            //     width: 20px;
-            //     height: auto;
-            //     transition: 300ms;
-            // }
-
-            // &:hover {
-            //     &::before {
-            //         filter: brightness(2.5) opacity(3.5);
-            //     }
-            // }
         }
 
         &_mob {
@@ -61,7 +40,7 @@
             }
         }
     }
-
+   
     &_link {
         color: #ffffff;
 
@@ -79,12 +58,20 @@
         @media only screen and (max-width: 1400px) {
             color: var(--blac);
         }
+        @media only screen and (max-width: 480px) {
+            font-size: 16px;
+
+        }
     }
     &_nav {
         gap: 70px;
         justify-content: flex-end;
         @media only screen and (max-width: 1800px) {
             gap: 50px;
+        }
+        @media only screen and (max-width: 480px) {
+            gap: 18px;
+
         }
     }
     &_logo {
@@ -95,6 +82,15 @@
         img {
             width: 209.22px;
             height: 129px;
+            @media only screen and (max-width: 400px) {
+                width: 129.22px;
+                height: auto;
+            }
+        }
+
+        @media only screen and (max-width: 400px) {
+            left: -13px;
+            top: -19px;
         }
     }
 
@@ -103,13 +99,24 @@
         @media only screen and (max-width: 1600px) {
             margin-right: 20px;
         }
-
+        @media only screen and (max-width: 480px) {
+            .footer_sitemap_contact_tel{
+                color: var(--grinB);
+                font-weight: 500;
+            }
+    
+        }
         @media only screen and (max-width: 1400px) {
             justify-content: center;
-
-            // &::before{
-            //     content: url(../../../../public/logo.png);
-            // }
+        }
+        &_close {
+            display: none;
+            @media only screen and (max-width: 991px) {
+                display: block;
+                position: absolute;
+                top: 20px;
+                right: 10%;
+            }
         }
     }
     &_contact {
@@ -117,7 +124,7 @@
             display: none;
 
             .footer_sitemap_link_item {
-                color: var(--grin);
+                color: var(--grinB);
             }
             @media only screen and (max-width: 1400px) {
                 display: flex;
@@ -140,8 +147,15 @@
             padding: 15px 20px;
             gap: 25px;
         }
-        @media only screen and (max-width: 767px) {
-            // padding: 7px 10px;
+
+        @media only screen and (max-width: 400px) {
+            padding: 6px 17px;
+            gap: 12px;
+        }
+    }
+    @media only screen and (max-width: 380px) {
+        .navbar {
+            padding: 0 12px;
         }
     }
     @media only screen and (max-width: 1400px) {

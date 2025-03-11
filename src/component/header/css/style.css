@@ -57,6 +57,11 @@
     color: var(--blac);
   }
 }
+@media only screen and (max-width: 480px) {
+  .header_link {
+    font-size: 16px;
+  }
+}
 .header_nav {
   gap: 70px;
   justify-content: flex-end;
@@ -64,6 +69,11 @@
 @media only screen and (max-width: 1800px) {
   .header_nav {
     gap: 50px;
+  }
+}
+@media only screen and (max-width: 480px) {
+  .header_nav {
+    gap: 18px;
   }
 }
 .header_logo {
@@ -75,6 +85,18 @@
   width: 209.22px;
   height: 129px;
 }
+@media only screen and (max-width: 400px) {
+  .header_logo img {
+    width: 129.22px;
+    height: auto;
+  }
+}
+@media only screen and (max-width: 400px) {
+  .header_logo {
+    left: -13px;
+    top: -19px;
+  }
+}
 .header_menu {
   margin-right: 70px;
 }
@@ -83,16 +105,33 @@
     margin-right: 20px;
   }
 }
+@media only screen and (max-width: 480px) {
+  .header_menu .footer_sitemap_contact_tel {
+    color: var(--grinB);
+    font-weight: 500;
+  }
+}
 @media only screen and (max-width: 1400px) {
   .header_menu {
     justify-content: center;
+  }
+}
+.header_menu_close {
+  display: none;
+}
+@media only screen and (max-width: 991px) {
+  .header_menu_close {
+    display: block;
+    position: absolute;
+    top: 20px;
+    right: 10%;
   }
 }
 .header_contact_soc {
   display: none;
 }
 .header_contact_soc .footer_sitemap_link_item {
-  color: var(--grin);
+  color: var(--grinB);
 }
 @media only screen and (max-width: 1400px) {
   .header_contact_soc {
@@ -114,6 +153,17 @@
   .header .container {
     padding: 15px 20px;
     gap: 25px;
+  }
+}
+@media only screen and (max-width: 400px) {
+  .header .container {
+    padding: 6px 17px;
+    gap: 12px;
+  }
+}
+@media only screen and (max-width: 380px) {
+  .header .navbar {
+    padding: 0 12px;
   }
 }
 @media only screen and (max-width: 1400px) {

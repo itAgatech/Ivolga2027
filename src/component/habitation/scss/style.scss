@@ -4,19 +4,19 @@
         grid-template-columns: repeat(3, 1fr);
         grid-template-rows: repeat(2, 400px);
         gap: var(--pad);
-        @media only screen and (max-width: 1200px){
+        @media only screen and (max-width: 1200px) {
             grid-template-columns: repeat(4, 1fr);
             grid-template-rows: 420px 260px 260px;
         }
         @media only screen and (max-width: 991px) {
             grid-template-rows: 400px 230px 230px;
-
         }
         @media only screen and (max-width: 767px) {
             grid-template-rows: 270px 160px 160px;
-
         }
-
+        @media only screen and (max-width: 480px) {
+            grid-template-rows: 123px 109px 110px;
+        }
         &_item {
             border: 1px solid var(--greyB);
             border-radius: var(--br);
@@ -30,8 +30,10 @@
             position: relative;
             overflow: hidden;
             cursor: pointer;
-            
-        
+            @media only screen and (max-width: 480px) {
+                padding: 3px 7px;
+            }
+
             .h3 {
                 text-transform: uppercase;
                 position: relative;
@@ -39,31 +41,28 @@
             }
 
             &.i-1 {
-                *{
+                * {
                     color: #fff;
                 }
                 grid-column: span 2;
-                @media only screen and (max-width: 1200px){
-                grid-column: span 4;
-
+                @media only screen and (max-width: 1200px) {
+                    grid-column: span 4;
                 }
                 // background: url("../../../../public/img/habitation/haus.jpg");
                 // background-size: cover;
                 // background-repeat: no-repeat;
             }
-            @media only screen and (max-width: 1200px){
+            @media only screen and (max-width: 1200px) {
                 grid-column: span 2;
-
-                }
+            }
             &.i-2 {
-               
             }
             &.i-3 {
             }
             &.i-4 {
             }
             &.i-5 {
-                *{
+                * {
                     color: #fff;
                 }
                 // background: url("../../../../public/img/habitation/guest.jpg");
@@ -71,8 +70,6 @@
                 // background-repeat: no-repeat;
             }
 
-            
-            
             &.counts {
                 &::before {
                     content: attr(data-count);
@@ -97,10 +94,16 @@
                     border: 1px solid var(--grin);
                     background: #ffffff;
                     z-index: 3;
+
+                    @media only screen and (max-width: 480px) {
+                        right: 9px;
+                        top: 13px;
+                        width: 22px;
+                        height: 22px;
+                        font-size: 9px;
+                    }
                 }
             }
-
-          
         }
     }
 }

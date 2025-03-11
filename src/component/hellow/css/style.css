@@ -6,6 +6,11 @@
     margin-top: 25px;
   }
 }
+@media only screen and (max-width: 400px) {
+  .hellow {
+    margin-top: -4px;
+  }
+}
 .hellow .container {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -13,6 +18,7 @@
   grid-template-areas: "image-top image-top" "circle circle" "image-bottom green-bar";
   height: 100vh;
   gap: 16px;
+  row-gap: 8px;
   padding: 0;
 }
 @media only screen and (max-width: 1200px) {
@@ -20,6 +26,11 @@
     gap: 13px;
     height: 80vh;
     grid-template-rows: 76% 0% 20%;
+  }
+}
+@media only screen and (max-width: 380px) {
+  .hellow .container {
+    padding: 0 10px;
   }
 }
 @media only screen and (max-width: 991px) {
@@ -31,6 +42,13 @@
   .hellow .container {
     grid-template-rows: 60vh 0 15vh;
     gap: 10px;
+  }
+}
+@media only screen and (max-width: 400px) {
+  .hellow .container {
+    grid-template-rows: 60vh 0 12vh;
+    row-gap: 5px;
+    height: 78vh;
   }
 }
 .hellow_slide {
@@ -73,6 +91,8 @@
   width: 100%;
   height: 100%;
   border-radius: var(--br);
+  border-bottom-right-radius: 0;
+  border-bottom-left-radius: 0;
   background-repeat: no-repeat !important;
   background-size: cover !important;
 }
@@ -83,10 +103,16 @@
 }
 .hellow .t26 {
   color: #fff;
-  font-weight: 600;
+  font-weight: 400;
   text-align: left;
   text-transform: uppercase;
   text-wrap: auto;
+}
+@media only screen and (max-width: 400px) {
+  .hellow .t26 {
+    font-size: 14px;
+    max-width: 100px;
+  }
 }
 .hellow_cirle {
   grid-area: circle;
@@ -101,6 +127,8 @@
   cursor: pointer;
   top: -117px;
   border: 16px solid #fff;
+  line-height: 110%;
+  font-weight: 600;
 }
 @media only screen and (max-width: 1200px) {
   .hellow_cirle {
@@ -121,6 +149,10 @@
   .hellow_cirle {
     width: 120px;
     height: 120px;
+    border: 8px solid #fff;
+    top: -66px;
+    left: 6px;
+    font-size: 14px;
   }
 }
 .hellow_gomap {
@@ -138,10 +170,16 @@
   align-items: flex-end;
   justify-content: flex-start;
   border-radius: var(--br);
+  border-top-left-radius: 0;
   transition: 300ms;
 }
 .hellow_gomap_yan:hover {
   animation: pulse 30s infinite;
+}
+@media only screen and (max-width: 400px) {
+  .hellow_gomap_yan {
+    padding: var(--pad) calc(var(--pad) + 5px);
+  }
 }
 @keyframes pulse {
   0%, 100% {
@@ -162,10 +200,16 @@
   padding: var(--pad) calc(var(--pad) + 10px);
   border-radius: var(--br);
   transition: 300ms;
+  border-top-right-radius: 0;
 }
 .hellow_gomap_interact:hover {
   background: var(--grey);
   color: var(--blac);
+}
+@media only screen and (max-width: 400px) {
+  .hellow_gomap_interact {
+    padding: var(--pad) calc(var(--pad) + 5px);
+  }
 }
 @media only screen and (max-width: 991px) {
   .hellow_gomap_interact .t26 {

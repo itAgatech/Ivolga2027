@@ -32,7 +32,7 @@ export default function Banquet(params) {
                         className="banquet_content_item i-1 flex"
                         followmouse={true}
                     >
-                        <div>
+                        <div className="i-1_box">
                             <h3 className="h2">
                                 к вашим услугам <br />{" "}
                                 уютный ресторан

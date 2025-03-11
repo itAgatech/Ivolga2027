@@ -3,6 +3,9 @@
     @media only screen and (max-width: 767px) {
         margin-top: 25px;
     }
+    @media only screen and (max-width: 400px) {
+        margin-top: -4px;
+    }
     .container {
         display: grid;
         grid-template-columns: 1fr 1fr;
@@ -13,20 +16,29 @@
             "image-bottom green-bar";
         height: 100vh;
         gap: 16px;
+        row-gap: 8px;
         padding: 0;
 
         @media only screen and (max-width: 1200px) {
             gap: 13px;
             height: 80vh;
             grid-template-rows: 76% 0% 20%;
+           
         }
-
+        @media only screen and (max-width: 380px) {
+            padding: 0 10px;
+        }
         @media only screen and (max-width: 991px) {
             grid-template-rows: 56vh 0 20vh;
         }
         @media only screen and (max-width: 767px) {
             grid-template-rows: 60vh 0 15vh;
             gap: 10px;
+        }
+        @media only screen and (max-width: 400px) {
+            grid-template-rows: 60vh 0 12vh;
+            row-gap: 5px;
+            height: 78vh;
         }
     }
 
@@ -43,13 +55,12 @@
             position: relative;
             color: #fff;
             padding: calc(var(--pad) * 2);
-            
 
             flex-direction: column;
             align-items: start;
             gap: 20px;
-            
-            .h3{
+
+            .h3 {
                 font-weight: 500;
             }
             .h1 {
@@ -75,6 +86,8 @@
             height: 100%;
 
             border-radius: var(--br);
+            border-bottom-right-radius: 0;
+            border-bottom-left-radius: 0;
             background-repeat: no-repeat !important;
             background-size: cover !important;
 
@@ -86,10 +99,17 @@
     .t26 {
         color: #fff;
 
-        font-weight: 600;
+        font-weight: 400;
+
         text-align: left;
         text-transform: uppercase;
         text-wrap: auto;
+
+        @media only screen and (max-width: 400px) {
+            font-size: 14px;
+            max-width: 100px;
+        }
+        
     }
     &_cirle {
         grid-area: circle;
@@ -104,7 +124,8 @@
         cursor: pointer;
         top: -117px;
         border: 16px solid #fff;
-
+        line-height: 110%;
+        font-weight: 600;
         @media only screen and (max-width: 1200px) {
             width: 163px;
             height: 163px;
@@ -119,6 +140,14 @@
         @media only screen and (max-width: 400px) {
             width: 120px;
             height: 120px;
+
+
+            border: 8px solid #fff;
+            top: -66px;
+            left: 6px;
+
+            font-size: 14px;
+            
         }
     }
 
@@ -132,30 +161,31 @@
             height: 100%;
 
             background: url("../../../../public/img/hellow/map.jpg");
-            background-size: 100% 100% ;
+            background-size: 100% 100%;
             background-repeat: no-repeat;
             padding: var(--pad) calc(var(--pad) + 10px);
 
             align-items: flex-end;
             justify-content: flex-start;
             border-radius: var(--br);
+            border-top-left-radius: 0;
             transition: 300ms;
-            &:hover{
-            animation: pulse 30s infinite;
+            &:hover {
+                animation: pulse 30s infinite;
+            }
+            @media only screen and (max-width: 400px) {
+                padding: var(--pad) calc(var(--pad) + 5px);
 
             }
-
             @keyframes pulse {
-                    0%,
-                    100% {
-                        background-size: 100% 100% ;
-
-                    }
-                    50% {
-                        background-size: 130% 130% ;
-
-                    }
+                0%,
+                100% {
+                    background-size: 100% 100%;
                 }
+                50% {
+                    background-size: 130% 130%;
+                }
+            }
         }
 
         &_interact {
@@ -169,14 +199,18 @@
             width: 100%;
             padding: var(--pad) calc(var(--pad) + 10px);
 
-
             border-radius: var(--br);
             transition: 300ms;
+            border-top-right-radius: 0;
+
             &:hover {
                 background: var(--grey);
                 color: var(--blac);
             }
+            @media only screen and (max-width: 400px) {
+                padding: var(--pad) calc(var(--pad) + 5px);
 
+            }
             @media only screen and (max-width: 991px) {
                 .t26 {
                     text-align: end;
