@@ -1,5 +1,12 @@
 [
     {
+        "img":"./img/hellow/slide/170325.webp",
+        "imgMob":"./img/hellow/slide/170325_mobile.webp",
+        "title":"<span style='font-weight: 900; color: #fff;'>скидка 20% <br> на проживание</span>",
+        "text1":"Только до конца апреля!",
+        "text2":"Акция действует с воскресения по четверг"
+    },
+    {
         "img":"./img/hellow/slide/8mart.webp",
         "imgMob":"./img/hellow/slide/8martMod.webp",
         "title":"",

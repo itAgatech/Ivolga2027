@@ -9,33 +9,18 @@ import { useAppContext } from "../../route/Context";
 import ModalForm from "../../modules/popup";
 import PopSlider from "../../modules/sliderPop";
 import PopFoto from "../../modules/popFoto";
-let elem = {
-    galary: [
-        "/img/restaurant/gallary/1.jpg",
-        "/img/restaurant/gallary/2.jpg",
-        "/img/restaurant/gallary/3.jpg",
-        "/img/restaurant/gallary/4.jpg",
-        "/img/restaurant/gallary/5.jpg",
-        "/img/restaurant/gallary/6.jpg",
-        "/img/restaurant/gallary/7.jpg",
-        "/img/restaurant/gallary/8.jpg",
-        "/img/restaurant/gallary/9.jpg",
-        "/img/restaurant/gallary/10.jpg",
-    ],
-};
+
 export default function Restaurant() {
     const location = useLocation();
-    const {
-        setFormTheme,
-        modalShow,
-        setModalShow,
-    } = useAppContext(); // Используем контекст
+    const { setFormTheme, modalShow, setModalShow } =
+        useAppContext(); // Используем контекст
     const [restaran, setrestaran] = useState("#restaurant");
     const [data, setData] = useState(null);
     const [item, setItem] = useState(null);
     const [menu, setMenu] = useState(null);
     const [menuOpen, setMenuOpen] = useState(false);
     const [foto, setFoto] = useState(false);
+    const [index, setindex] = useState(0);
 
     useEffect(() => {
         if (data !== null) {
@@ -85,10 +70,9 @@ export default function Restaurant() {
         const metaOGTitle = document.querySelector(
             'meta[property="og:title"]'
         );
-        const metaOGDescription =
-            document.querySelector(
-                'meta[property="og:description"]'
-            );
+        const metaOGDescription = document.querySelector(
+            'meta[property="og:description"]'
+        );
         const metaOGUrl = document.querySelector(
             'meta[property="og:url"]'
         );
@@ -97,11 +81,14 @@ export default function Restaurant() {
         );
 
         if (metaDescription)
-            metaDescription.content =" Посетив ресторан базы отдыха Иволга, Вы, несомненно, ощутите всю красоту и шарм времен Пушкина. Ресторан оснащен деревянной мебелью из сосны, чучела диких животных, стилизованные люстры и бра создают незабываемую атмосферу 19 века. Обеденный зал готов принять до 100 человек и работает для вас круглосуточно.";
+            metaDescription.content =
+                " Посетив ресторан базы отдыха Иволга, Вы, несомненно, ощутите всю красоту и шарм времен Пушкина. Ресторан оснащен деревянной мебелью из сосны, чучела диких животных, стилизованные люстры и бра создают незабываемую атмосферу 19 века. Обеденный зал готов принять до 100 человек и работает для вас круглосуточно.";
         if (metaOGTitle)
-            metaOGTitle.content ='Проведение мероприятий | Турбаза в Ульяновске "Иволга"';
+            metaOGTitle.content =
+                'Проведение мероприятий | Турбаза в Ульяновске "Иволга"';
         if (metaOGDescription)
-            metaOGDescription.content =" Посетив ресторан базы отдыха Иволга, Вы, несомненно, ощутите всю красоту и шарм времен Пушкина. Ресторан оснащен деревянной мебелью из сосны, чучела диких животных, стилизованные люстры и бра создают незабываемую атмосферу 19 века. Обеденный зал готов принять до 100 человек и работает для вас круглосуточно.";
+            metaOGDescription.content =
+                " Посетив ресторан базы отдыха Иволга, Вы, несомненно, ощутите всю красоту и шарм времен Пушкина. Ресторан оснащен деревянной мебелью из сосны, чучела диких животных, стилизованные люстры и бра создают незабываемую атмосферу 19 века. Обеденный зал готов принять до 100 человек и работает для вас круглосуточно.";
         if (metaOGUrl) metaOGUrl.content = url;
         if (metaOGIMG)
             metaOGIMG.content = `https://xn--73-6kchf2awx.xn--p1ai/img/restaurant/banket.jpg`;
@@ -109,9 +96,10 @@ export default function Restaurant() {
         // Обновляем заголовок страницы
         document.title =
             'Проведение мероприятий | Турбаза в Ульяновске "Иволга"';
-}, []);
-    const handlePopForm = () => {
+    }, []);
+    const handlePopForm = (index) => {
         setFoto(true);
+        setindex(index)
     };
     if (!data) {
         return (
@@ -309,103 +297,30 @@ export default function Restaurant() {
             />
             <section className="sect-us">
                 <Container className="grid -g4">
-                    <div
-                        onClick={handlePopForm}
-                        className="el-set -column-2"
-                    >
-                        <img
-                            src="/img/restaurant/gallary/1.jpg"
-                            alt=""
-                        />
-                    </div>
-                    <div
-                        onClick={handlePopForm}
-                        className="el-set"
-                    >
-                        <img
-                            src="/img/restaurant/gallary/2.jpg"
-                            alt=""
-                        />
-                    </div>
-                    <div
-                        onClick={handlePopForm}
-                        className="el-set"
-                    >
-                        <img
-                            src="/img/restaurant/gallary/3.jpg"
-                            alt=""
-                        />
-                    </div>
-                    <div
-                        onClick={handlePopForm}
-                        className="el-set"
-                    >
-                        <img
-                            src="/img/restaurant/gallary/4.jpg"
-                            alt=""
-                        />
-                    </div>
-                    <div
-                        onClick={handlePopForm}
-                        className="el-set"
-                    >
-                        <img
-                            src="/img/restaurant/gallary/5.jpg"
-                            alt=""
-                        />
-                    </div>
-                    <div
-                        onClick={handlePopForm}
-                        className="el-set"
-                    >
-                        <img
-                            src="/img/restaurant/gallary/6.jpg"
-                            alt=""
-                        />
-                    </div>
-                    <div
-                        onClick={handlePopForm}
-                        className="el-set"
-                    >
-                        <img
-                            src="/img/restaurant/gallary/7.jpg"
-                            alt=""
-                        />
-                    </div>
-                    <div
-                        onClick={handlePopForm}
-                        className="el-set"
-                    >
-                        <img
-                            src="/img/restaurant/gallary/8.jpg"
-                            alt=""
-                        />
-                    </div>
-                    <div
-                        onClick={handlePopForm}
-                        className="el-set"
-                    >
-                        <img
-                            src="/img/restaurant/gallary/9.jpg"
-                            alt=""
-                        />
-                    </div>
-                    <div
-                        onClick={handlePopForm}
-                        className="el-set -column-2"
-                    >
-                        <img
-                            src="/img/restaurant/gallary/10.jpg"
-                            alt=""
-                        />
-                    </div>
+                    {item.galery !== null &&
+                        item.galery.map((e, i) => (
+                            <div
+                                onClick={()=>handlePopForm(i)}
+                                key={i}
+                                className={`el-set ${
+                                    i === 0
+                                        ? "-column-2"
+                                        : ""
+                                }`}
+                            >
+                                <img src={e} alt="" />
+                            </div>
+                        ))}
                 </Container>
             </section>
-            <PopFoto
-                show={foto}
-                setShow={setFoto}
-                array={elem.galary}
-            />
+            {item.galery !== null && (
+                <PopFoto
+                activeIndex={index}
+                    show={foto}
+                    setShow={setFoto}
+                    array={item.galery}
+                />
+            )}
         </main>
     );
 }

@@ -21,6 +21,7 @@ export default function RentCertain() {
     const [typ, setTyp] = useState(null);
     const [elem, setElem] = useState(null);
     const [foto, setFoto] = useState(false);
+    const [index, setindex] = useState(0);
 
     useEffect(() => {
         axios
@@ -106,9 +107,9 @@ export default function RentCertain() {
             setModalShow(true)
     }
 
-    const handlePopForm = ()=>{
+    const handlePopForm = (index)=>{
         setFoto(true)
-
+        setindex(index)
     }
   
     const url = window.location.href;
@@ -286,7 +287,7 @@ export default function RentCertain() {
                     <Container className="grid -g4">
                         {elem.galary.map((e, i) => (
                             <div
-                            onClick={handlePopForm}
+                            onClick={()=>handlePopForm(i)}
                                 key={i}
                                 className={`el-set ${
                                     i === 0
@@ -299,7 +300,7 @@ export default function RentCertain() {
                         ))}
                     </Container>
                 </section>
-            <PopFoto show={foto} setShow={setFoto} array={elem.galary}/></>
+            <PopFoto activeIndex={index} show={foto} setShow={setFoto} array={elem.galary}/></>
 
             )}
 
