@@ -40,13 +40,15 @@ export default function HouseComplex() {
 
     const [menuOpen, setMenuOpen] = useState(false);
     const [foto, setFoto] = useState(false);
+    const [index, setindex] = useState(0);
 
     const hashPopUp = (theme) => {
         setFormTheme(theme);
         setModalShow(true);
     };
-    const handlePopForm = () => {
+    const handlePopForm = (index) => {
         setFoto(true);
+        setindex(index);
     };
     useEffect(() => {
             const url = window.location.href;
@@ -429,7 +431,7 @@ export default function HouseComplex() {
             <section className="sect-us">
                 <Container className="grid -g4">
                     <div
-                        onClick={handlePopForm}
+                        onClick={()=>handlePopForm(0)}
                         className="el-set -column-2"
                     >
                         <img
@@ -438,7 +440,7 @@ export default function HouseComplex() {
                         />
                     </div>
                     <div
-                        onClick={handlePopForm}
+                        onClick={()=>handlePopForm(1)}
                         className="el-set"
                     >
                         <img
@@ -447,7 +449,7 @@ export default function HouseComplex() {
                         />
                     </div>
                     <div
-                        onClick={handlePopForm}
+                        onClick={()=>handlePopForm(2)}
                         className="el-set"
                     >
                         <img
@@ -456,7 +458,7 @@ export default function HouseComplex() {
                         />
                     </div>
                     <div
-                        onClick={handlePopForm}
+                        onClick={()=>handlePopForm(3)}
                         className="el-set"
                     >
                         <img
@@ -465,7 +467,7 @@ export default function HouseComplex() {
                         />
                     </div>
                     <div
-                        onClick={handlePopForm}
+                        onClick={()=>handlePopForm(4)}
                         className="el-set"
                     >
                         <img
@@ -474,7 +476,7 @@ export default function HouseComplex() {
                         />
                     </div>
                     <div
-                        onClick={handlePopForm}
+                        onClick={()=>handlePopForm(5)}
                         className="el-set"
                     >
                         <img
@@ -483,7 +485,7 @@ export default function HouseComplex() {
                         />
                     </div>
                     <div
-                        onClick={handlePopForm}
+                        onClick={()=>handlePopForm(6)}
                         className="el-set"
                     >
                         <img
@@ -492,7 +494,7 @@ export default function HouseComplex() {
                         />
                     </div>
                     <div
-                        onClick={handlePopForm}
+                        onClick={()=>handlePopForm(7)}
                         className="el-set"
                     >
                         <img
@@ -501,7 +503,7 @@ export default function HouseComplex() {
                         />
                     </div>
                     <div
-                        onClick={handlePopForm}
+                        onClick={()=>handlePopForm(8)}
                         className="el-set"
                     >
                         <img
@@ -510,7 +512,7 @@ export default function HouseComplex() {
                         />
                     </div>
                     <div
-                        onClick={handlePopForm}
+                        onClick={()=>handlePopForm(9)}
                         className="el-set -column-2"
                     >
                         <img
@@ -519,7 +521,7 @@ export default function HouseComplex() {
                         />
                     </div>
                     <div
-                        onClick={handlePopForm}
+                        onClick={()=>handlePopForm(10)}
                         className="el-set"
                     >
                         <img
@@ -528,7 +530,7 @@ export default function HouseComplex() {
                         />
                     </div>
                     <div
-                        onClick={handlePopForm}
+                        onClick={()=>handlePopForm(11)}
                         className="el-set"
                     >
                         <img
@@ -537,7 +539,7 @@ export default function HouseComplex() {
                         />
                     </div>
                     <div
-                        onClick={handlePopForm}
+                        onClick={()=>handlePopForm(12)}
                         className="el-set"
                     >
                         <img
@@ -546,7 +548,7 @@ export default function HouseComplex() {
                         />
                     </div>
                     <div
-                        onClick={handlePopForm}
+                        onClick={()=>handlePopForm(13)}
                         className="el-set"
                     >
                         <img
@@ -557,6 +559,7 @@ export default function HouseComplex() {
                 </Container>
             </section>
             <PopFoto
+            activeIndex={index}
                 show={foto}
                 setShow={setFoto}
                 array={elem.galary}

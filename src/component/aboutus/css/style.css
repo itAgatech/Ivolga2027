@@ -54,8 +54,7 @@
 .aboutus_slider_item_vidos {
   height: 550px;
   width: 100%;
-  -o-object-fit: cover;
-     object-fit: cover;
+  object-fit: cover;
   border-radius: var(--br);
 }
 .aboutus_slider_arrow {

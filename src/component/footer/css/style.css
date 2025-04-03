@@ -20,7 +20,6 @@
 }
 .footer_logo {
   text-transform: uppercase;
-  width: -moz-min-content;
   width: min-content;
 }
 .footer_logo .h1 {
@@ -69,8 +68,7 @@
   line-height: 120%;
   text-align: left;
   text-underline-position: from-font;
-  -webkit-text-decoration-skip-ink: none;
-          text-decoration-skip-ink: none;
+  text-decoration-skip-ink: none;
   transition: 300ms;
 }
 .footer_sitemap_link_item:hover {
@@ -98,8 +96,7 @@
   line-height: 36.36px;
   text-align: left;
   text-underline-position: from-font;
-  -webkit-text-decoration-skip-ink: none;
-          text-decoration-skip-ink: none;
+  text-decoration-skip-ink: none;
   color: var(--grin);
 }
 .footer_sitemap_contact_time,
