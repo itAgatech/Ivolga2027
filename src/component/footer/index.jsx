@@ -59,10 +59,15 @@ export default function Footer(params) {
                         </NavLink>
                     </Nav>
 
-                    <Nav className="footer_sitemap_contact">
+                    <Nav
+                        itemscope
+                        itemtype="http://schema.org/Organization"
+                        className="footer_sitemap_contact"
+                    >
                         <a
                             className="footer_sitemap_contact_tel"
                             href="tel:+79372753515"
+                            itemprop="telephone"
                         >
                             +7 (937) 275-35-15
                         </a>
@@ -70,23 +75,43 @@ export default function Footer(params) {
                             className="footer_sitemap_link_item"
                             href="https://yandex.ru/maps/195/ulyanovsk/house/orenburgskaya_ulitsa_42/YEEYcwRgSkQCQFtufX90dH1kYg==/?ll=48.530315%2C54.355176&source=serp_navig&z=17.14"
                             target="_blank"
+                            itemprop="address"
+                            itemscope
+                            itemtype="http://schema.org/PostalAddress"
                         >
                             г. Ульяновск, ул. Оренбургская,
                             42а
                         </a>
                         <Nav.Item className="footer_sitemap_contact_time">
                             Время работы: <br />
-                            <p className="t16">
+                            <time
+                                className="t16"
+                                itemprop="openingHours"
+                                datetime="Mo-Su 16:00-20:00"
+                            >
                                 Пн-Вс: с 09:00 д 21:00
-                            </p>
+                            </time>
                         </Nav.Item>
                         <Nav.Item className="flex footer_sitemap_contact_icon_box">
-                            <a target="_blanc" href="https://t.me/ivolga73" className="footer_sitemap_contact_icon flex">
-                                <img src="/img/icon/tg.svg" alt="" />
+                            <a
+                                target="_blanc"
+                                href="https://t.me/ivolga73"
+                                className="footer_sitemap_contact_icon flex"
+                            >
+                                <img
+                                    src="/img/icon/tg.svg"
+                                    alt=""
+                                />
                             </a>
-                            <a target="_blanc" href="https://vk.com/ul_ivolga73" className="footer_sitemap_contact_icon flex">
-                            <img src="/img/icon/vp.svg" alt="" />
-
+                            <a
+                                target="_blanc"
+                                href="https://vk.com/ul_ivolga73"
+                                className="footer_sitemap_contact_icon flex"
+                            >
+                                <img
+                                    src="/img/icon/vp.svg"
+                                    alt=""
+                                />
                             </a>
                         </Nav.Item>
                     </Nav>

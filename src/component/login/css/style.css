@@ -1,0 +1,8 @@
+.login {
+  height: 100vh;
+}
+.login_form {
+  padding: 25px;
+  border-radius: var(--br);
+  box-shadow: 3px 7px 12px 2px #87ab54;
+}/*# sourceMappingURL=style.css.map */
