@@ -1,6 +1,7 @@
 import { Carousel, Container } from "react-bootstrap";
 import "./css/style.css";
 import Title_block from "../title_block";
+import { NavLink } from "react-router-dom";
 
 export default function Rest(params) {
     return (
@@ -12,9 +13,11 @@ export default function Rest(params) {
                 />
 
                 <div className="rest_content">
-                    <div   data-aos="fade-down"
+                    <NavLink data-aos="fade-down"
                         data-aos-delay="200"
-                        data-aos-once className="rest_content_item i-1">
+                        data-aos-once
+                        to={"/playgrounds"}
+                        className="rest_content_item i-1">
                         <div className="rest_content_item_text">
                             <h3 className="h3">
                                 детские площадки
@@ -23,12 +26,14 @@ export default function Rest(params) {
                                 На территории базы имеются
                                 четыре детские игровые <br />{" "}
                                 площадки
-                            </p>
+                            </p>{" "}
                         </div>
-                    </div>
-                    <div data-aos="fade-down"
+                    </NavLink>
+                    <NavLink data-aos="fade-down"
                         data-aos-delay="200"
-                        data-aos-once className="rest_content_item i-2">
+                        data-aos-once 
+                        to={"/playroom"}
+                        className="rest_content_item i-2">
                         <div className="rest_content_item_text">
                             <h3 className="h3">
                                 игровая комната
@@ -38,10 +43,13 @@ export default function Rest(params) {
                                 детская игровая комната.
                             </p>{" "}
                         </div>
-                    </div>
-                    <div  data-aos="fade-down"
+                    </NavLink>
+                    <NavLink 
+                        data-aos="fade-down"
                         data-aos-delay="200"
-                        data-aos-once className="rest_content_item i-3">
+                        data-aos-once 
+                        to={"#"}
+                        className="rest_content_item i-3">
                         <div className="rest_content_item_text">
                             <h3 className="h3">
                                 прокат оборудования
@@ -52,10 +60,13 @@ export default function Rest(params) {
                                 <br /> и квадрациклов
                             </p>{" "}
                         </div>
-                    </div>
-                    <div  data-aos="fade-down"
+                    </NavLink>
+                    <NavLink 
+                        data-aos="fade-down"
                         data-aos-delay="200"
-                        data-aos-once className="rest_content_item i-4">
+                        data-aos-once
+                        to={"#"}
+                        className="rest_content_item i-4">
                         <div className="rest_content_item_text">
                             <h3 className="h3">
                                 открытый  бассейн
@@ -66,7 +77,7 @@ export default function Rest(params) {
                                 20 человек
                             </p>{" "}
                         </div>
-                    </div>
+                    </NavLink>
                 </div>
             </Container>
         </section>

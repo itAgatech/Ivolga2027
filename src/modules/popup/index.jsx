@@ -133,7 +133,7 @@ function ModalForm(params) {
                         <input type="hidden" name="theme" defaultValue={formTheme} value={formTheme} />
                         <p className="t14">
                             Оставляя контактные данные Вы
-                            даёте право на их обработку.
+                            даёте право на их обработку - <a href="/data_collection">политика конфиденциальности</a>.
                             Ваши данные не передаются
                             третьим лицам.
                         </p>

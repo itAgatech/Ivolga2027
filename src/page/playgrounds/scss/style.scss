@@ -1,0 +1,120 @@
+.playGrounds {
+    .all_inform {
+        p {
+            margin-bottom: 0;
+        }
+        .container {
+            display: grid;
+            grid-template-columns: 65% calc(35% - 30px);
+            gap: 30px;
+            @media screen and (max-width: 992px) {
+                display: flex;
+                flex-direction: column;
+            }
+            @media screen and (max-width: 519px) {
+                padding: 0;
+            }
+            .advantages {
+                display: flex;
+                justify-content: space-between;
+                gap: 70px;
+                border: 1px solid #668c30;
+                border-radius: 12px;
+                background: #f6f7f9;
+                padding: 46px 24px 46px 80px;
+                @media screen and (max-width: 1800px) {
+                    gap: 20px;
+                }
+                @media screen and (max-width: 1400px) {
+                    padding: 30px;
+                }
+                @media screen and (max-width: 519px) {
+                    flex-direction: column;
+                    align-items: center;
+                }
+                .points {
+                    display: grid;
+                    grid-template-columns: 1fr 1fr;
+                    column-gap: 70px;
+                    row-gap: 30px;
+                    @media screen and (max-width: 1800px) {
+                        column-gap: 30px;
+                    }
+                    @media screen and (max-width: 1400px) {
+                        grid-template-columns: 1fr;
+                    }
+                    @media screen and (max-width: 519px) {
+                        row-gap: 8px;
+                        margin-bottom: 10px;
+                    }
+                    .item {
+                        display: flex;
+                        align-items: flex-start;
+                        gap: 13px;
+                        img {
+                            padding-top: 10px;
+                        }
+                        p {
+                            font-size: 20px;
+                            @media screen and (max-width: 519px) {
+                                font-size: 16px !important;
+                            }
+                            ya-tr-span {
+                                color: var(--greyU);
+                            }
+                        }
+                    }
+                }
+                .picture {
+                    margin-top: -12px;
+                }
+            }
+            .visiting_conditions {
+                border-radius: 12px;
+                background: #b5da5e;
+                padding: 34px 24px 46px 40px;
+                @media screen and (max-width: 1400px) {
+                    padding: 30px;
+                }
+                .conditions_and_picture {
+                    display: flex;
+                    justify-content: space-between;
+                    gap: 70px;
+                    @media screen and (max-width: 1800px) {
+                        gap: 20px;
+                    }
+                    @media screen and (max-width: 1400px) {
+                        flex-direction: column;
+                        align-items: center;
+                    }
+                    @media screen and (max-width: 992px) {
+                        flex-direction: row;
+                    }
+                    @media screen and (max-width: 519px) {
+                        flex-direction: column;
+                    }
+                    .all_conditions {
+                        display: flex;
+                        flex-direction: column;
+                        justify-content: space-between;
+                        gap: 8px;
+                        .subtitle {
+                            font-weight: 500;
+                            font-size: 20px;
+                            margin-bottom: 11px;
+                        }
+                        .item {
+                            display: flex;
+                            align-items: flex-start;
+                            gap: 13px;
+                            img {
+                                padding-top: 8px;
+                                filter: brightness(0) invert(1);
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

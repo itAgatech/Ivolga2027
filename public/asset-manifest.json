@@ -1,0 +1,43 @@
+{
+  "files": {
+    "main.css": "/static/css/main.8d9e44ef.css",
+    "main.js": "/static/js/main.301fba89.js",
+    "static/media/2.jpg": "/static/media/2.1095e2294a7f9f3a025d.jpg",
+    "static/media/dp.webp": "/static/media/dp.5005f1f95311989b58e7.webp",
+    "static/media/formBg.jpg": "/static/media/formBg.67df90f51d3c34c1b945.jpg",
+    "static/media/1.jpg": "/static/media/1.e191f55824d6c1dced36.jpg",
+    "static/media/po.webp": "/static/media/po.710bba022661bbf5f841.webp",
+    "static/media/kb.webp": "/static/media/kb.866da29d3b616287409d.webp",
+    "static/media/OrchideaPro-Bold.otf": "/static/media/OrchideaPro-Bold.9c5cb69e1c13f3c489c7.otf",
+    "static/media/OrchideaPro-ExtraBold.otf": "/static/media/OrchideaPro-ExtraBold.1b29823bd67c64e66c94.otf",
+    "static/media/OrchideaPro-Medium.otf": "/static/media/OrchideaPro-Medium.39ec72ce6a2d24dc1a2a.otf",
+    "static/media/OrchideaPro-Black.otf": "/static/media/OrchideaPro-Black.249b94781eb15ccc13d2.otf",
+    "static/media/OrchideaPro-SemiBold.otf": "/static/media/OrchideaPro-SemiBold.02733b7d12db2e39b6c5.otf",
+    "static/media/OrchideaPro-ExtraLight.otf": "/static/media/OrchideaPro-ExtraLight.ee7c025b099a1555079f.otf",
+    "static/media/OrchideaPro-BoldItalic.otf": "/static/media/OrchideaPro-BoldItalic.5cc2c8022090888c85cc.otf",
+    "static/media/OrchideaPro-Regular.otf": "/static/media/OrchideaPro-Regular.f0d42da44a66ed49a113.otf",
+    "static/media/OrchideaPro-SemiBoldItalic.otf": "/static/media/OrchideaPro-SemiBoldItalic.23f86e413a9b216fd38c.otf",
+    "static/media/OrchideaPro-Light.otf": "/static/media/OrchideaPro-Light.ed80e9ec619bc8606fdf.otf",
+    "static/media/OrchideaPro-MediumItalic.otf": "/static/media/OrchideaPro-MediumItalic.d136e726784f419b396a.otf",
+    "static/media/OrchideaPro-Italic.otf": "/static/media/OrchideaPro-Italic.1deca96f27fb810b0d4a.otf",
+    "static/media/OrchideaPro-ExtraBoldItalic.otf": "/static/media/OrchideaPro-ExtraBoldItalic.a2899d50e4c721e70a10.otf",
+    "static/media/OrchideaPro-ExtraLightItalic.otf": "/static/media/OrchideaPro-ExtraLightItalic.e0a86e4c1f9def695970.otf",
+    "static/media/OrchideaPro-BlackItalic.otf": "/static/media/OrchideaPro-BlackItalic.7077f31c4bcabcc8e944.otf",
+    "static/media/OrchideaPro-LightItalic.otf": "/static/media/OrchideaPro-LightItalic.7271e710ea3fd8e69464.otf",
+    "static/media/ik.webp": "/static/media/ik.7f764fddf0b8b683dc9b.webp",
+    "static/media/map.jpg": "/static/media/map.c4eac1d620347292e440.jpg",
+    "static/media/gl.webp": "/static/media/gl.2a9e1b5563af3116625b.webp",
+    "static/media/slick.svg": "/static/media/slick.2630a3e3eab21c607e21.svg",
+    "static/media/slick.eot": "/static/media/slick.a4e97f5a2a64f0ab1323.eot",
+    "static/media/slick.ttf": "/static/media/slick.c94f7671dcc99dce43e2.ttf",
+    "index.html": "/index.html",
+    "static/media/slick.woff": "/static/media/slick.295183786cd8a1389865.woff",
+    "static/media/Polygon.svg": "/static/media/Polygon.7cc8760dbdea38e32dad.svg",
+    "main.8d9e44ef.css.map": "/static/css/main.8d9e44ef.css.map",
+    "main.301fba89.js.map": "/static/js/main.301fba89.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.8d9e44ef.css",
+    "static/js/main.301fba89.js"
+  ]
+}

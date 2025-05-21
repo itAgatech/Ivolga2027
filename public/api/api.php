@@ -12,7 +12,8 @@ header("Content-type:application/json");
 $data = json_decode(file_get_contents("php://input"));
 include("./DataBase.php");
 
-function generateToken($length = 32) {
+function generateToken($length = 32)
+{
     if (function_exists('random_bytes')) {
         return bin2hex(random_bytes($length));
     } elseif (function_exists('openssl_random_pseudo_bytes')) {
@@ -53,7 +54,40 @@ switch ($data->type) {
         }
         break;
 
+
+    case 'slideGET':
+        $filePath = "../data/slider.json";
+        if (file_exists($filePath)) {
+            echo file_get_contents($filePath);
+        } else {
+            echo json_encode(['error' => 'File not found']);
+        }
+
+        break;
+
+    case 'slidePOST':
+        $filePath = "../data/slider.json";
+        if (isset($data->content)) {
+            file_put_contents($filePath, json_encode($data->content, JSON_PRETTY_PRINT));
+            echo json_encode(['success' => true]);
+        } else {
+            echo json_encode(['error' => 'Invalid data']);
+        }
+
+        break;
+
+    case 'homeGET':
+        $filePath = "../data/dataBase.json";
+        if (file_exists($filePath)) {
+            echo file_get_contents($filePath);
+        } else {
+            echo json_encode(['error' => 'File not found']);
+        }
+
+        break;
+
     default:
+
         echo json_encode(['success' => false]);
         break;
 }

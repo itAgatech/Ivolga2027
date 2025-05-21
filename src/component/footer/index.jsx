@@ -92,6 +92,14 @@ export default function Footer(params) {
                                 Пн-Вс: с 09:00 д 21:00
                             </time>
                         </Nav.Item>
+                        <NavLink
+                            className={
+                                "footer_sitemap_link_item"
+                            }
+                            to={"/politika"}
+                        >
+                            Политика обработки персональных данных
+                        </NavLink>
                         <Nav.Item className="flex footer_sitemap_contact_icon_box">
                             <a
                                 target="_blanc"

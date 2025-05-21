@@ -1,12 +1,14 @@
-import {
-    RouterProvider,
-    createBrowserRouter,
-} from "react-router-dom";
+import { RouterProvider, createBrowserRouter } from "react-router-dom";
 import Main from "../page/main";
 import Header from "../component/header";
 import { AppProvider, useAppContext } from "./Context"; // Импортируем провайдер и хук
 import Footer from "../component/footer";
+import CookieConsent from "../component/cookie";
 import Restaurant from "../page/restaurant";
+import Playgrounds from "../page/playgrounds";
+import Playroom from "../page/playroom";
+import Politika from "../page/politika";
+import DataCollection from "../page/data_collection";
 import ScrollToTop from "../modules/scrolToTop";
 import RentList from "../page/rentList";
 import RentCertain from "../page/rentCertain";
@@ -24,6 +26,7 @@ function Basa({ children }) {
             <Header />
             {/* Передаем someState и setSomeState в дочерние компоненты через контекст */}
             {children}
+            <CookieConsent />
             <Footer />
         </ScrollToTop>
     );
@@ -44,6 +47,38 @@ export function AppRouste() {
             element: (
                 <Basa>
                     <Restaurant />
+                </Basa>
+            ),
+        },
+        {
+            path: "/playgrounds",
+            element: (
+                <Basa>
+                    <Playgrounds />
+                </Basa>
+            ),
+        },
+        {
+            path: "/playroom",
+            element: (
+                <Basa>
+                    <Playroom />
+                </Basa>
+            ),
+        },
+        {
+            path: "/politika",
+            element: (
+                <Basa>
+                    <Politika />
+                </Basa>
+            ),
+        },
+        {
+            path: "/data_collection",
+            element: (
+                <Basa>
+                    <DataCollection />
                 </Basa>
             ),
         },
@@ -93,13 +128,13 @@ export function AppRouste() {
             path: "/admin",
             element: (
                 <>
-                {/* <ProtectedRoute>
+                    {/* <ProtectedRoute>
                     <Basa>
                         <AdminPanel />
                     </Basa>
                 </ProtectedRoute> */}
 
-                <AdminPanel />
+                    <AdminPanel />
                 </>
             ),
         },
