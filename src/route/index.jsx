@@ -7,6 +7,7 @@ import CookieConsent from "../component/cookie";
 import Restaurant from "../page/restaurant";
 import Playgrounds from "../page/playgrounds";
 import Playroom from "../page/playroom";
+import OutdoorSwimming from "../page/outdoor_swimming";
 import Politika from "../page/politika";
 import DataCollection from "../page/data_collection";
 import ScrollToTop from "../modules/scrolToTop";
@@ -63,6 +64,14 @@ export function AppRouste() {
             element: (
                 <Basa>
                     <Playroom />
+                </Basa>
+            ),
+        },
+        {
+            path: "/outdoor_swimming",
+            element: (
+                <Basa>
+                    <OutdoorSwimming />
                 </Basa>
             ),
         },

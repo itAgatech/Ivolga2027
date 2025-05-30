@@ -107,7 +107,7 @@ export default function HouseComplex() {
                         <div className="child_info-content">
                             <div className="child_info-content_text">
                                 <p className="t16">
-                                    Большой двухэтажный дом с верандой на 12–ть мест + 6 дополнительных мест (6 спален и большая гостиная) с теплым
+                                    Большой двухэтажный дом с верандой на 12–ть мест + 4 дополнительных места (6 спален и большая гостиная) с теплым
                                     полом
                                 </p>
                                 <Accordion className="child_info_acar" defaultActiveKey="0">
@@ -179,7 +179,7 @@ export default function HouseComplex() {
                                 <div className="child_info-content_text_infobox ">
                                     <img src="/img/icon/krovat.svg" alt="Время размещения" />
                                     <div className="">
-                                        <p className="t16">Вместимость — на 50 человек</p>
+                                        <p className="t16">Вместимость — 12 человек, максимум 16</p>
                                     </div>
                                 </div>
 
