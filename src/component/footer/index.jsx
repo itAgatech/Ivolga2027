@@ -89,7 +89,7 @@ export default function Footer(params) {
                                 itemprop="openingHours"
                                 datetime="Mo-Su 16:00-20:00"
                             >
-                                Пн-Вс: с 09:00 д 21:00
+                                Пн-Вс: круглосуточно
                             </time>
                         </Nav.Item>
                         <NavLink

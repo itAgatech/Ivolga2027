@@ -1,5 +1,12 @@
 [
     {
+        "img": "/img/hellow/slide/010625.webp",
+        "imgMob": "/img/hellow/slide/010625_mobile.webp",
+        "title": "",
+        "text1": "",
+        "text2": ""
+    },
+    {
         "img": "/img/hellow/slide/1.jpg",
         "imgMob": null,
         "title": "Комфортабельный отдых на свежем воздухе",
