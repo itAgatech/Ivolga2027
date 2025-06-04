@@ -11,14 +11,12 @@ import PopFoto from "../../modules/popFoto";
 
 let elem = {
     galary: [
+        "/img/rest/outdoor_swimming/2.webp",
+        "/img/rest/outdoor_swimming/3.webp",
+        "/img/rest/outdoor_swimming/4.webp",
         "/img/rest/outdoor_swimming/5.webp",
-        "/img/rest/outdoor_swimming/10.webp",
-        "/img/rest/outdoor_swimming/12.webp",
-        "/img/rest/outdoor_swimming/17.webp",
-        "/img/rest/outdoor_swimming/19.webp",
-        "/img/rest/outdoor_swimming/21.webp",
-        "/img/rest/outdoor_swimming/28.webp",
-        "/img/rest/outdoor_swimming/36.webp",
+        "/img/rest/outdoor_swimming/6.webp",
+        "/img/rest/outdoor_swimming/7.webp",
     ],
 };
 
@@ -77,10 +75,7 @@ export default function OutdoorSwimming() {
 
                     <div className="restaurant_info child_info">
                         <div className="child_info-img">
-                            <img
-                                src="https://xn--73-6kchf2awx.xn--p1ai/static/media/kb.866da29d3b616287409d.webp"
-                                alt={"Открытый бассейн на территори иволги"}
-                            />
+                            <img src="/img/rest/outdoor_swimming/1.webp" alt={"Открытый бассейн на территори иволги"} />
                         </div>
 
                         <div className="child_info-content">
@@ -118,44 +113,83 @@ export default function OutdoorSwimming() {
                                     Ждем всех на территории нашей уютной базы «Иволга»! Создавайте яркие воспоминания, укрепляйте здоровье и
                                     наслаждайтесь общением в приятной атмосфере!
                                 </p>
-                                <a
+                                {/* <a
                                     href="https://yandex.ru/maps/195/ulyanovsk/?ll=48.533491%2C54.361813&mode=poi&poi%5Bpoint%5D=48.524738%2C54.367372&poi%5Buri%5D=ymapsbm1%3A%2F%2Forg%3Foid%3D1579447149&source=serp_navig&z=15"
                                     className="link"
                                     target="_blank"
                                     rel="noopener noreferrer">
                                     посмотреть на карте ↗
-                                </a>
+                                </a> */}
                             </div>
                         </div>
                     </div>
                 </Container>
             </section>
+            <section className="all_inform">
+                <div class="container">
+                    <div className="advantages">
+                        <div className="points">
+                            <div className="item">
+                                <img src="img/rest/check.png" alt="•" />
+                                <p>Экологичное покрытие</p>
+                            </div>
+                            <div className="item">
+                                <img src="img/rest/check.png" alt="•" />
+                                <p>Маленькие уличный зоопарк с ручными белками</p>
+                            </div>
+                            <div className="item">
+                                <img src="img/rest/check.png" alt="•" />
+                                <p>Крытый уличный бассейн с кристально чистой водой </p>
+                            </div>
+                            <div className="item">
+                                <img src="img/rest/check.png" alt="•" />
+                                <p>Шезлонги для комфорта</p>
+                            </div>
+                        </div>
+                        <div className="picture">
+                            <img src="img/rest/outdoor_swimming/picture.png" alt="картинка" />
+                        </div>
+                    </div>
+                    <div className="visiting_conditions">
+                        <div className="conditions_and_picture">
+                            <div className="all_conditions">
+                                <p className="subtitle">Условия посещения</p>
+                                <div className="item">
+                                    <img src="img/rest/check.png" alt="•" />
+                                    <p>Посещение детей строго с родителями</p>
+                                </div>
+                                <div className="item">
+                                    <img src="img/rest/check.png" alt="•" />
+                                    <p>Не забывайте личные вещи!</p>
+                                </div>
+                            </div>
+                            <div className="picture">
+                                <img src="img/rest/outdoor_swimming/picture2.png" alt="картинка" />
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
             <ModalForm show={modalShow} onHide={() => setModalShow(false)} />
             <section className="sect-us">
                 <Container className="grid -g4">
-                    <div onClick={() => handlePopForm(4)} className="el-set">
+                    <div onClick={() => handlePopForm(0)} className="el-set -column-2">
+                        <img src="/img/rest/outdoor_swimming/2.webp" alt="картинка" />
+                    </div>
+                    <div onClick={() => handlePopForm(1)} className="el-set">
+                        <img src="/img/rest/outdoor_swimming/3.webp" alt="картинка" />
+                    </div>
+                    <div onClick={() => handlePopForm(2)} className="el-set">
+                        <img src="/img/rest/outdoor_swimming/4.webp" alt="картинка" />
+                    </div>
+                    <div onClick={() => handlePopForm(3)} className="el-set">
                         <img src="/img/rest/outdoor_swimming/5.webp" alt="картинка" />
                     </div>
-                    <div onClick={() => handlePopForm(9)} className="el-set">
-                        <img src="/img/rest/outdoor_swimming/10.webp" alt="картинка" />
+                    <div onClick={() => handlePopForm(4)} className="el-set">
+                        <img src="/img/rest/outdoor_swimming/6.webp" alt="картинка" />
                     </div>
-                    <div onClick={() => handlePopForm(11)} className="el-set">
-                        <img src="/img/rest/outdoor_swimming/12.webp" alt="картинка" />
-                    </div>
-                    <div onClick={() => handlePopForm(16)} className="el-set">
-                        <img src="/img/rest/outdoor_swimming/17.webp" alt="картинка" />
-                    </div>
-                    <div onClick={() => handlePopForm(18)} className="el-set">
-                        <img src="/img/rest/outdoor_swimming/19.webp" alt="картинка" />
-                    </div>
-                    <div onClick={() => handlePopForm(20)} className="el-set">
-                        <img src="/img/rest/outdoor_swimming/21.webp" alt="картинка" />
-                    </div>
-                    <div onClick={() => handlePopForm(27)} className="el-set">
-                        <img src="/img/rest/outdoor_swimming/28.webp" alt="картинка" />
-                    </div>
-                    <div onClick={() => handlePopForm(35)} className="el-set">
-                        <img src="/img/rest/outdoor_swimming/36.webp" alt="картинка" />
+                    <div onClick={() => handlePopForm(5)} className="el-set -column-2">
+                        <img src="/img/rest/outdoor_swimming/7.webp" alt="картинка" />
                     </div>
                 </Container>
             </section>

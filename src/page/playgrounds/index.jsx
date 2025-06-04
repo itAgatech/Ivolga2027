@@ -94,13 +94,13 @@ export default function PlayGrounds() {
                                     Любите отдыхать зимой? Тогда вам точно понравится наша горка! Катайтесь с друзьями и семьей на санках, ледянках
                                     или ватрушках — веселье гарантировано!
                                 </p>
-                                <a
+                                {/* <a
                                     href="https://yandex.ru/maps/195/ulyanovsk/?ll=48.533491%2C54.361813&mode=poi&poi%5Bpoint%5D=48.524738%2C54.367372&poi%5Buri%5D=ymapsbm1%3A%2F%2Forg%3Foid%3D1579447149&source=serp_navig&z=15"
                                     className="link"
                                     target="_blank"
                                     rel="noopener noreferrer">
                                     посмотреть на карте ↗
-                                </a>
+                                </a> */}
                             </div>
                         </div>
                     </div>
