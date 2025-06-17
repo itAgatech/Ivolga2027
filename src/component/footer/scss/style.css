@@ -1,0 +1,125 @@
+.footer {
+  background: var(--greyB);
+  padding: 60px 0;
+}
+.footer .container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+}
+@media only screen and (max-width: 991px) {
+  .footer .container {
+    grid-template-columns: 1fr 1.6fr;
+  }
+}
+@media only screen and (max-width: 550px) {
+  .footer .container {
+    display: flex;
+    flex-direction: column-reverse;
+    align-items: center;
+  }
+}
+.footer_logo {
+  text-transform: uppercase;
+  width: -moz-min-content;
+  width: min-content;
+}
+.footer_logo .h1 {
+  color: #fff;
+}
+.footer_logo .t16 {
+  margin-top: 22px;
+  color: #fff;
+}
+@media only screen and (max-width: 550px) {
+  .footer_logo {
+    width: 100%;
+    padding-top: 15px;
+    border-top: 0.5px solid #fff;
+  }
+  .footer_logo .t16, .footer_logo .h1 {
+    text-align: center;
+  }
+}
+.footer_sitemap {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+}
+@media only screen and (max-width: 550px) {
+  .footer_sitemap {
+    display: flex;
+    flex-direction: column-reverse;
+    align-items: center;
+  }
+}
+.footer_sitemap_link {
+  flex-direction: column;
+  gap: 12px;
+}
+@media only screen and (max-width: 550px) {
+  .footer_sitemap_link {
+    flex-direction: row;
+    margin-bottom: 15px;
+  }
+}
+.footer_sitemap_link_item {
+  color: #fff;
+  font-size: clamp(14px, 2vw + 2px, 18px);
+  font-weight: 500;
+  line-height: 120%;
+  text-align: left;
+  text-underline-position: from-font;
+  -webkit-text-decoration-skip-ink: none;
+          text-decoration-skip-ink: none;
+  transition: 300ms;
+}
+.footer_sitemap_link_item:hover {
+  color: var(--grin);
+}
+.footer_sitemap_contact {
+  flex-direction: column;
+  align-items: start;
+  gap: 27px;
+}
+@media only screen and (max-width: 767px) {
+  .footer_sitemap_contact {
+    gap: 17px;
+  }
+}
+@media only screen and (max-width: 550px) {
+  .footer_sitemap_contact {
+    align-items: center;
+  }
+}
+.footer_sitemap_contact_tel {
+  text-wrap: nowrap;
+  font-size: clamp(20px, 2vw + 9px, 36px);
+  font-weight: 700;
+  line-height: 36.36px;
+  text-align: left;
+  text-underline-position: from-font;
+  -webkit-text-decoration-skip-ink: none;
+          text-decoration-skip-ink: none;
+  color: var(--grin);
+}
+.footer_sitemap_contact_time,
+.footer_sitemap_contact .t16 {
+  color: #fff;
+}
+.footer_sitemap_contact_icon {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: #fff;
+  cursor: pointer;
+  transition: 300ms;
+}
+.footer_sitemap_contact_icon:hover {
+  background: var(--grin);
+}
+.footer_sitemap_contact_icon:hover img {
+  filter: brightness(2.5) opacity(3.5);
+}
+.footer_sitemap_contact_icon_box {
+  gap: 13px;
+}/*# sourceMappingURL=style.css.map */

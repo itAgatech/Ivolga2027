@@ -1,0 +1,102 @@
+.habitation_content {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(2, 400px);
+  gap: var(--pad);
+}
+@media only screen and (max-width: 1200px) {
+  .habitation_content {
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: 420px 260px 260px;
+  }
+}
+@media only screen and (max-width: 991px) {
+  .habitation_content {
+    grid-template-rows: 400px 230px 230px;
+  }
+}
+@media only screen and (max-width: 767px) {
+  .habitation_content {
+    grid-template-rows: 270px 160px 160px;
+  }
+}
+@media only screen and (max-width: 480px) {
+  .habitation_content {
+    grid-template-rows: 123px 109px 110px;
+  }
+}
+.habitation_content_item {
+  border: 1px solid var(--greyB);
+  border-radius: var(--br);
+  height: 100%;
+  z-index: 2;
+  color: var(--black);
+  padding: var(--pad);
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-start;
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+}
+@media only screen and (max-width: 480px) {
+  .habitation_content_item {
+    padding: 3px 7px;
+  }
+}
+.habitation_content_item .h3 {
+  text-transform: uppercase;
+  position: relative;
+  z-index: 3;
+}
+.habitation_content_item.i-1 {
+  grid-column: span 2;
+}
+.habitation_content_item.i-1 * {
+  color: #fff;
+}
+@media only screen and (max-width: 1200px) {
+  .habitation_content_item.i-1 {
+    grid-column: span 4;
+  }
+}
+@media only screen and (max-width: 1200px) {
+  .habitation_content_item {
+    grid-column: span 2;
+  }
+}
+.habitation_content_item.i-5 * {
+  color: #fff;
+}
+.habitation_content_item.counts::before {
+  content: attr(data-count);
+  position: absolute;
+  right: var(--pad);
+  top: var(--pad);
+  width: 50px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 24.24px;
+  text-align: center;
+  text-underline-position: from-font;
+  -webkit-text-decoration-skip-ink: none;
+          text-decoration-skip-ink: none;
+  color: var(--grin);
+  border-radius: 50%;
+  border: 1px solid var(--grin);
+  background: #ffffff;
+  z-index: 3;
+}
+@media only screen and (max-width: 480px) {
+  .habitation_content_item.counts::before {
+    right: 9px;
+    top: 13px;
+    width: 22px;
+    height: 22px;
+    font-size: 9px;
+  }
+}/*# sourceMappingURL=style.css.map */

@@ -10,6 +10,7 @@ import {
 import "./css/style.css";
 import { NavLink } from "react-router-dom";
 import { useState } from "react";
+import PopupComponent from '../swimming_popup';
 
 export default function Header(params) {
      const [show, setShow] = useState(false);
@@ -17,6 +18,7 @@ export default function Header(params) {
      const handleToggle = () => setShow(!show);
     return (
         <header id="header" className="header">
+            <PopupComponent />
             <Navbar expand="xxl">
                 <Container className="container-sm">
                     <Navbar.Brand
@@ -159,5 +161,6 @@ export default function Header(params) {
                 </Container>
             </Navbar>
         </header>
+        
     );
 }

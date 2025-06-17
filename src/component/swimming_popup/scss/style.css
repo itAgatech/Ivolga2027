@@ -1,0 +1,99 @@
+@charset "UTF-8";
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.swimming_popup {
+  position: relative;
+  /* Остальные стили остаются без изменений */
+}
+
+.swimming_button {
+  padding: 7px 20px 5px 30px;
+  border-radius: 12px 12px 0 0;
+  background: #b5da5e;
+  transform: rotate(270deg);
+  position: absolute;
+  right: -131px;
+  top: 50%;
+  z-index: 3;
+  cursor: pointer;
+  display: flex;
+  flex-direction: row-reverse;
+  align-items: center;
+  gap: 20px;
+  transition: 0.3s;
+}
+.swimming_button .text {
+  font-weight: 600;
+  font-size: 16px;
+  text-transform: uppercase;
+  color: #2b2a2a;
+  margin-bottom: 0;
+  transition: 0.3s;
+}
+.swimming_button:hover {
+  background: #668c30;
+}
+.swimming_button:hover .text {
+  color: #fff;
+}
+
+.swimming_popup {
+  padding: 30px 30px 65px;
+  border-radius: 12px;
+  background: #fff;
+  position: absolute;
+  width: 552px;
+  z-index: 3;
+  /*top: 15%;
+  left: 32%;*/
+}
+.swimming_popup .btn-close {
+  position: absolute;
+  top: 30px;
+  right: 30px;
+}
+.swimming_popup p {
+  margin-bottom: 0;
+}
+.swimming_popup .title {
+  font-weight: 700;
+  font-size: 36px;
+  line-height: 100%;
+  text-transform: uppercase;
+  color: #000;
+}
+.swimming_popup .picture {
+  border-radius: 12px;
+  margin: 8px 0;
+}
+.swimming_popup .description {
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 120%;
+  color: #000;
+  margin-bottom: 30px;
+  width: 65%;
+}
+.swimming_popup .price {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  width: 90%;
+}
+.swimming_popup .price .text {
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 120%;
+  color: #000;
+}/*# sourceMappingURL=style.css.map */

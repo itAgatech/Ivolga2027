@@ -3,7 +3,7 @@ import "./css/style.css";
 import { NavLink } from "react-router-dom";
 import { useEffect, useState } from "react";
 import axios from "axios";
-import PopupComponent from './PopupComponent';
+import PopupComponent from '../swimming_popup';
 
 export default function Hellow(params) {
     const [indexGo, setIndexGo] = useState(0);
@@ -85,7 +85,7 @@ export default function Hellow(params) {
                             </div>
                         </Carousel.Item>
                     )}
-                    <PopupComponent />
+                    
                 </Carousel>
                 <NavLink
                     data-aos="fade-down"

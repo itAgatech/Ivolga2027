@@ -1,0 +1,18 @@
+.cookie-consent {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background-color: var(--greyB);
+  color: #fff;
+  padding: 10px;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: baseline;
+  z-index: 1000;
+  gap: 32px;
+}
+.cookie-consent p {
+  color: #fff;
+}/*# sourceMappingURL=style.css.map */

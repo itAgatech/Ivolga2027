@@ -1,0 +1,88 @@
+@charset "UTF-8";
+.aboutus_content {
+  position: relative;
+}
+.aboutus_content_item {
+  border-radius: var(--br);
+  height: 100%;
+  z-index: 2;
+  padding: var(--pad);
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-end;
+  position: relative;
+  flex-direction: column;
+  cursor: pointer;
+  color: #fff;
+  min-height: 550px;
+  background: url("../../../../public/img/aboutus/2.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+.aboutus_content_item::before {
+  content: url(../../../../public/img/aboutus/Polygon.svg);
+  position: absolute;
+  right: var(--pad);
+  background: #fff;
+  top: var(--pad);
+  width: 45px;
+  height: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+}
+.aboutus_content_item .h3 {
+  text-transform: uppercase;
+}
+.aboutus_content_item .t16 {
+  color: #fff;
+}
+.aboutus_content_item.i-1 {
+  background: url("../../../../public/img/aboutus/1.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+.aboutus_slider {
+  display: flex;
+  position: relative;
+}
+.aboutus_slider_item {
+  padding-right: 20px;
+  min-height: 550px;
+}
+.aboutus_slider_item_vidos {
+  height: 550px;
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  border-radius: var(--br);
+}
+.aboutus_slider_arrow {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  display: flex;
+  justify-content: space-between;
+}
+.aboutus_slider_arrow_item {
+  height: 100%;
+  width: 10%;
+  pointer-events: all;
+}
+.aboutus_slider_arrow_item.hovered.left::after, .aboutus_slider_arrow_item.hovered.right::after {
+  color: #fff;
+  line-height: 0;
+  font-size: 30px;
+  width: 60px;
+  height: 60px;
+}
+.aboutus_slider_arrow_item.hovered.left::after {
+  content: "← ";
+}
+.aboutus_slider_arrow_item.hovered.right::after {
+  content: " →";
+}/*# sourceMappingURL=style.css.map */

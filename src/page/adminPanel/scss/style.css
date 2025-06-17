@@ -1,0 +1,147 @@
+.admin_content {
+  margin: 20px;
+}
+.admin_menu {
+  padding: 20px 15px;
+  background: rgba(168, 221, 93, 0.8);
+  border-radius: var(--br);
+  position: sticky;
+  top: 50px;
+  gap: 20px;
+}
+.admin_menu_item {
+  color: #000;
+}
+.admin_menu_item:hover {
+  color: var(--grinB);
+}
+.admin_menu .nav-link.active,
+.admin_menu .show > .nav-link {
+  background-color: rgba(84, 121, 32, 0.8);
+}
+.admin .slider_list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding-right: 15px;
+}
+.admin .slider_list_main {
+  display: grid;
+  grid-template-columns: 5fr 1fr;
+}
+.admin .slider_menu {
+  padding-left: 15px;
+  border-left: 2px solid rgba(84, 121, 32, 0.8);
+}
+.admin .slider_menu_boy {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  position: sticky;
+  top: 50px;
+}
+.admin .slider_menu .info {
+  cursor: pointer;
+}
+.admin .slider_menu .info svg {
+  width: 30px;
+  fill: rgba(84, 121, 32, 0.8);
+}
+.admin .cart {
+  min-width: 400px;
+  display: grid !important;
+  grid-template-columns: 1fr 2fr;
+}
+.admin .cart_img {
+  align-self: baseline;
+}
+.admin .rent_sect_type {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 20px;
+}
+.admin .rent_sect_type .card-title {
+  color: #fff;
+  padding: 10px 5px;
+  background: rgba(0, 0, 0, 0.5058823529);
+  text-transform: uppercase;
+  border-radius: 8px;
+}
+.admin .rent-card {
+  position: relative;
+  overflow: hidden;
+  height: 150px;
+}
+.admin .rent-card--img {
+  -o-object-fit: cover;
+     object-fit: cover;
+  width: 100%;
+  height: 100%;
+}
+.admin .rent-card-menu {
+  background: rgba(33, 102, 24, 0.6980392157);
+  position: absolute;
+  padding: 10px 8px;
+  right: 0;
+  bottom: 0;
+  border-top-left-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+.admin .rent-card-menu-item {
+  border-radius: 50%;
+  padding: 5px;
+  background: #000;
+  cursor: pointer;
+  transition: 300ms;
+}
+.admin .rent-card-menu-item:hover {
+  transform: scale(1.1);
+  background: #383838;
+}
+.admin .rent-card-menu-item path {
+  stroke: #fff;
+}
+
+.rent-form > div {
+  padding: 10px 0;
+  border-bottom: 1px solid #dee2e6;
+}
+.rent-form-group {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  margin: 15px 0;
+}
+.rent-form-group > div {
+  border: 1px solid #000;
+  padding: 5px;
+  border-radius: 4px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.rent_add {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  background: var(--grin);
+  border-radius: 8px;
+  height: 150px;
+  transition: 300ms;
+  cursor: pointer;
+}
+.rent_add path {
+  transition: 300ms;
+  stroke: #000;
+}
+.rent_add:hover {
+  background: var(--grinB);
+}
+.rent_add:hover path {
+  stroke: #fff;
+}/*# sourceMappingURL=style.css.map */

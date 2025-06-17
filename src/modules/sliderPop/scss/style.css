@@ -1,0 +1,23 @@
+.popSlider {
+  margin: 20px;
+}
+.popSlider * {
+  background: transparent;
+}
+.popSlider_body {
+  height: 90vh;
+  width: 63vh;
+}
+.popSlider_item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.popSlider_item img {
+  width: 100%;
+  height: auto;
+  -o-object-fit: cover;
+     object-fit: cover;
+  overflow: hidden;
+  border-radius: var(--br);
+}/*# sourceMappingURL=style.css.map */

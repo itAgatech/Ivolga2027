@@ -1,4 +1,3 @@
-@charset "UTF-8";
 .overlay {
   position: fixed;
   top: 0;
@@ -10,11 +9,109 @@
   justify-content: center;
   align-items: center;
   z-index: 1000;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.3s ease, visibility 0.3s ease;
+}
+.overlay.visible {
+  opacity: 1;
+  visibility: visible;
 }
 
 .swimming_popup {
-  position: relative;
-  /* Остальные стили остаются без изменений */
+  padding: 30px 30px 65px;
+  border-radius: 12px;
+  background: #fff;
+  position: absolute;
+  width: 552px;
+  z-index: 3;
+  opacity: 0;
+  transform: scale(0.95);
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+@media only screen and (max-width: 1200px) {
+  .swimming_popup {
+    width: 360px;
+    padding: 12px;
+    top: 80px;
+  }
+}
+.swimming_popup .btn-close {
+  position: absolute;
+  top: 30px;
+  right: 30px;
+}
+@media only screen and (max-width: 1200px) {
+  .swimming_popup .btn-close {
+    top: 12px;
+    right: 12px;
+  }
+}
+.swimming_popup p {
+  margin-bottom: 0;
+}
+.swimming_popup .title {
+  font-weight: 700;
+  font-size: 36px;
+  line-height: 100%;
+  text-transform: uppercase;
+  color: #000;
+}
+@media only screen and (max-width: 1200px) {
+  .swimming_popup .title {
+    font-size: 24px;
+  }
+}
+.swimming_popup .picture {
+  border-radius: 12px;
+  margin: 8px 0;
+}
+@media only screen and (max-width: 1200px) {
+  .swimming_popup .picture {
+    width: 100%;
+  }
+}
+.swimming_popup .description {
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 120%;
+  color: #000;
+  margin-bottom: 30px;
+  width: 65%;
+}
+@media only screen and (max-width: 1200px) {
+  .swimming_popup .description {
+    width: 100%;
+    font-size: 14px;
+    margin-bottom: 12px;
+  }
+}
+.swimming_popup .price {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  width: 90%;
+}
+@media only screen and (max-width: 1200px) {
+  .swimming_popup .price {
+    width: 100%;
+  }
+}
+.swimming_popup .price .text {
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 120%;
+  color: #000;
+}
+@media only screen and (max-width: 1200px) {
+  .swimming_popup .price .text {
+    font-size: 14px;
+  }
+}
+
+.overlay.visible .swimming_popup {
+  opacity: 1;
+  transform: scale(1);
 }
 
 .swimming_button {
@@ -23,7 +120,7 @@
   background: #b5da5e;
   transform: rotate(270deg);
   position: absolute;
-  right: -131px;
+  right: -130px;
   top: 50%;
   z-index: 3;
   cursor: pointer;
@@ -32,6 +129,11 @@
   align-items: center;
   gap: 20px;
   transition: 0.3s;
+}
+@media only screen and (max-width: 1200px) {
+  .swimming_button {
+    top: 40%;
+  }
 }
 .swimming_button .text {
   font-weight: 600;
@@ -46,54 +148,4 @@
 }
 .swimming_button:hover .text {
   color: #fff;
-}
-
-.swimming_popup {
-  padding: 30px 30px 65px;
-  border-radius: 12px;
-  background: #fff;
-  position: absolute;
-  width: 552px;
-  z-index: 3;
-  /*top: 15%;
-  left: 32%;*/
-}
-.swimming_popup .btn-close {
-  position: absolute;
-  top: 30px;
-  right: 30px;
-}
-.swimming_popup p {
-  margin-bottom: 0;
-}
-.swimming_popup .title {
-  font-weight: 700;
-  font-size: 36px;
-  line-height: 100%;
-  text-transform: uppercase;
-  color: #000;
-}
-.swimming_popup .picture {
-  border-radius: 12px;
-  margin: 8px 0;
-}
-.swimming_popup .description {
-  font-weight: 500;
-  font-size: 16px;
-  line-height: 120%;
-  color: #000;
-  margin-bottom: 30px;
-  width: 65%;
-}
-.swimming_popup .price {
-  display: flex;
-  align-items: flex-start;
-  gap: 12px;
-  width: 90%;
-}
-.swimming_popup .price .text {
-  font-weight: 500;
-  font-size: 16px;
-  line-height: 120%;
-  color: #000;
 }/*# sourceMappingURL=style.css.map */

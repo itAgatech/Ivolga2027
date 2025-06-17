@@ -1,0 +1,218 @@
+.hellow {
+  margin-bottom: var(--margSect);
+}
+@media only screen and (max-width: 767px) {
+  .hellow {
+    margin-top: 25px;
+  }
+}
+@media only screen and (max-width: 400px) {
+  .hellow {
+    margin-top: -4px;
+  }
+}
+.hellow .container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 76% 0% 20%;
+  grid-template-areas: "image-top image-top" "circle circle" "image-bottom green-bar";
+  height: 100vh;
+  gap: 16px;
+  row-gap: 8px;
+  padding: 0;
+}
+@media only screen and (max-width: 1200px) {
+  .hellow .container {
+    gap: 13px;
+    height: 80vh;
+    grid-template-rows: 76% 0% 20%;
+  }
+}
+@media only screen and (max-width: 380px) {
+  .hellow .container {
+    padding: 0 10px;
+  }
+}
+@media only screen and (max-width: 991px) {
+  .hellow .container {
+    grid-template-rows: 56vh 0 20vh;
+  }
+}
+@media only screen and (max-width: 767px) {
+  .hellow .container {
+    grid-template-rows: 60vh 0 15vh;
+    gap: 10px;
+  }
+}
+@media only screen and (max-width: 400px) {
+  .hellow .container {
+    grid-template-rows: 60vh 0 12vh;
+    row-gap: 5px;
+    height: 78vh;
+  }
+}
+.hellow_slide {
+  grid-area: image-top;
+  position: relative;
+  z-index: 1;
+}
+.hellow_slide_content {
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  position: relative;
+  color: #fff;
+  padding: calc(var(--pad) * 2);
+  flex-direction: column;
+  align-items: start;
+  gap: 20px;
+}
+.hellow_slide_content .h3 {
+  font-weight: 500;
+}
+.hellow_slide_content .h1 {
+  max-width: 60%;
+}
+@media only screen and (max-width: 1400px) {
+  .hellow_slide_content .h1 {
+    max-width: 100%;
+  }
+}
+.hellow_slide .carousel-inner {
+  height: 100%;
+}
+.hellow_slide_item {
+  height: 100%;
+}
+.hellow_slide_img {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: var(--br);
+  border-bottom-right-radius: 0;
+  border-bottom-left-radius: 0;
+  background-repeat: no-repeat !important;
+  background-size: cover !important;
+}
+@media only screen and (max-width: 450px) {
+  .hellow_slide_img {
+    background-position: center center !important;
+  }
+}
+.hellow .t26 {
+  color: #fff;
+  font-weight: 400;
+  text-align: left;
+  text-transform: uppercase;
+  text-wrap: auto;
+}
+@media only screen and (max-width: 400px) {
+  .hellow .t26 {
+    font-size: 14px;
+    max-width: 100px;
+  }
+}
+.hellow_cirle {
+  grid-area: circle;
+  text-align: center;
+  border-radius: 50%;
+  width: 242px;
+  height: 242px;
+  margin: auto;
+  position: relative;
+  z-index: 1;
+  text-transform: uppercase;
+  cursor: pointer;
+  top: -117px;
+  border: 16px solid #fff;
+  line-height: 110%;
+  font-weight: 600;
+}
+@media only screen and (max-width: 1200px) {
+  .hellow_cirle {
+    width: 163px;
+    height: 163px;
+    border: 13px solid #fff;
+    top: -87px;
+  }
+}
+@media only screen and (max-width: 767px) {
+  .hellow_cirle {
+    width: 145px;
+    height: 145px;
+    border: 10px solid #fff;
+  }
+}
+@media only screen and (max-width: 400px) {
+  .hellow_cirle {
+    width: 120px;
+    height: 120px;
+    border: 8px solid #fff;
+    top: -66px;
+    left: 6px;
+    font-size: 14px;
+  }
+}
+.hellow_gomap {
+  display: block;
+}
+.hellow_gomap_yan {
+  grid-area: image-bottom;
+  position: relative;
+  width: 100%;
+  height: 100%;
+  background: url("../../../../public/img/hellow/map.jpg");
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  padding: var(--pad) calc(var(--pad) + 10px);
+  align-items: flex-end;
+  justify-content: flex-start;
+  border-radius: var(--br);
+  border-top-left-radius: 0;
+  transition: 300ms;
+}
+.hellow_gomap_yan:hover {
+  animation: pulse 30s infinite;
+}
+@media only screen and (max-width: 400px) {
+  .hellow_gomap_yan {
+    padding: var(--pad) calc(var(--pad) + 5px);
+  }
+}
+@keyframes pulse {
+  0%, 100% {
+    background-size: 100% 100%;
+  }
+  50% {
+    background-size: 130% 130%;
+  }
+}
+.hellow_gomap_interact {
+  grid-area: green-bar;
+  background-color: var(--grinB);
+  align-items: flex-end;
+  justify-content: flex-end;
+  color: white;
+  padding: 20px;
+  width: 100%;
+  padding: var(--pad) calc(var(--pad) + 10px);
+  border-radius: var(--br);
+  transition: 300ms;
+  border-top-right-radius: 0;
+}
+.hellow_gomap_interact:hover {
+  background: var(--grey);
+  color: var(--blac);
+}
+@media only screen and (max-width: 400px) {
+  .hellow_gomap_interact {
+    padding: var(--pad) calc(var(--pad) + 5px);
+  }
+}
+@media only screen and (max-width: 991px) {
+  .hellow_gomap_interact .t26 {
+    text-align: end;
+  }
+}/*# sourceMappingURL=style.css.map */

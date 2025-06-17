@@ -1,0 +1,146 @@
+.playGrounds .all_inform p {
+  margin-bottom: 0;
+}
+.playGrounds .all_inform .container {
+  display: grid;
+  grid-template-columns: 65% calc(35% - 30px);
+  gap: 30px;
+}
+@media screen and (max-width: 992px) {
+  .playGrounds .all_inform .container {
+    display: flex;
+    flex-direction: column;
+  }
+}
+@media screen and (max-width: 519px) {
+  .playGrounds .all_inform .container {
+    padding: 0;
+  }
+}
+.playGrounds .all_inform .container .advantages {
+  display: flex;
+  justify-content: space-between;
+  gap: 70px;
+  border: 1px solid #668c30;
+  border-radius: 12px;
+  background: #f6f7f9;
+  padding: 46px 24px 46px 80px;
+}
+@media screen and (max-width: 1800px) {
+  .playGrounds .all_inform .container .advantages {
+    gap: 20px;
+  }
+}
+@media screen and (max-width: 1400px) {
+  .playGrounds .all_inform .container .advantages {
+    padding: 30px;
+  }
+}
+@media screen and (max-width: 519px) {
+  .playGrounds .all_inform .container .advantages {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+.playGrounds .all_inform .container .advantages .points {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  -moz-column-gap: 70px;
+       column-gap: 70px;
+  row-gap: 30px;
+}
+@media screen and (max-width: 1800px) {
+  .playGrounds .all_inform .container .advantages .points {
+    -moz-column-gap: 30px;
+         column-gap: 30px;
+  }
+}
+@media screen and (max-width: 1400px) {
+  .playGrounds .all_inform .container .advantages .points {
+    grid-template-columns: 1fr;
+  }
+}
+@media screen and (max-width: 519px) {
+  .playGrounds .all_inform .container .advantages .points {
+    row-gap: 8px;
+    margin-bottom: 10px;
+  }
+}
+.playGrounds .all_inform .container .advantages .points .item {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+}
+.playGrounds .all_inform .container .advantages .points .item img {
+  padding-top: 10px;
+}
+.playGrounds .all_inform .container .advantages .points .item p {
+  font-size: 20px;
+}
+@media screen and (max-width: 519px) {
+  .playGrounds .all_inform .container .advantages .points .item p {
+    font-size: 16px !important;
+  }
+}
+.playGrounds .all_inform .container .advantages .points .item p ya-tr-span {
+  color: var(--greyU);
+}
+.playGrounds .all_inform .container .advantages .picture {
+  margin-top: -12px;
+}
+.playGrounds .all_inform .container .visiting_conditions {
+  border-radius: 12px;
+  background: #b5da5e;
+  padding: 34px 24px 46px 40px;
+}
+@media screen and (max-width: 1400px) {
+  .playGrounds .all_inform .container .visiting_conditions {
+    padding: 30px;
+  }
+}
+.playGrounds .all_inform .container .visiting_conditions .conditions_and_picture {
+  display: flex;
+  justify-content: space-between;
+  gap: 70px;
+}
+@media screen and (max-width: 1800px) {
+  .playGrounds .all_inform .container .visiting_conditions .conditions_and_picture {
+    gap: 20px;
+  }
+}
+@media screen and (max-width: 1400px) {
+  .playGrounds .all_inform .container .visiting_conditions .conditions_and_picture {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+@media screen and (max-width: 992px) {
+  .playGrounds .all_inform .container .visiting_conditions .conditions_and_picture {
+    flex-direction: row;
+  }
+}
+@media screen and (max-width: 519px) {
+  .playGrounds .all_inform .container .visiting_conditions .conditions_and_picture {
+    flex-direction: column;
+  }
+}
+.playGrounds .all_inform .container .visiting_conditions .conditions_and_picture .all_conditions {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 8px;
+}
+.playGrounds .all_inform .container .visiting_conditions .conditions_and_picture .all_conditions .subtitle {
+  font-weight: 500;
+  font-size: 20px;
+  margin-bottom: 11px;
+}
+.playGrounds .all_inform .container .visiting_conditions .conditions_and_picture .all_conditions .item {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+}
+.playGrounds .all_inform .container .visiting_conditions .conditions_and_picture .all_conditions .item img {
+  padding-top: 8px;
+  filter: brightness(0) invert(1);
+}/*# sourceMappingURL=style.css.map */

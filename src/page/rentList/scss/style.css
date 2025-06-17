@@ -1,0 +1,36 @@
+.rentList .el-set {
+  position: relative;
+  padding: 30px;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-end;
+  min-height: 500px;
+  height: 100%;
+}
+@media only screen and (max-width: 1200px) {
+  .rentList .el-set {
+    min-height: 300px;
+  }
+}
+.rentList .el-set * {
+  z-index: 1;
+  position: relative;
+}
+.rentList .el-set .h3 {
+  color: #fff;
+  text-transform: uppercase;
+}
+.rentList .el-set .t16 {
+  color: #fff;
+  margin-bottom: 12px;
+}
+.rentList .el-set_img_prev {
+  position: absolute;
+  left: 0;
+  top: 0;
+  z-index: 0;
+}
+.rentList .el-set:hover img {
+  width: 110%;
+  height: 110%;
+}/*# sourceMappingURL=style.css.map */
