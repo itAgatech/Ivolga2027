@@ -233,9 +233,7 @@ a {
                     color: var(--grinB);
 
                     &::after {
-                        filter: invert(48%) sepia(49%)
-                            saturate(507%) hue-rotate(43deg)
-                            brightness(93%) contrast(92%);
+                        filter: invert(48%) sepia(49%) saturate(507%) hue-rotate(43deg) brightness(93%) contrast(92%);
                     }
                 }
             }
@@ -252,9 +250,7 @@ a {
                 color: var(--grin);
 
                 &::after {
-                    filter: invert(75%) sepia(98%)
-                        saturate(270%) hue-rotate(24deg)
-                        brightness(96%) contrast(83%);
+                    filter: invert(75%) sepia(98%) saturate(270%) hue-rotate(24deg) brightness(96%) contrast(83%);
                 }
             }
         }
@@ -480,8 +476,7 @@ a {
         overflow: hidden;
         transform: translateZ(0);
 
-        transition: transform 0.4s
-            cubic-bezier(0.52, 0.22, 0.45, 1.04);
+        transition: transform 0.4s cubic-bezier(0.52, 0.22, 0.45, 1.04);
         img {
             width: 100%;
             height: 100%;
@@ -522,3 +517,13 @@ a {
         overflow: hidden;
     }
 }
+
+// div#rc-phone,
+// #rc-connect.rc-unavailable {
+//     display: flex !important;
+// }
+
+// #rc-phone-form-wrap {
+//     display: flex;
+//     align-items: center;
+// }
