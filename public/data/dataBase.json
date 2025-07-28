@@ -2855,7 +2855,7 @@
                             "check_in": "10:00",
                             "check_out": "22:00",
                             "capacity": {
-                                "total": 50,
+                                "total": 30,
                                 "sleeping_places": null
                             },
 
