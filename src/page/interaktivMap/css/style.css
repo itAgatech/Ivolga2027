@@ -1,37 +1,224 @@
-.interaktivMap .react-tooltip {
-  position: absolute !important;
-}
-.interaktivMap-a {
-  pointer-events: none;
-}
-.interaktivMap-b {
-  pointer-events: none;
+@charset "UTF-8";
+.interaktivMap {
+  /* Desktop Popup */
+  /* Mobile Popup */
+  /* Блокировка скролла */
+  /* Адаптивность */
 }
 .interaktivMap-c {
   position: relative;
+  overflow: visible !important;
+}
+.interaktivMap-map {
+  position: relative;
+  overflow: visible !important;
 }
 .interaktivMap-mask {
   position: absolute;
   top: 0;
   left: 0;
   width: 100%;
-  display: block;
+  height: 100%;
 }
 .interaktivMap-mask rect {
   cursor: pointer;
   fill: rgba(0, 0, 0, 0);
 }
-.interaktivMap-map {
-  position: relative;
+.interaktivMap-mask rect.clickable-object:hover {
+  fill: rgba(74, 144, 226, 0.2);
 }
-.interaktivMap-map img, .interaktivMap-map svg {
+.interaktivMap .desktop-popup {
+  position: absolute;
+  z-index: 1000;
+  opacity: 0;
+  transition: all 0.3s ease;
+  transform: translateX(-50%) translateY(-120%);
+}
+.interaktivMap .desktop-popup.active {
+  opacity: 1;
+  transform: translateX(-50%) translateY(-100%);
+}
+.interaktivMap .desktop-popup.closing {
+  opacity: 0;
+  transform: translateX(-50%) translateY(-120%);
+}
+.interaktivMap .desktop-popup.bottom {
+  transform: translateX(-50%) translateY(20px);
+}
+.interaktivMap .desktop-popup.bottom.active {
+  transform: translateX(-50%) translateY(0);
+}
+.interaktivMap .desktop-popup.bottom.closing {
+  transform: translateX(-50%) translateY(20px);
+}
+.interaktivMap .desktop-popup .popup-content {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  width: 200px;
+  position: relative;
+  overflow: visible;
+}
+.interaktivMap .desktop-popup.top .popup-content::after {
+  content: "";
+  position: absolute;
+  bottom: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 0;
+  height: 0;
+  border-left: 8px solid transparent;
+  border-right: 8px solid transparent;
+  border-top: 10px solid white;
+}
+.interaktivMap .desktop-popup.bottom .popup-content::after {
+  content: "";
+  position: absolute;
+  top: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 0;
+  height: 0;
+  border-left: 8px solid transparent;
+  border-right: 8px solid transparent;
+  border-bottom: 10px solid white;
+}
+.interaktivMap .desktop-popup .popup-image {
   width: 100%;
+  height: 120px;
+  object-fit: cover;
   display: block;
-  z-index: 1;
-  pointer-events: all;
+  border-radius: 12px 12px 0 0;
 }
-.interaktivMap-map map area {
+.interaktivMap .desktop-popup .popup-text {
+  padding: 12px;
+  text-align: center;
+}
+.interaktivMap .desktop-popup .popup-title {
+  font-weight: 600;
+  font-size: 18px;
+  color: #000;
+  margin-bottom: 6px;
+}
+.interaktivMap .desktop-popup .popup-type {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 12px;
+}
+.interaktivMap .desktop-popup .popup-close {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  background: rgba(0, 0, 0, 0.6);
+  border: none;
+  color: white;
+  width: 25px;
+  height: 25px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   cursor: pointer;
-  z-index: 2;
-  position: relative;
+  font-size: 16px;
+  line-height: 1;
+  z-index: 10;
+}
+.interaktivMap .desktop-popup .popup-close:hover {
+  background: rgba(0, 0, 0, 0.8);
+}
+.interaktivMap .mobile-popup {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: white;
+  z-index: 9999;
+  opacity: 0;
+  transform: translateY(100vh);
+  transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  display: block;
+}
+.interaktivMap .mobile-popup.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+.interaktivMap .mobile-popup.closing {
+  opacity: 0;
+  transform: translateY(100vh);
+}
+.interaktivMap .mobile-popup .popup-content {
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  flex-direction: column;
+}
+.interaktivMap .mobile-popup .popup-image {
+  width: 100vw;
+  height: 50vh;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+.interaktivMap .mobile-popup .popup-text {
+  padding: 40px 20px;
+  text-align: center;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.interaktivMap .mobile-popup .popup-title {
+  font-weight: 600;
+  font-size: 24px;
+  color: #000;
+  margin-bottom: 15px;
+}
+.interaktivMap .mobile-popup .popup-type {
+  font-size: 18px;
+  color: #666;
+  margin-bottom: 30px;
+}
+.interaktivMap .mobile-popup .popup-close {
+  position: fixed;
+  top: 25px;
+  right: 20px;
+  background: rgba(0, 0, 0, 0.6);
+  border: none;
+  color: white;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 22px;
+  line-height: 1;
+  z-index: 10000;
+  transition: 0.3s;
+}
+.interaktivMap .mobile-popup .popup-close:hover {
+  background: rgba(0, 0, 0, 0.8);
+}
+.interaktivMap body.popup-open {
+  overflow: hidden !important;
+  position: fixed;
+  width: 100%;
+  height: 100%;
+}
+.interaktivMap body.popup-open header, .interaktivMap body.popup-open footer, .interaktivMap body.popup-open .header, .interaktivMap body.popup-open .footer, .interaktivMap body.popup-open nav, .interaktivMap body.popup-open .navbar {
+  display: none !important;
+}
+@media (max-width: 767px) {
+  .interaktivMap .desktop-popup {
+    display: none !important;
+  }
+  .interaktivMap .button {
+    margin: 0 auto;
+  }
+}
+@media (min-width: 768px) {
+  .interaktivMap .mobile-popup {
+    display: none !important;
+  }
 }/*# sourceMappingURL=style.css.map */
