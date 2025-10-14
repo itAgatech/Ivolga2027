@@ -65,7 +65,7 @@ export default function InteraktivMap(params) {
 
                                 />
                                 <svg className="interaktivMap-mask" viewBox="0 0 1289 937" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                    <rect id="" width="78.6863" height="53.073" transform="translate(550.584 364.999)" />
+                                    <rect width="78.6863" height="53.073" transform="translate(550.584 364.999)" />
                                     <rect width="78.6869" height="53.0721" transform="translate(587.188 403.81)" />
                                     <rect width="78.6867" height="53.0737" transform="translate(626.254 448.204)" />
                                     <rect width="78.6882" height="53.0708" transform="translate(666.043 494.218)" />

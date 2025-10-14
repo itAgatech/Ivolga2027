@@ -12,6 +12,8 @@
 .interaktivMap-map {
   position: relative;
   overflow: visible !important;
+  padding: 50px 0;
+  margin: 20px 0;
 }
 .interaktivMap-mask {
   position: absolute;
@@ -62,7 +64,7 @@
 .interaktivMap .desktop-popup.top .popup-content::after {
   content: "";
   position: absolute;
-  bottom: -10px;
+  bottom: -9px;
   left: 50%;
   transform: translateX(-50%);
   width: 0;
@@ -74,7 +76,7 @@
 .interaktivMap .desktop-popup.bottom .popup-content::after {
   content: "";
   position: absolute;
-  top: -10px;
+  top: -9px;
   left: 50%;
   transform: translateX(-50%);
   width: 0;
@@ -221,4 +223,10 @@
   .interaktivMap .mobile-popup {
     display: none !important;
   }
+}
+.interaktivMap .transform-component-module_wrapper__SPB86 {
+  overflow: visible;
+}
+.interaktivMap .interaktivMap .transform-component-module_wrapper__SPB86 {
+  margin: 0 auto !important;
 }/*# sourceMappingURL=style.css.map */

@@ -11,6 +11,11 @@
     grid-template-columns: 1fr 1.6fr;
   }
 }
+@media only screen and (max-width: 767px) {
+  .footer .container {
+    gap: 30px;
+  }
+}
 @media only screen and (max-width: 550px) {
   .footer .container {
     display: flex;

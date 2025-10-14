@@ -7,6 +7,8 @@
     &-map {
         position: relative;
         overflow: visible !important; // И здесь тоже
+        padding: 50px 0; // Добавляем отступы сверху и снизу
+        margin: 20px 0; // Или через margin
     }
 
     &-mask {
@@ -65,14 +67,14 @@
             box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
             width: 200px;
             position: relative;
-            overflow: visible; // Для стрелочки
+            overflow: visible;
         }
 
         // Стрелочка для позиции сверху
         &.top .popup-content::after {
             content: '';
             position: absolute;
-            bottom: -10px;
+            bottom: -9px;
             left: 50%;
             transform: translateX(-50%);
             width: 0;
@@ -86,7 +88,7 @@
         &.bottom .popup-content::after {
             content: '';
             position: absolute;
-            top: -10px;
+            top: -9px;
             left: 50%;
             transform: translateX(-50%);
             width: 0;
@@ -145,6 +147,7 @@
             }
         }
     }
+
 
     /* Mobile Popup */
     .mobile-popup {
@@ -257,5 +260,15 @@
         .mobile-popup {
             display: none !important;
         }
+    }
+
+    .transform-component-module_wrapper__SPB86 {
+        overflow: visible;
+    }
+
+    .interaktivMap .transform-component-module_wrapper__SPB86
+
+    {
+        margin: 0 auto !important;
     }
 }

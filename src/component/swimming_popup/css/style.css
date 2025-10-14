@@ -135,6 +135,11 @@
     top: 40%;
   }
 }
+@media only screen and (max-width: 767px) {
+  .swimming_button img {
+    width: 28px;
+  }
+}
 .swimming_button .text {
   font-weight: 600;
   font-size: 16px;

@@ -54,7 +54,7 @@ export default function Header(params) {
                             </NavLink>
                             <NavLink
                                 className="header_link t18"
-                                to="#link"
+                                to="/interact_carta"
                             >
                                 Карта
                             </NavLink>

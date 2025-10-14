@@ -29,7 +29,7 @@ export default function Footer(params) {
                             className={
                                 "footer_sitemap_link_item"
                             }
-                            to={""}
+                            to={"/interact_carta"}
                         >
                             Карта
                         </NavLink>
@@ -89,7 +89,7 @@ export default function Footer(params) {
                                 itemprop="openingHours"
                                 datetime="Mo-Su 16:00-20:00"
                             >
-                                Пн-Вс: круглосуточно<br/>Проживание с животными запрещено!
+                                Пн-Вс: круглосуточно<br />Проживание с животными запрещено!
                             </time>
                         </Nav.Item>
                         <NavLink
