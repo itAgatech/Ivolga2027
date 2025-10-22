@@ -54,7 +54,7 @@ export default function PlayRoom() {
         if (metaDescription)
             metaDescription.content =
                 "На нашей яркой и безопасной игровой площадке их ждёт настоящий мир приключений! Горки, игрушки, лабиринты и множество других развлечений гарантируют море веселья и положительных эмоций";
-        if (metaOGTitle) metaOGTitle.content = 'Игровая комната | Турбаза в Ульяновске "Иволга"';
+        if (metaOGTitle) metaOGTitle.content = 'Игровая комната | База отдыха в Ульяновске "Иволга"';
         if (metaOGDescription)
             metaOGDescription.content =
                 "На нашей яркой и безопасной игровой площадке их ждёт настоящий мир приключений! Горки, игрушки, лабиринты и множество других развлечений гарантируют море веселья и положительных эмоций";
@@ -62,7 +62,7 @@ export default function PlayRoom() {
         if (metaOGIMG) metaOGIMG.content = `https://xn--73-6kchf2awx.xn--p1ai/img/rent/houseComplex/prev.jpg`;
 
         // Обновляем заголовок страницы
-        document.title = 'Игровая комната | Турбаза в Ульяновске "Иволга"';
+        document.title = 'Игровая комната | База отдыха в Ульяновске "Иволга"';
     }, []);
     return (
         <main className="playGrounds">

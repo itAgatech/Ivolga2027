@@ -34,7 +34,7 @@ const PopupComponent = () => {
       <div className={`overlay ${isPopupOpen ? 'visible' : ''}`} onClick={closePopup}>
         <div className="swimming_popup" onClick={e => e.stopPropagation()}>
           <button type="button" className="btn-close" onClick={closePopup} aria-label="Close"></button>
-          <p className="title">Гостевой визит<br />на турбазе «Иволга»</p>
+          <p className="title">Гостевой визит<br />на базе отдыха «Иволга»</p>
           <img className="picture" src="/img/hellow/picture.webp" alt="картинка" />
           <p className="description">Отличная возможность отдохнуть от городской суеты, поплавать в бассейне и погулять по сказочным дорожкам</p>
           <div className="price">

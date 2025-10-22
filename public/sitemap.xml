@@ -1,50 +1,69 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-		<!--	created with www.mysitemapgenerator.com	-->
-		<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url>
-	<loc>https://xn--73-6kchf2awx.xn--p1ai/</loc>
-	<lastmod>2025-03-07T07:26:22+01:00</lastmod>
-	<priority>1.0</priority>
-</url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+	<url>
+		<loc>https://xn--73-6kchf2awx.xn--p1ai/</loc>
+		<lastmod>2025-03-07T07:26:22+01:00</lastmod>
+		<priority>1.0</priority>
+	</url>
 
-<url>
-	<loc>https://xn--73-6kchf2awx.xn--p1ai/restaurant</loc>
-	<lastmod>2025-03-07T07:26:22+01:00</lastmod>
-	<priority>0.9</priority>
-</url>
-<url>
-	<loc>https://xn--73-6kchf2awx.xn--p1ai/rent/house_complex</loc>
-	<lastmod>2025-03-07T07:26:22+01:00</lastmod>
-	<priority>0.9</priority>
-</url>
-<url>
-	<loc>https://xn--73-6kchf2awx.xn--p1ai/rent/gazebos</loc>
-	<lastmod>2025-03-07T07:26:22+01:00</lastmod>
-	<priority>0.9</priority>
-</url>
-<url>
-	<loc>https://xn--73-6kchf2awx.xn--p1ai/rent/bathsSaunas</loc>
-	<lastmod>2025-03-07T07:26:22+01:00</lastmod>
-	<priority>0.9</priority>
-</url>
-<url>
-	<loc>https://xn--73-6kchf2awx.xn--p1ai/rent/verandas/</loc>
-	<lastmod>2025-03-07T07:26:22+01:00</lastmod>
-	<priority>0.8</priority>
-</url>
-<url>
-	<loc>https://xn--73-6kchf2awx.xn--p1ai/rent/guest_home/</loc>
-	<lastmod>2025-03-07T07:26:22+01:00</lastmod>
-	<priority>0.6</priority>
-</url>
-<url>
-	<loc>https://xn--73-6kchf2awx.xn--p1ai/interact_carta</loc>
-	<lastmod>2025-03-07T07:26:22+01:00</lastmod>
-	<priority>0.9</priority>
-</url>
-<url>
-	<loc>https://xn--73-6kchf2awx.xn--p1ai/rent/</loc>
-	<lastmod>2025-03-07T07:26:22+01:00</lastmod>
-	<priority>0.8</priority>
-</url>
+	<url>
+		<loc>https://xn--73-6kchf2awx.xn--p1ai/restaurant</loc>
+		<lastmod>2025-03-07T07:26:22+01:00</lastmod>
+		<priority>0.9</priority>
+	</url>
+	<url>
+		<loc>https://xn--73-6kchf2awx.xn--p1ai/rent/house_complex</loc>
+		<lastmod>2025-03-07T07:26:22+01:00</lastmod>
+		<priority>0.8</priority>
+	</url>
+	<url>
+		<loc>https://xn--73-6kchf2awx.xn--p1ai/rent/gazebos</loc>
+		<lastmod>2025-03-07T07:26:22+01:00</lastmod>
+		<priority>0.8</priority>
+	</url>
+	<url>
+		<loc>https://xn--73-6kchf2awx.xn--p1ai/rent/bathsSaunas</loc>
+		<lastmod>2025-03-07T07:26:22+01:00</lastmod>
+		<priority>0.8</priority>
+	</url>
+	<url>
+		<loc>https://xn--73-6kchf2awx.xn--p1ai/rent/verandas/</loc>
+		<lastmod>2025-03-07T07:26:22+01:00</lastmod>
+		<priority>0.8</priority>
+	</url>
+	<url>
+		<loc>https://xn--73-6kchf2awx.xn--p1ai/rent/guest_home/</loc>
+		<lastmod>2025-03-07T07:26:22+01:00</lastmod>
+		<priority>0.8</priority>
+	</url>
+	<url>
+		<loc>https://xn--73-6kchf2awx.xn--p1ai/interact_carta</loc>
+		<lastmod>2025-03-07T07:26:22+01:00</lastmod>
+		<priority>0.9</priority>
+	</url>
+	<url>
+		<loc>https://xn--73-6kchf2awx.xn--p1ai/playgrounds</loc>
+		<lastmod>2025-10-21T07:26:22+01:00</lastmod>
+		<priority>0.9</priority>
+	</url>
+	<url>
+		<loc>https://xn--73-6kchf2awx.xn--p1ai/playroom</loc>
+		<lastmod>2025-10-21T07:26:22+01:00</lastmod>
+		<priority>0.9</priority>
+	</url>
+	<url>
+		<loc>https://xn--73-6kchf2awx.xn--p1ai/outdoor_swimming</loc>
+		<lastmod>2025-10-21T07:26:22+01:00</lastmod>
+		<priority>0.9</priority>
+	</url>
+	<url>
+		<loc>https://xn--73-6kchf2awx.xn--p1ai/politika</loc>
+		<lastmod>2025-10-21T07:26:22+01:00</lastmod>
+		<priority>0.9</priority>
+	</url>
+	<url>
+		<loc>https://xn--73-6kchf2awx.xn--p1ai/data_collection</loc>
+		<lastmod>2025-10-21T07:26:22+01:00</lastmod>
+		<priority>0.9</priority>
+	</url>
 </urlset>

@@ -18,6 +18,7 @@ import InteraktivMap from "../page/interaktivMap";
 import ProtectedRoute from "../modules/protectRoute";
 import AdminPanel from "../page/adminPanel";
 import Login from "../component/login";
+import NotFound from "../page/not_found";
 
 function Basa({ children }) {
     const { someState, setSomeState } = useAppContext(); // Используем контекст
@@ -145,6 +146,15 @@ export function AppRouste() {
 
                     <AdminPanel />
                 </>
+            ),
+        },
+        // Добавляем маршрут для 404 - ДОЛЖЕН БЫТЬ ПОСЛЕДНИМ
+        {
+            path: "*",
+            element: (
+                <Basa>
+                    <NotFound />
+                </Basa>
             ),
         },
     ]);

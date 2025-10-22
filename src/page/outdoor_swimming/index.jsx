@@ -49,7 +49,7 @@ export default function OutdoorSwimming() {
         if (metaDescription)
             metaDescription.content =
                 "Наш открытый бассейн с кристально чистой водой станет настоящим спасением от летнего зноя. Окруженный величественными соснами, бассейн базы отдыха «Иволга» предлагает уникальное сочетание комфорта и единения с природой.";
-        if (metaOGTitle) metaOGTitle.content = 'Открытый бассейн | Турбаза в Ульяновске "Иволга"';
+        if (metaOGTitle) metaOGTitle.content = 'Открытый бассейн | База отдыха в Ульяновске "Иволга"';
         if (metaOGDescription)
             metaOGDescription.content =
                 "Наш открытый бассейн с кристально чистой водой станет настоящим спасением от летнего зноя. Окруженный величественными соснами, бассейн базы отдыха «Иволга» предлагает уникальное сочетание комфорта и единения с природой.";
@@ -57,7 +57,7 @@ export default function OutdoorSwimming() {
         if (metaOGIMG) metaOGIMG.content = `https://xn--73-6kchf2awx.xn--p1ai/img/rent/houseComplex/prev.jpg`;
 
         // Обновляем заголовок страницы
-        document.title = 'Открытый бассейн | Турбаза в Ульяновске "Иволга"';
+        document.title = 'Открытый бассейн | База отдыха в Ульяновске "Иволга"';
     }, []);
     return (
         <main className="playGrounds">

@@ -75,7 +75,7 @@ export default function HouseComplex() {
         if (metaDescription)
             metaDescription.content =
                 "   Большой двухэтажный дом с верандой на 12–ть мест + 6 дополнительных мест (6 спален и большая гостиная) с теплым полом";
-        if (metaOGTitle) metaOGTitle.content = 'Аренда - Комплекс Хаус | Турбаза в Ульяновске "Иволга"';
+        if (metaOGTitle) metaOGTitle.content = 'Аренда - Комплекс Хаус | База отдыха в Ульяновске "Иволга"';
         if (metaOGDescription)
             metaOGDescription.content =
                 "   Большой двухэтажный дом с верандой на 12–ть мест + 6 дополнительных мест (6 спален и большая гостиная) с теплым полом";
@@ -83,7 +83,7 @@ export default function HouseComplex() {
         if (metaOGIMG) metaOGIMG.content = `https://xn--73-6kchf2awx.xn--p1ai/img/rent/houseComplex/prev.jpg`;
 
         // Обновляем заголовок страницы
-        document.title = 'Аренда - Комплекс Хаус | Турбаза в Ульяновске "Иволга"';
+        document.title = 'Аренда - Комплекс Хаус | База отдыха в Ульяновске "Иволга"';
     }, []);
     return (
         <main className="houseComplex">

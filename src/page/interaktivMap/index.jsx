@@ -133,7 +133,7 @@ export default function InteraktivMap(params) {
                 title: "house_complex",
                 name: "Комплекс Хаус",
                 typeName: "12 местный дом",
-                previevImg: "/img/rent/houseComplex/prev.jpg",
+                previevImg: "/img/rent/houseComplex/prev.webp",
                 typeTitle: "house_complex" // Добавляем typeTitle для совместимости
             };
             setSelectedObject(houseComplexObject);

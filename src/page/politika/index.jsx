@@ -34,7 +34,7 @@ export default function Politika() {
         if (metaDescription)
             metaDescription.content =
                 "Две современные детские игровые площадки: просторные, безопасные и оборудованные всем необходимым для активных игр и развлечений. Здесь ваши дети смогут лазать, качаться, прыгать и находить новых друзей";
-        if (metaOGTitle) metaOGTitle.content = 'Политика обработки персональных данных | Турбаза в Ульяновске "Иволга"';
+        if (metaOGTitle) metaOGTitle.content = 'Политика обработки персональных данных | База отдыха в Ульяновске "Иволга"';
         if (metaOGDescription)
             metaOGDescription.content =
                 "Две современные детские игровые площадки: просторные, безопасные и оборудованные всем необходимым для активных игр и развлечений. Здесь ваши дети смогут лазать, качаться, прыгать и находить новых друзей";
@@ -42,7 +42,7 @@ export default function Politika() {
         if (metaOGIMG) metaOGIMG.content = `https://xn--73-6kchf2awx.xn--p1ai/img/rent/houseComplex/prev.jpg`;
 
         // Обновляем заголовок страницы
-        document.title = 'Политика обработки персональных данных | Турбаза в Ульяновске "Иволга"';
+        document.title = 'Политика обработки персональных данных | База отдыха в Ульяновске "Иволга"';
     }, []);
     return (
         <main className="politikaContent">

@@ -34,7 +34,7 @@ export default function DataCollection() {
         if (metaDescription)
             metaDescription.content =
                 "Настоящим в соответствии с Федеральным законом № 152-ФЗ «О персональных данных» от 27.07.2006 года Вы подтверждаете свое согласие на обработку персональных данных";
-        if (metaOGTitle) metaOGTitle.content = 'Согласие на обработку персональных данных | Турбаза в Ульяновске "Иволга"';
+        if (metaOGTitle) metaOGTitle.content = 'Согласие на обработку персональных данных | База отдыха в Ульяновске "Иволга"';
         if (metaOGDescription)
             metaOGDescription.content =
                 "Настоящим в соответствии с Федеральным законом № 152-ФЗ «О персональных данных» от 27.07.2006 года Вы подтверждаете свое согласие на обработку персональных данных";
@@ -42,7 +42,7 @@ export default function DataCollection() {
         if (metaOGIMG) metaOGIMG.content = `https://xn--73-6kchf2awx.xn--p1ai/img/rent/houseComplex/prev.jpg`;
 
         // Обновляем заголовок страницы
-        document.title = 'Согласие на обработку персональных данных | Турбаза в Ульяновске "Иволга"';
+        document.title = 'Согласие на обработку персональных данных | База отдыха в Ульяновске "Иволга"';
     }, []);
     return (
         <main className="dataCollection">

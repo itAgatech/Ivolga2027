@@ -4,7 +4,7 @@ export default function Title_block({
     type,
     discription,
 }) {
- 
+
     return (
         <div
             data-aos="fade-down"
@@ -17,9 +17,9 @@ export default function Title_block({
                 {discription}
             </div>
 
-            <p  data-aos="fade-left"
-                        data-aos-delay="500"
-                        data-aos-once className="t20">{type}</p>
+            <p data-aos="fade-left"
+                data-aos-delay="500"
+                data-aos-once className="t20">{type}</p>
         </div>
     );
 }

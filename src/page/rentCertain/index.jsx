@@ -82,7 +82,7 @@ export default function RentCertain() {
                 metaDescription.content = elem.description;
             if (metaOGTitle)
                 metaOGTitle.content =
-                  " " + cat.nameKat + ", " +elem.typeName + " - " +elem.name+ ' | Турбаза в Ульяновске "Иволга"';
+                  " " + cat.nameKat + ", " +elem.typeName + " - " +elem.name+ ' | База отдыха в Ульяновске "Иволга"';
             if (metaOGDescription)
                 metaOGDescription.content =
                     elem.description;
@@ -92,7 +92,7 @@ export default function RentCertain() {
 
             // Обновляем заголовок страницы
             document.title =
-                " " + cat.nameKat + ", " +elem.typeName + " - " +elem.name+ ' | Турбаза в Ульяновске "Иволга"';
+                " " + cat.nameKat + ", " +elem.typeName + " - " +elem.name+ ' | База отдыха в Ульяновске "Иволга"';
         }
     }, [elem]);
     if (!elem) {

@@ -116,7 +116,7 @@ export default function Hellow(params) {
                     className="button flex hellow_gomap_interact "
                 >
                     <span className="t26">
-                        карта турбазы
+                        карта базы отдыха
                     </span>
                 </NavLink>
                 
