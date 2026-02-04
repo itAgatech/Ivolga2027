@@ -11922,6 +11922,16 @@ textarea.form-control-lg {
 .button.-g:hover {
   background: var(--grinB);
 }
+.button.about_us_button {
+  position: relative;
+  bottom: 20px;
+}
+@media only screen and (max-width: 767px) {
+  .button.about_us_button {
+    bottom: 10px;
+    padding: 6px 28px;
+  }
+}
 
 a {
   text-decoration: none;

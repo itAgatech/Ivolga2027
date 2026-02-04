@@ -135,10 +135,14 @@ export default function Aboutus(params) {
                                 местом отдыха горожан и
                                 гостей нашего города!
                             </span>
+                            
                         </p>
                     }
                     type={"О нас"}
                 />
+                <a target="_blank" className="button about_us_button" href="https://tourism.fsa.gov.ru/ru/resorts/hotels/429d538d-8d67-11f0-a391-6740ad945388/about-resort">
+                    О нас
+                </a>
                 <div className="aboutus_content">
                     <Slider
                         ref={sliderRef}
