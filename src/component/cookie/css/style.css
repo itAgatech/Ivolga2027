@@ -11,7 +11,6 @@
   justify-content: center;
   align-items: baseline;
   z-index: 1000;
-  gap: 32px;
 }
 @media only screen and (max-width: 1200px) {
   .cookie-consent {
@@ -19,6 +18,9 @@
     align-items: center;
     gap: 0;
   }
+}
+.cookie-consent {
+  gap: 32px;
 }
 .cookie-consent p {
   color: #fff;

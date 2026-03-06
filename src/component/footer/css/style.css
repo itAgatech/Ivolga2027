@@ -58,13 +58,15 @@
 }
 .footer_sitemap_link {
   flex-direction: column;
-  gap: 12px;
 }
 @media only screen and (max-width: 550px) {
   .footer_sitemap_link {
     flex-direction: row;
     margin-bottom: 15px;
   }
+}
+.footer_sitemap_link {
+  gap: 12px;
 }
 .footer_sitemap_link_item {
   color: #fff;

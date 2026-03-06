@@ -100,6 +100,14 @@ export default function Footer(params) {
                         >
                             Политика обработки персональных данных
                         </NavLink>
+                        <NavLink target="_blank"
+                            className={
+                                "footer_sitemap_link_item"
+                            }
+                            to={"https://tourism.fsa.gov.ru/ru/resorts/hotels/429d538d-8d67-11f0-a391-6740ad945388/about-resort"}
+                        >
+                            Реестр объектов классификации в сфере туристической индустрии
+                        </NavLink>
                         <Nav.Item className="flex footer_sitemap_contact_icon_box">
                             <a
                                 target="_blanc"

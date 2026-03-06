@@ -49,8 +49,18 @@
     margin: 10px 0;
   }
 }
+.banquet_content_item.i-1 * {
+  color: #fff;
+}
 .banquet_content_item.i-1 {
   grid-column: span 3;
+}
+@media only screen and (max-width: 767px) {
+  .banquet_content_item.i-1 {
+    grid-column: 1;
+  }
+}
+.banquet_content_item.i-1 {
   background: url("../../../../public/img/banquet/gl.webp");
   background-size: cover;
   background-repeat: no-repeat;
@@ -58,14 +68,6 @@
   flex-direction: column;
   justify-content: center;
   border: none;
-}
-.banquet_content_item.i-1 * {
-  color: #fff;
-}
-@media only screen and (max-width: 767px) {
-  .banquet_content_item.i-1 {
-    grid-column: 1;
-  }
 }
 .banquet_content_item.i-1 .t28 {
   margin-top: 20px;

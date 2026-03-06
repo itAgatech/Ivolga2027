@@ -12238,8 +12238,6 @@ a {
   border-radius: var(--br);
   overflow: hidden;
   max-height: 350px;
-  cursor: pointer;
-  transition: 300ms;
 }
 .el-set img {
   width: 100%;
@@ -12249,6 +12247,10 @@ a {
 }
 .el-set.-column-2 {
   grid-column: span 2;
+}
+.el-set {
+  cursor: pointer;
+  transition: 300ms;
 }
 
 .hover_in_img {

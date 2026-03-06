@@ -20,18 +20,6 @@
     grid-template-rows: repeat(4, 150px);
   }
 }
-.rest_content_item {
-  border-radius: var(--br);
-  height: 100%;
-  z-index: 2;
-  padding: var(--pad);
-  display: flex;
-  align-items: flex-start;
-  justify-content: flex-end;
-  position: relative;
-  flex-direction: column;
-  cursor: pointer;
-}
 .rest_content_item_text {
   color: #fff;
   max-width: 70%;
@@ -70,4 +58,16 @@
   background-size: cover;
   background-repeat: no-repeat;
   background-position: bottom;
+}
+.rest_content_item {
+  border-radius: var(--br);
+  height: 100%;
+  z-index: 2;
+  padding: var(--pad);
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-end;
+  position: relative;
+  flex-direction: column;
+  cursor: pointer;
 }/*# sourceMappingURL=style.css.map */

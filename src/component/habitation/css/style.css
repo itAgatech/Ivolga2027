@@ -49,11 +49,11 @@
   position: relative;
   z-index: 3;
 }
-.habitation_content_item.i-1 {
-  grid-column: span 2;
-}
 .habitation_content_item.i-1 * {
   color: #fff;
+}
+.habitation_content_item.i-1 {
+  grid-column: span 2;
 }
 @media only screen and (max-width: 1200px) {
   .habitation_content_item.i-1 {

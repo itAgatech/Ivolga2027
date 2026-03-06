@@ -1,10 +1,4 @@
 @charset "UTF-8";
-.interaktivMap {
-  /* Desktop Popup */
-  /* Mobile Popup */
-  /* Блокировка скролла */
-  /* Адаптивность */
-}
 .interaktivMap-c {
   position: relative;
   overflow: visible !important;
@@ -28,6 +22,9 @@
 }
 .interaktivMap-mask rect.clickable-object:hover {
   fill: rgba(74, 144, 226, 0.2);
+}
+.interaktivMap {
+  /* Desktop Popup */
 }
 .interaktivMap .desktop-popup {
   position: absolute;
@@ -128,6 +125,9 @@
 .interaktivMap .desktop-popup .popup-close:hover {
   background: rgba(0, 0, 0, 0.8);
 }
+.interaktivMap {
+  /* Mobile Popup */
+}
 .interaktivMap .mobile-popup {
   position: fixed;
   top: 0;
@@ -202,6 +202,9 @@
 .interaktivMap .mobile-popup .popup-close:hover {
   background: rgba(0, 0, 0, 0.8);
 }
+.interaktivMap {
+  /* Блокировка скролла */
+}
 .interaktivMap body.popup-open {
   overflow: hidden !important;
   position: fixed;
@@ -210,6 +213,9 @@
 }
 .interaktivMap body.popup-open header, .interaktivMap body.popup-open footer, .interaktivMap body.popup-open .header, .interaktivMap body.popup-open .footer, .interaktivMap body.popup-open nav, .interaktivMap body.popup-open .navbar {
   display: none !important;
+}
+.interaktivMap {
+  /* Адаптивность */
 }
 @media (max-width: 767px) {
   .interaktivMap .desktop-popup {
