@@ -10,6 +10,7 @@ import Playroom from "../page/playroom";
 import OutdoorSwimming from "../page/outdoor_swimming";
 import Politika from "../page/politika";
 import DataCollection from "../page/data_collection";
+import PravilaPrebyvaniya from "../page/pravila_prebyvaniya";
 import ScrollToTop from "../modules/scrolToTop";
 import RentList from "../page/rentList";
 import RentCertain from "../page/rentCertain";
@@ -35,7 +36,9 @@ function Basa({ children }) {
 }
 
 export function AppRouste() {
-    const router = createBrowserRouter([
+    const router = createBrowserRouter([{
+        errorElement: <></>, // скрываем стандартный экран ошибки React Router
+        children: [
         {
             path: "/",
             element: (
@@ -89,6 +92,14 @@ export function AppRouste() {
             element: (
                 <Basa>
                     <DataCollection />
+                </Basa>
+            ),
+        },
+        {
+            path: "/pravila_prebyvaniya",
+            element: (
+                <Basa>
+                    <PravilaPrebyvaniya />
                 </Basa>
             ),
         },
@@ -157,7 +168,8 @@ export function AppRouste() {
                 </Basa>
             ),
         },
-    ]);
+        ],
+    }]);
 
     return (
         <AppProvider>

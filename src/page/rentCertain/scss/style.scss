@@ -3,4 +3,20 @@
     .el-set{
         max-height: 350px;
     }
+
+    .grid.-g4 {
+        @media only screen and (max-width: 700px) {
+            gap: 10px;
+        }
+    }
+    .el-set {
+        @media only screen and (max-width: 700px) {
+            max-height: none;
+            aspect-ratio: 1 / 1;
+
+            &.-column-2 {
+                grid-column: span 1;
+            }
+        }
+    }
 }

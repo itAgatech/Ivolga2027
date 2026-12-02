@@ -1,6 +1,6 @@
 {
     "name": "ivolganew",
-    "version": "0.1.2",
+    "version": "0.1.8",
     "private": true,
     "dependencies": {
         "@dnd-kit/core": "^6.3.1",

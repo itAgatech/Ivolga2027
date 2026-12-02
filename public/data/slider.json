@@ -1,22 +1,78 @@
 [
     {
-        "img": "/img/hellow/slide/080526.webp",
-        "imgMob": "/img/hellow/slide/080526_mobile.webp",
+        "img": "/img/hellow/slide/151026.png",
+        "imgMob": "/img/hellow/slide/151026_mobile.png",
         "title": "",
         "text1": "",
         "text2": ""
     },
     {
-        "img": "/img/hellow/slide/120625.webp",
-        "imgMob": "/img/hellow/slide/120625_mobile.webp",
+        "img": "/img/hellow/slide/301026.webp",
+        "imgMob": "/img/hellow/slide/301026_mobile.webp",
         "title": "",
         "text1": "",
         "text2": ""
     },
     {
-        "img": "/img/hellow/slide/010625.webp",
-        "imgMob": "/img/hellow/slide/010625_mobile.webp",
-        "title": "",
+        "img": "/img/hellow/slide/house_1.webp",
+        "imgMob": "/img/hellow/slide/house_1_mobile.webp",
+        "title": "Комплекс Хаус",
+        "text1": "",
+        "text2": ""
+    },
+    {
+        "img": "/img/hellow/slide/house_2.webp",
+        "imgMob": "/img/hellow/slide/house_2_mobile.webp",
+        "title": "Комплекс Хаус",
+        "text1": "",
+        "text2": ""
+    },
+    {
+        "img": "/img/hellow/slide/house_3.webp",
+        "imgMob": "/img/hellow/slide/house_3_mobile.webp",
+        "title": "Комплекс Хаус",
+        "text1": "",
+        "text2": ""
+    },
+    {
+        "img": "/img/hellow/slide/house_4.webp",
+        "imgMob": "/img/hellow/slide/house_4_mobile.webp",
+        "title": "Комплекс Хаус",
+        "text1": "",
+        "text2": ""
+    },
+    {
+        "img": "/img/hellow/slide/house_5.webp",
+        "imgMob": "/img/hellow/slide/house_5_mobile.webp",
+        "title": "Комплекс Хаус",
+        "text1": "",
+        "text2": ""
+    },
+    {
+        "img": "/img/hellow/slide/house_6.webp",
+        "imgMob": "/img/hellow/slide/house_6_mobile.webp",
+        "title": "Комплекс Хаус",
+        "text1": "",
+        "text2": ""
+    },
+    {
+        "img": "/img/hellow/slide/house_7.webp",
+        "imgMob": "/img/hellow/slide/house_7_mobile.webp",
+        "title": "Комплекс Хаус",
+        "text1": "",
+        "text2": ""
+    },
+    {
+        "img": "/img/hellow/slide/house_8.webp",
+        "imgMob": "/img/hellow/slide/house_8_mobile.webp",
+        "title": "Комплекс Хаус",
+        "text1": "",
+        "text2": ""
+    },
+    {
+        "img": "/img/hellow/slide/house_9.webp",
+        "imgMob": "/img/hellow/slide/house_9_mobile.webp",
+        "title": "Комплекс Хаус",
         "text1": "",
         "text2": ""
     },
@@ -28,15 +84,71 @@
         "text2": ""
     },
     {
-        "img": "/img/hellow/slide/090525.webp",
-        "imgMob": "/img/hellow/slide/090525_mobile.webp",
+        "img": "/img/hellow/slide/0.jpg",
+        "imgMob": null,
         "title": "",
         "text1": "",
         "text2": ""
     },
     {
-        "img": "/img/hellow/slide/010525.webp",
-        "imgMob": "/img/hellow/slide/010525_mobile.webp",
+        "img": "/img/hellow/slide/2.jpg",
+        "imgMob": null,
+        "title": "",
+        "text1": "",
+        "text2": ""
+    },
+    {
+        "img": "/img/hellow/slide/3.jpg",
+        "imgMob": null,
+        "title": "",
+        "text1": "",
+        "text2": ""
+    },
+    {
+        "img": "/img/hellow/slide/4.jpg",
+        "imgMob": null,
+        "title": "",
+        "text1": "",
+        "text2": ""
+    },
+    {
+        "img": "/img/hellow/slide/5.jpg",
+        "imgMob": null,
+        "title": "",
+        "text1": "",
+        "text2": ""
+    },
+    {
+        "img": "/img/hellow/slide/6.jpg",
+        "imgMob": null,
+        "title": "",
+        "text1": "",
+        "text2": ""
+    },
+    {
+        "img": "/img/hellow/slide/7.jpg",
+        "imgMob": null,
+        "title": "",
+        "text1": "",
+        "text2": ""
+    },
+    {
+        "img": "/img/hellow/slide/8.jpg",
+        "imgMob": null,
+        "title": "",
+        "text1": "",
+        "text2": ""
+    },
+    {
+        "img": "/img/hellow/slide/9.jpg",
+        "imgMob": null,
+        "title": "",
+        "text1": "",
+        "text2": ""
+    },
+    {
+        "img": "/img/hellow/slide/10.jpg",
+        "imgMob": null,
         "title": "",
         "text1": "",
         "text2": ""

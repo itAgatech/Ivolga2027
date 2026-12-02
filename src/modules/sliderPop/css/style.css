@@ -8,6 +8,12 @@
   height: 90vh;
   width: 63vh;
 }
+@media only screen and (max-width: 767px) {
+  .popSlider_body {
+    height: auto;
+    width: 100%;
+  }
+}
 .popSlider_item {
   display: flex;
   align-items: center;

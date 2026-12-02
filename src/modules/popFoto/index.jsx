@@ -1,24 +1,6 @@
-import { useEffect, useRef, useState } from "react";
 import { Carousel, Modal } from "react-bootstrap";
-import Slider from "react-slick";
 import "./css/style.css";
 export default function PopFoto({activeIndex=0, show, setShow, array }) {
-    const sliderRef = useRef(null);
-    const [index, setIndex] = useState(activeIndex)
-    const goToNext = () => {
-        sliderRef.current.slickNext();
-    };
-
-    const goToPrev = () => {
-        sliderRef.current.slickPrev();
-    };
-    console.log(array);
-    useEffect(() => {
-        setIndex(activeIndex)
-    }, [activeIndex])
-    const handleSelect = (selectedIndex) => {
-        setIndex(selectedIndex);
-      };
     return (
         <Modal
             size="xl"
@@ -29,7 +11,7 @@ export default function PopFoto({activeIndex=0, show, setShow, array }) {
             aria-labelledby="example-custom-modal-styling-title"
         >
             <Modal.Body>
-                <Carousel activeIndex={index} onSelect={handleSelect}>
+                <Carousel defaultActiveIndex={activeIndex} interval={null}>
                     {array && array.map((e, i) => (
                         <Carousel.Item
                             className="popFoto_item"

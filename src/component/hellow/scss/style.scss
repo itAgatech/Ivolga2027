@@ -66,6 +66,7 @@
             }
             .h1 {
                 max-width: 60%;
+                text-shadow: 0 2px 14px rgba(0, 0, 0, 0.6);
 
                 @media only screen and (max-width: 1400px) {
                     max-width: 100%;
@@ -74,6 +75,25 @@
         }
         .carousel-inner {
             height: 100%;
+        }
+        .carousel-control-prev,
+        .carousel-control-next {
+            top: 50%;
+            bottom: auto;
+            width: 48px;
+            height: 48px;
+            margin: 0 var(--pad);
+            transform: translateY(-50%);
+            border-radius: 50%;
+            background: rgba(0, 0, 0, 0.4);
+            opacity: 1;
+            z-index: 3;
+
+            @media only screen and (max-width: 767px) {
+                width: 36px;
+                height: 36px;
+                margin: 0 10px;
+            }
         }
 
         &_item {

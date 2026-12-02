@@ -57,9 +57,8 @@ export default function HouseComplex() {
         setFormTheme(theme);
         setModalShow(true);
     };
-    const handlePopForm = (indexindex) => {
+    const handlePopForm = (index) => {
         setFoto(true);
-        setindex(index);
         setindex(index);
     };
     useEffect(() => {

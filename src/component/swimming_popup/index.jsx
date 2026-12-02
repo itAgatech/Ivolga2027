@@ -36,7 +36,7 @@ const PopupComponent = () => {
           <button type="button" className="btn-close" onClick={closePopup} aria-label="Close"></button>
           <p className="title">Гостевой визит<br />на базе отдыха «Иволга»</p>
           <img className="picture" src="/img/hellow/picture.webp" alt="картинка" />
-          <p className="description">Отличная возможность отдохнуть от городской суеты, поплавать в бассейне и погулять по сказочным дорожкам</p>
+          <p className="description">Отличная возможность отдохнуть от городской суеты, поплавать в бассейне и погулять по сказочным дорожкам<br />Дети до 3-х лет бесплатно</p>
           <div className="price">
             <img src="/img/hellow/badge.webp" alt="значок" />
             <p className="text">Дневное пребывание — 300₽ (с 10:00 до 21:00)<br />Бассейн — 1000₽ (с 10:00 до 21:00)<br />Аниматоры — 300₽ (с 10:00 до 22:00)<br />Кейтеринг на территории (шашлычники, повара на выезд) — 2000₽ (с 10:00 до 22:00)</p>

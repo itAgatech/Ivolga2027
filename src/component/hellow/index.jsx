@@ -33,7 +33,7 @@ export default function Hellow(params) {
                 <Carousel
                     // activeIndex={indexGo}
                     // onSelect={handleSelect}
-                    controls={false}
+                    controls={true}
                     indicators={false}
                     interval={10000}
                     className="hellow_slide"

@@ -72,6 +72,7 @@
 }
 .hellow_slide_content .h1 {
   max-width: 60%;
+  text-shadow: 0 2px 14px rgba(0, 0, 0, 0.6);
 }
 @media only screen and (max-width: 1400px) {
   .hellow_slide_content .h1 {
@@ -80,6 +81,27 @@
 }
 .hellow_slide .carousel-inner {
   height: 100%;
+}
+.hellow_slide .carousel-control-prev,
+.hellow_slide .carousel-control-next {
+  top: 50%;
+  bottom: auto;
+  width: 48px;
+  height: 48px;
+  margin: 0 var(--pad);
+  transform: translateY(-50%);
+  border-radius: 50%;
+  background: rgba(0, 0, 0, 0.4);
+  opacity: 1;
+  z-index: 3;
+}
+@media only screen and (max-width: 767px) {
+  .hellow_slide .carousel-control-prev,
+  .hellow_slide .carousel-control-next {
+    width: 36px;
+    height: 36px;
+    margin: 0 10px;
+  }
 }
 .hellow_slide_item {
   height: 100%;
