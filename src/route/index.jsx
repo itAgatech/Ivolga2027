@@ -20,12 +20,14 @@ import ProtectedRoute from "../modules/protectRoute";
 import AdminPanel from "../page/adminPanel";
 import Login from "../component/login";
 import NotFound from "../page/not_found";
+import NewYearDecor from "../component/newyear";
 
 function Basa({ children }) {
     const { someState, setSomeState } = useAppContext(); // Используем контекст
 
     return (
         <ScrollToTop>
+            <NewYearDecor />
             <Header />
             {/* Передаем someState и setSomeState в дочерние компоненты через контекст */}
             {children}

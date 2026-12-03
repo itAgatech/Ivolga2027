@@ -1,0 +1,170 @@
+.ny-snow {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 30;
+  pointer-events: none;
+}
+
+.ny-garland {
+  position: absolute;
+  z-index: 6;
+  top: 0;
+  left: 230px;
+  right: 28px;
+  display: flex;
+  justify-content: space-between;
+  pointer-events: none;
+}
+
+.ny-garland::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  height: 2px;
+  border-radius: 2px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(214, 176, 106, 0.95) 8%,
+    rgba(214, 176, 106, 0.95) 92%,
+    transparent
+  );
+}
+
+.ny-bulb {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transform-origin: top center;
+  animation: ny-sway 5.2s ease-in-out infinite;
+}
+
+.ny-bulb::before {
+  content: "";
+  width: 1px;
+  height: 8px;
+  background: rgba(212, 176, 112, 0.85);
+}
+
+.ny-bulb:nth-child(4n)::before {
+  height: 13px;
+}
+
+.ny-bulb:nth-child(5n)::before {
+  height: 5px;
+}
+
+.ny-bulb i {
+  display: block;
+  width: 8px;
+  height: 10px;
+  border-radius: 50% 50% 46% 46%;
+  animation: ny-glow 2.8s ease-in-out infinite;
+  animation-delay: inherit;
+}
+
+.ny-bulb--0 i {
+  background: #f2d48a;
+  box-shadow: 0 0 8px rgba(242, 212, 138, 0.85);
+}
+
+.ny-bulb--1 i {
+  background: #e06a6a;
+  box-shadow: 0 0 8px rgba(224, 106, 106, 0.7);
+}
+
+.ny-bulb--2 i {
+  background: #d7f08a;
+  box-shadow: 0 0 8px rgba(181, 218, 94, 0.8);
+}
+
+.ny-bulb--3 i {
+  background: #fff6df;
+  box-shadow: 0 0 8px rgba(255, 246, 223, 0.75);
+}
+
+.ny-theme .footer {
+  position: relative;
+  overflow: hidden;
+}
+
+.ny-garland--footer {
+  top: 2px;
+  left: 28px;
+  right: 28px;
+  z-index: 2;
+}
+
+.ny-theme .footer .container {
+  position: relative;
+  z-index: 1;
+}
+
+@keyframes ny-sway {
+  0%,
+  100% {
+    transform: rotate(-3.5deg);
+  }
+  50% {
+    transform: rotate(3.5deg);
+  }
+}
+
+@keyframes ny-glow {
+  0%,
+  100% {
+    opacity: 0.62;
+    filter: brightness(0.88);
+  }
+  50% {
+    opacity: 1;
+    filter: brightness(1.2);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ny-bulb,
+  .ny-bulb i {
+    animation: none;
+  }
+}
+
+@media only screen and (max-width: 1400px) {
+  .ny-garland {
+    left: 168px;
+  }
+}
+
+@media only screen and (max-width: 991px) {
+  .ny-garland {
+    left: 150px;
+    right: 86px;
+  }
+
+  .ny-garland:not(.ny-garland--footer) .ny-bulb:nth-child(odd) {
+    display: none;
+  }
+}
+
+@media only screen and (max-width: 480px) {
+  .ny-garland {
+    left: 112px;
+    right: 58px;
+  }
+
+  .ny-garland:not(.ny-garland--footer) .ny-bulb i {
+    width: 6px;
+    height: 8px;
+  }
+}
+
+.ny-garland.ny-garland--footer {
+  top: 2px;
+  left: 28px;
+  right: 28px;
+}
